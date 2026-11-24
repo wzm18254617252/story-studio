@@ -1,0 +1,266 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-yudi-renfu/narration.mp3",
+  "audio_sha256": "0648af3fc10de13e86a9e0cfefcea721151e522890cbfc58f752357bdeb5fc6b",
+  "duration": 111.218,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "d98b7f92108ec66ee7be72584de199f08586419295261bfb77a60633466626be",
+  "srt_sha256": "e504f1e5676e74f256628d6f8fefbad887a63dbb9001f4012c389719149565e1",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.06,
+      "end": 4.5,
+      "text": "咱们今天这段说出来，您绝对不信，执掌三界万劫的玉",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 4.5,
+      "end": 9.18,
+      "text": "皇大天尊，居然动了凡心，要给别人当儿子，那是隋炀",
+      "token_start": 24,
+      "token_end": 48,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.18,
+      "end": 14.28,
+      "text": "帝年间，玉帝在兜率宫设下蟠桃大雁，普请五方天君，",
+      "token_start": 48,
+      "token_end": 72,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 14.28,
+      "end": 18.66,
+      "text": "酒过三巡，玉帝忽然龙颜微叹，说自己做了五0百截天",
+      "token_start": 72,
+      "token_end": 96,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 18.66,
+      "end": 23.82,
+      "text": "地，日夜操劳，还不如西方佛国清闲自在，正说着忽见",
+      "token_start": 96,
+      "token_end": 120,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 23.82,
+      "end": 28.26,
+      "text": "正南方向一道金光冲破云霄，照得整个凌霄宝殿亮如白",
+      "token_start": 120,
+      "token_end": 144,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 28.26,
+      "end": 33.36,
+      "text": "昼，玉帝龙目定睛一看，问左右这一光从何而来，葛天",
+      "token_start": 144,
+      "token_end": 168,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 33.36,
+      "end": 38.22,
+      "text": "君出班祈奏，那是南方殉宫刘天君家的接天树，千年万",
+      "token_start": 168,
+      "token_end": 192,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 38.22,
+      "end": 41.7,
+      "text": "载，天天生出七宝，所以才有这等神光。",
+      "token_start": 192,
+      "token_end": 210,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 41.7,
+      "end": 44.4,
+      "text": "玉帝当即差火得星君前去讨要。",
+      "token_start": 210,
+      "token_end": 224,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 44.4,
+      "end": 46.56,
+      "text": "谁料刘天君把脑袋一窑。",
+      "token_start": 224,
+      "token_end": 235,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 46.56,
+      "end": 51.18,
+      "text": "这术是我家传了几十代的宝贝，一动土七宝散，神光灭",
+      "token_start": 235,
+      "token_end": 259,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 51.18,
+      "end": 52.56,
+      "text": "，给您也没用。",
+      "token_start": 259,
+      "token_end": 266,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 52.56,
+      "end": 57.06,
+      "text": "玉帝回朝之后，龙岩大怒，脱口而出一句，我身为三界",
+      "token_start": 266,
+      "token_end": 290,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 57.06,
+      "end": 61.44,
+      "text": "供主，反倒不如他家子孙能天天享用这宝树，我要是能",
+      "token_start": 290,
+      "token_end": 314,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 61.44,
+      "end": 66.18,
+      "text": "去他家投胎当后人，此生足矣，话音未落，满朝仙清齐",
+      "token_start": 314,
+      "token_end": 338,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 66.18,
+      "end": 71.1,
+      "text": "齐跪倒，圣人一言，驷马难追，金口玉言，断无凡悔之",
+      "token_start": 338,
+      "token_end": 362,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 71.1,
+      "end": 71.46,
+      "text": "礼。",
+      "token_start": 362,
+      "token_end": 364,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 71.46,
+      "end": 75.84,
+      "text": "玉帝万般无奈，只得分出一魂，金光一闪，投胎到刘天",
+      "token_start": 364,
+      "token_end": 388,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 75.84,
+      "end": 80.76,
+      "text": "君府上，生下一子，取名刘长生，长生三岁游缘，一见",
+      "token_start": 388,
+      "token_end": 412,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 80.76,
+      "end": 84.12,
+      "text": "接天术便心生欢喜，日日香花供养。",
+      "token_start": 412,
+      "token_end": 428,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 84.12,
+      "end": 88.08,
+      "text": "树中七宝如来，哪里感受玉帝的大礼，便化作一位道人",
+      "token_start": 428,
+      "token_end": 452,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 88.08,
+      "end": 92.58,
+      "text": "，在树下点化他长生打碎弥障，照见前世真身。",
+      "token_start": 452,
+      "token_end": 473,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 92.58,
+      "end": 96.54,
+      "text": "才知自己当初一念贪心，惹下这段下凡的因果。",
+      "token_start": 473,
+      "token_end": 494,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 96.54,
+      "end": 101.52,
+      "text": "为了凡本还原，他辞别父母孤身前往蓬莱仙山，积石青",
+      "token_start": 494,
+      "token_end": 518,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 101.52,
+      "end": 104.76,
+      "text": "松，可饮甘泉，重新走一遍修行路。",
+      "token_start": 518,
+      "token_end": 534,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 104.76,
+      "end": 110.22,
+      "text": "这正是一念贪念起，万劫仙辕洞，纵是天地身，也",
+      "token_start": 534,
+      "token_end": 556,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 110.22,
+      "end": 111.218,
+      "text": "要走樊龙。",
+      "token_start": 556,
+      "token_end": 561,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

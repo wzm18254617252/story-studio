@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "project_name": "精卫填海",
+  "track": "shanhaijing",
+  "content_mode": "myth",
+  "writing_profile": "shanhaijing-tale",
+  "style_id": "shanhaijing-gongbi",
+  "aspect_ratio": "9:16",
+  "voice_mode": "doubao",
+  "note": "示例项目骨架：山海经神话赛道 + 工笔重彩国风画风。写法为通用创作规则，非蒸馏 DNA；神话不考据史实，但须核对原典。",
+  "last_request": {
+    "stages": {"write": true, "illustrate": false, "draft": false},
+    "image_mode": "storyboard",
+    "scope": "精卫填海口播稿（约1600字），原典表已建，待写稿"
+  },
+  "source": {
+    "title": "精卫填海",
+    "book": "山海经",
+    "chapter": "北山经",
+    "group": "A",
+    "note": "A组=山海经原典篇目，可直接讲；原文核心句见 facts.md"
+  },
+  "artifacts": {
+    "manuscript": "manuscript.txt",
+    "facts": "facts.md",
+    "hooks": "hooks.md",
+    "audio": null,
+    "srt": null,
+    "storyboard": null,
+    "semantic_review": null,
+    "plan": null,
+    "draft_result": null
+  },
+  "progress": {
+    "writing": "facts_ready",
+    "char_count": 0,
+    "voice": "not_started",
+    "transcription": "not_started",
+    "storyboard": "not_started",
+    "illustration": "not_started"
+  },
+  "issues": []
+}

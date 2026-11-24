@@ -1,0 +1,851 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/fan-zhongyan/narration.mp3",
+  "audio_sha256": "61b9d5c8ab29875189bc0941eaacf634f932b575877eca73c8e6f4174b5bde5a",
+  "duration": 413.328,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": "/Users/wzm/QTL/AIProjects/story-studio/projects/fan-zhongyan/coli_raw.json",
+  "source_audio_association": "requires_verification",
+  "asr_sha256": "7ded6f01e2c15306e92b6be6644e99699bcb61943109b50f72af69de08ae2bea",
+  "srt_sha256": "9d583be69fc86b3e4fbe082f0c0b42e464e9d31fa6790753fe1e5d808d45899f",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.18,
+      "end": 5.22,
+      "text": "庆历6年9月15日，邓州花州书院范仲淹对着一幅画",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.22,
+      "end": 10.5,
+      "text": "写下了岳阳楼记这幅画叫洞庭晚秋图，是老有滕子金送",
+      "token_start": 24,
+      "token_end": 48,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.5,
+      "end": 11.34,
+      "text": "来的。",
+      "token_start": 48,
+      "token_end": 51,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 11.34,
+      "end": 15.66,
+      "text": "范仲淹这辈子从没去过洞庭湖更没登上过岳阳楼。",
+      "token_start": 51,
+      "token_end": 73,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 15.66,
+      "end": 19.8,
+      "text": "一个从没到过现场的人，凭什么写出了先天下之忧而忧",
+      "token_start": 73,
+      "token_end": 97,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 19.8,
+      "end": 21.78,
+      "text": "，后天下之乐而乐。",
+      "token_start": 97,
+      "token_end": 106,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 21.78,
+      "end": 26.52,
+      "text": "他写下的到底是洞庭的波涛还是自己宦海臣服20年的",
+      "token_start": 106,
+      "token_end": 130,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 26.52,
+      "end": 27.36,
+      "text": "心事。",
+      "token_start": 130,
+      "token_end": 133,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 27.36,
+      "end": 30.84,
+      "text": "要回答这个问题，得从他的身士说起。",
+      "token_start": 133,
+      "token_end": 150,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 30.84,
+      "end": 35.34,
+      "text": "范仲淹两岁丧父母亲谢氏带着他改嫁长山诸士。",
+      "token_start": 150,
+      "token_end": 171,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 35.34,
+      "end": 40.56,
+      "text": "他也跟着改了信叫朱说朱家条件不差，但范仲淹从小",
+      "token_start": 171,
+      "token_end": 194,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 40.56,
+      "end": 43.44,
+      "text": "就隐约觉得自己和朱家兄弟不一样。",
+      "token_start": 194,
+      "token_end": 210,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 43.44,
+      "end": 48.6,
+      "text": "直到二十出头，他偶然得知绅事便辞贬母亲跑到南都应",
+      "token_start": 210,
+      "token_end": 234,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 48.6,
+      "end": 49.74,
+      "text": "天府求学。",
+      "token_start": 234,
+      "token_end": 239,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 49.74,
+      "end": 55.02,
+      "text": "那5年，他昼业苦读东天读书独困了，就用冷水交敛良",
+      "token_start": 239,
+      "token_end": 263,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 55.02,
+      "end": 60.3,
+      "text": "食不够就主一锅州等周冷宁成快切成四块，早晚各吃",
+      "token_start": 263,
+      "token_end": 286,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 60.3,
+      "end": 65.04,
+      "text": "两块，就这几根贤菜下渡，这就是后来传为美坛的断机",
+      "token_start": 286,
+      "token_end": 310,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 65.04,
+      "end": 70.68,
+      "text": "化州同学看他过的清苦，送来好饭好菜，他一口没动说",
+      "token_start": 310,
+      "token_end": 334,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 70.68,
+      "end": 75.0,
+      "text": "我喝州喝惯了，一旦吃了好的，以后就验不下周了。",
+      "token_start": 334,
+      "token_end": 357,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 75.0,
+      "end": 80.16,
+      "text": "也是在求学期间，他上表朝廷请求恢复范信，改名范仲",
+      "token_start": 357,
+      "token_end": 381,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 80.16,
+      "end": 83.1,
+      "text": "淹这个名字，他用了一辈子。",
+      "token_start": 381,
+      "token_end": 394,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 83.1,
+      "end": 87.9,
+      "text": "大忠降服8年，范仲淹考中进士，也是在那一年，他认",
+      "token_start": 394,
+      "token_end": 418,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 87.9,
+      "end": 93.24,
+      "text": "识了童年登科的滕子金重进士后的范仲淹做过地方官也",
+      "token_start": 418,
+      "token_end": 442,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 93.24,
+      "end": 96.42,
+      "text": "做过金官但他的仕途并不顺岁。",
+      "token_start": 442,
+      "token_end": 456,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 96.42,
+      "end": 99.66,
+      "text": "他因执言进谏三次被贬外放。",
+      "token_start": 456,
+      "token_end": 469,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 99.66,
+      "end": 105.12,
+      "text": "天圣年间，他上书反对刘太后垂帘听政，被贬河忠府明",
+      "token_start": 469,
+      "token_end": 493,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 105.12,
+      "end": 110.4,
+      "text": "道年间，他见祖宋仁宗废郭皇后被贬牧州景幼年间",
+      "token_start": 493,
+      "token_end": 515,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 110.4,
+      "end": 115.92,
+      "text": "，他上百官图讥逢宰相吕仪俭任人为亲，又被贬饶州三",
+      "token_start": 515,
+      "token_end": 539,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 115.92,
+      "end": 120.66,
+      "text": "次被贬他一次比一次走的远，却一次也没有低下过头。",
+      "token_start": 539,
+      "token_end": 563,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 120.66,
+      "end": 124.32,
+      "text": "朋友梅尧臣写了一篇灵乌赋，劝他少管闲事。",
+      "token_start": 563,
+      "token_end": 583,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 124.32,
+      "end": 128.22,
+      "text": "他回了一句宁名而死不木而生。",
+      "token_start": 583,
+      "token_end": 597,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 128.22,
+      "end": 133.92,
+      "text": "康定元年，西北战士起西夏皇帝原号称地举兵范宋三",
+      "token_start": 597,
+      "token_end": 620,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 133.92,
+      "end": 139.44,
+      "text": "川口一战送军大败朝也政动朝廷急须能成守边范",
+      "token_start": 620,
+      "token_end": 641,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 139.44,
+      "end": 145.14,
+      "text": "仲淹被调任陕西金略安抚招讨复史，驻守严州到了严州",
+      "token_start": 641,
+      "token_end": 665,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 145.14,
+      "end": 150.36,
+      "text": "范仲淹没有急于出击，他看到宋军边防废池兵不识将便",
+      "token_start": 665,
+      "token_end": 689,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 150.36,
+      "end": 152.52,
+      "text": "定下了屯田固守的方略。",
+      "token_start": 689,
+      "token_end": 700,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 152.52,
+      "end": 157.74,
+      "text": "他把严州守君分成六将每将统兵三0日常训练战时",
+      "token_start": 700,
+      "token_end": 722,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 157.74,
+      "end": 162.96,
+      "text": "协同又在边境修筑城寨，其中最有名的是大顺城恶首要",
+      "token_start": 722,
+      "token_end": 746,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 162.96,
+      "end": 165.78,
+      "text": "道让西下齐兵无法长驱直入。",
+      "token_start": 746,
+      "token_end": 759,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 165.78,
+      "end": 170.22,
+      "text": "他还招府羌人部落，给他们土地和种子，让他们替大宋",
+      "token_start": 759,
+      "token_end": 783,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 170.22,
+      "end": 174.84,
+      "text": "守边，西夏军队几次来犯，都被这套组合权党了回去。",
+      "token_start": 783,
+      "token_end": 807,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 174.84,
+      "end": 180.18,
+      "text": "他时边境流传一句话，军中有一范惜贼闻之金魄胆，可",
+      "token_start": 807,
+      "token_end": 831,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 180.18,
+      "end": 185.28,
+      "text": "就在西北局势稍稳之时，一指调令把范仲淹召回了京城",
+      "token_start": 831,
+      "token_end": 855,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 185.28,
+      "end": 190.62,
+      "text": "庆历三年宋仁宗拜范仲淹为参之政事亲自下手诏，",
+      "token_start": 855,
+      "token_end": 877,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 190.62,
+      "end": 192.78,
+      "text": "让他调臣当氏吉物。",
+      "token_start": 877,
+      "token_end": 886,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 192.78,
+      "end": 197.7,
+      "text": "范仲淹拿出了酝酿已久的方案，打手诏调成实事，设及",
+      "token_start": 886,
+      "token_end": 910,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 197.7,
+      "end": 203.04,
+      "text": "名黜志一角幸经共举择掌官军功田后",
+      "token_start": 910,
+      "token_end": 926,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 203.04,
+      "end": 208.38,
+      "text": "农桑修五辈简尧役残恩信众命令十相改革",
+      "token_start": 926,
+      "token_end": 944,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 208.38,
+      "end": 213.96,
+      "text": "，这就是始称的庆历新政改革矛头直指永官永原明",
+      "token_start": 944,
+      "token_end": 966,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 213.96,
+      "end": 219.3,
+      "text": "处志是要严格考核官员陶太师为素参之辈一角幸是要",
+      "token_start": 966,
+      "token_end": 989,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 219.3,
+      "end": 224.22,
+      "text": "献之恩应，不让权贵子弟亲易入室，经贡举是要改革科",
+      "token_start": 989,
+      "token_end": 1013,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 224.22,
+      "end": 229.02,
+      "text": "举选拔真才实学之人，每一条都动了记得利益者的蛋糕",
+      "token_start": 1013,
+      "token_end": 1037,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 229.02,
+      "end": 229.5,
+      "text": "。",
+      "token_start": 1037,
+      "token_end": 1038,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 229.5,
+      "end": 233.88,
+      "text": "谭劾的奏章一风皆一风彭党的帽子叩了过来。",
+      "token_start": 1038,
+      "token_end": 1058,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 233.88,
+      "end": 239.28,
+      "text": "庆历四年滕子金被谭劾在荆州任上滥用攻史前，范仲淹",
+      "token_start": 1058,
+      "token_end": 1082,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 239.28,
+      "end": 243.66,
+      "text": "极力营救，却未能挽回滕子经被贬岳州的结局。",
+      "token_start": 1082,
+      "token_end": 1103,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 243.66,
+      "end": 248.94,
+      "text": "庆历五年征岳宋仁宗下诏霸范仲淹参知政事出之兵",
+      "token_start": 1103,
+      "token_end": 1125,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 248.94,
+      "end": 254.28,
+      "text": "州11月又改知邓州轰轰烈烈的庆历新政，只称了",
+      "token_start": 1125,
+      "token_end": 1147,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 254.28,
+      "end": 256.5,
+      "text": "一年多便宣告失败。",
+      "token_start": 1147,
+      "token_end": 1156,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 256.5,
+      "end": 261.66,
+      "text": "到了邓州范仲淹以57岁，他没有消城，而是见了花",
+      "token_start": 1156,
+      "token_end": 1179,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 261.66,
+      "end": 266.94,
+      "text": "州书院讲学受徒请勉制政，也就是在这里，他收到了",
+      "token_start": 1179,
+      "token_end": 1202,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 266.94,
+      "end": 270.36,
+      "text": "滕子金的来信和那幅洞庭晚秋图。",
+      "token_start": 1202,
+      "token_end": 1217,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 270.36,
+      "end": 273.6,
+      "text": "滕子金被贬岳州后从修了岳阳楼。",
+      "token_start": 1217,
+      "token_end": 1232,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 273.6,
+      "end": 278.94,
+      "text": "这座楼始建于唐初历经战乱，早已破败不堪他想请范",
+      "token_start": 1232,
+      "token_end": 1255,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 278.94,
+      "end": 284.34,
+      "text": "仲淹写一篇记两人是同年进士又是新政的同道中人，此",
+      "token_start": 1255,
+      "token_end": 1279,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 284.34,
+      "end": 289.86,
+      "text": "刻同在贬屠心境相通范仲淹慨然应允，于是在",
+      "token_start": 1279,
+      "token_end": 1299,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 67,
+      "start": 289.86,
+      "end": 294.9,
+      "text": "庆历六年9月十5日的那个夜晚，范仲淹铺开画卷提笔",
+      "token_start": 1299,
+      "token_end": 1323,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 68,
+      "start": 294.9,
+      "end": 299.7,
+      "text": "写下了岳阳楼记他没见过洞庭湖的号渺，没听过岳阳楼",
+      "token_start": 1323,
+      "token_end": 1347,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 69,
+      "start": 299.7,
+      "end": 304.8,
+      "text": "的涛生，但他见过比洞庭更汹涌的朝堂风波登过比岳阳",
+      "token_start": 1347,
+      "token_end": 1371,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 70,
+      "start": 304.8,
+      "end": 309.18,
+      "text": "楼更高的权力之巅，也跌过比岳阳楼更惨的谷邸。",
+      "token_start": 1371,
+      "token_end": 1393,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 71,
+      "start": 309.18,
+      "end": 314.52,
+      "text": "他写贤远山吞长江号浩商伤恒无济衙，写",
+      "token_start": 1393,
+      "token_end": 1411,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 72,
+      "start": 314.52,
+      "end": 317.34,
+      "text": "的是他兄中装着天下的格局。",
+      "token_start": 1411,
+      "token_end": 1424,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 73,
+      "start": 317.34,
+      "end": 322.74,
+      "text": "他写阴风怒豪浊浪排空日新引药山岳前行，",
+      "token_start": 1424,
+      "token_end": 1443,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 74,
+      "start": 322.74,
+      "end": 327.6,
+      "text": "写的是他经历的宦海险恶新政崩他时的天昏地案。",
+      "token_start": 1443,
+      "token_end": 1465,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 75,
+      "start": 327.6,
+      "end": 332.94,
+      "text": "他写春和景明拨澜不经上下天光一臂万顷，",
+      "token_start": 1465,
+      "token_end": 1484,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 76,
+      "start": 332.94,
+      "end": 338.46,
+      "text": "写的是他心中那个政通人和百废俱星的理想国度，他写",
+      "token_start": 1484,
+      "token_end": 1508,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 77,
+      "start": 338.46,
+      "end": 344.16,
+      "text": "登思楼也，则有去国怀乡忧禅谓姬满目萧然感",
+      "token_start": 1508,
+      "token_end": 1528,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 78,
+      "start": 344.16,
+      "end": 345.66,
+      "text": "疾而悲者矣。",
+      "token_start": 1528,
+      "token_end": 1534,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 79,
+      "start": 345.66,
+      "end": 350.94,
+      "text": "那是他三次被贬外放邓州时的心境他写登思楼也",
+      "token_start": 1534,
+      "token_end": 1555,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 80,
+      "start": 350.94,
+      "end": 356.16,
+      "text": "，则有心旷神遗从辱斜望把酒临风起喜扬",
+      "token_start": 1555,
+      "token_end": 1573,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 81,
+      "start": 356.16,
+      "end": 360.78,
+      "text": "阳者矣，那是他渴望却从未争正拥有的从容。",
+      "token_start": 1573,
+      "token_end": 1593,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 82,
+      "start": 360.78,
+      "end": 366.24,
+      "text": "最后，他写下了那句千古名言先天下之忧而忧后天",
+      "token_start": 1593,
+      "token_end": 1615,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 83,
+      "start": 366.24,
+      "end": 367.68,
+      "text": "下之乐而乐。",
+      "token_start": 1615,
+      "token_end": 1621,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 84,
+      "start": 367.68,
+      "end": 372.3,
+      "text": "这不是一个文人对着一幅画的凭空想象，而是一个士患",
+      "token_start": 1621,
+      "token_end": 1645,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 85,
+      "start": 372.3,
+      "end": 377.52,
+      "text": "三0年三起三落的政治家，用一生的错折与兼守宁城",
+      "token_start": 1645,
+      "token_end": 1668,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 86,
+      "start": 377.52,
+      "end": 382.92,
+      "text": "的信念，他写的不是岳阳楼是他自己黄佑四年，范",
+      "token_start": 1668,
+      "token_end": 1690,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 87,
+      "start": 382.92,
+      "end": 388.26,
+      "text": "仲淹调任颍州行至徐州病事享年六4岁，他至死没",
+      "token_start": 1690,
+      "token_end": 1712,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 88,
+      "start": 388.26,
+      "end": 392.88,
+      "text": "能到过洞庭湖，但岳阳楼记里的那句话，比洞庭湖更辽",
+      "token_start": 1712,
+      "token_end": 1736,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 89,
+      "start": 392.88,
+      "end": 395.4,
+      "text": "阔，比岳阳楼更长久。",
+      "token_start": 1736,
+      "token_end": 1746,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 90,
+      "start": 395.4,
+      "end": 400.38,
+      "text": "九00多年过去洞庭湖的水换了无数回岳阳楼也修了又",
+      "token_start": 1746,
+      "token_end": 1770,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 91,
+      "start": 400.38,
+      "end": 405.66,
+      "text": "休，可每当有人念起先天下之忧而忧，后天下之乐而乐",
+      "token_start": 1770,
+      "token_end": 1794,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 92,
+      "start": 405.66,
+      "end": 410.22,
+      "text": "，想起的不是那座楼，也不是那片湖，而是一个从没去",
+      "token_start": 1794,
+      "token_end": 1818,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 93,
+      "start": 410.22,
+      "end": 413.328,
+      "text": "过洞庭，却把天下装在心礼的人。",
+      "token_start": 1818,
+      "token_end": 1833,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

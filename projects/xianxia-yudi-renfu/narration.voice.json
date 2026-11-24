@@ -1,0 +1,18 @@
+{
+  "voice": {
+    "speaker": "zh_male_taocheng_uranus_bigtts",
+    "resource_id": "seed-tts-2.0",
+    "model": null,
+    "speech_rate": 0,
+    "loudness_rate": 0
+  },
+  "text_sha256": "6a17d6be6fe6691397cb16baa997edbbede920d18c946915c14efc91f5efbdac",
+  "characters": 587,
+  "protocol": "doubao-v3-bidirectional-websocket",
+  "duration": 101.016,
+  "audio_sha256": "0d1103ad93fbb148f7735b603b1a10cdd12136268f08a7eb35ef6fe3edd85b1c",
+  "output": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-yudi-renfu/narration.mp3",
+  "voice_confirmed": true,
+  "structure_verified": true,
+  "listening_verified": false
+}

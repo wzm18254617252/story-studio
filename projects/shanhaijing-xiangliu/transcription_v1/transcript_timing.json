@@ -1,0 +1,266 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/shanhaijing-xiangliu/narration.mp3",
+  "audio_sha256": "5a6b05f3aeb21bf79ef0f26071f25bb5d96da40830220e8451376083b4bb5e72",
+  "duration": 116.448,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "1c4d799e14ad86448df3e0473d4787d567dad6586f4079fda360c9287923498d",
+  "srt_sha256": "ce1e1aec4de8457c761b9a2ecae0b7196f90ac5a12f7a6ce3f59049f8d153bdb",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.06,
+      "end": 4.8,
+      "text": "有一块地神死了几千年，古人还是不敢在那里种庄稼，",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 4.8,
+      "end": 9.9,
+      "text": "留下这句话的是山海经那块地上大雨填了三次土，塌了",
+      "token_start": 24,
+      "token_end": 48,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.9,
+      "end": 10.74,
+      "text": "三次。",
+      "token_start": 48,
+      "token_end": 51,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 10.74,
+      "end": 16.08,
+      "text": "海外北京说供工之城，名叫象柳是九个头人面蛇",
+      "token_start": 51,
+      "token_end": 72,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 16.08,
+      "end": 21.48,
+      "text": "身通体青涩，它吃东西要吃九座山，可以想见九个头",
+      "token_start": 72,
+      "token_end": 95,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 21.48,
+      "end": 26.22,
+      "text": "各朝一座山头，一口一口把山吃空，他盘起身子，仿佛",
+      "token_start": 95,
+      "token_end": 119,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 26.22,
+      "end": 27.66,
+      "text": "一条青色的河。",
+      "token_start": 119,
+      "token_end": 126,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 27.66,
+      "end": 32.16,
+      "text": "后人说共工是水神，向柳就是他手下最凶的臣子。",
+      "token_start": 126,
+      "token_end": 148,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 32.16,
+      "end": 37.62,
+      "text": "他走过的地方不会留下什么原点说的干脆向柳所底掘",
+      "token_start": 148,
+      "token_end": 171,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 37.62,
+      "end": 41.1,
+      "text": "为泽西，他到哪儿哪儿就塌成沼泽。",
+      "token_start": 171,
+      "token_end": 187,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 41.1,
+      "end": 46.2,
+      "text": "大荒北京把同一件事记得更重，它土过停过的地方涌出",
+      "token_start": 187,
+      "token_end": 211,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 46.2,
+      "end": 51.54,
+      "text": "泉水，不腥乃苦百兽莫能楚，不填反而苦苦得连",
+      "token_start": 211,
+      "token_end": 232,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 51.54,
+      "end": 56.76,
+      "text": "野兽都不肯落脚，可以想见那水是浑的浑的发黑，草叶",
+      "token_start": 232,
+      "token_end": 256,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 56.76,
+      "end": 57.84,
+      "text": "一沾就枯。",
+      "token_start": 256,
+      "token_end": 261,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 57.84,
+      "end": 62.22,
+      "text": "那时洪水还没退，雨正一处一处的治水，象柳却一处一",
+      "token_start": 261,
+      "token_end": 285,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 62.22,
+      "end": 67.5,
+      "text": "处的把地变成苦泽，所以雨要杀他象柳死了，可以想见",
+      "token_start": 285,
+      "token_end": 309,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 67.5,
+      "end": 72.24,
+      "text": "九个头接连落地，血渗进土里，可祸没有跟着结树，它",
+      "token_start": 309,
+      "token_end": 333,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 72.24,
+      "end": 76.86,
+      "text": "的血腥臭，见到的土地再也种不出五谷，雨蛙土来盖，",
+      "token_start": 333,
+      "token_end": 357,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 76.86,
+      "end": 82.26,
+      "text": "挖到三仞身填下去塌了再填又塌第三次还",
+      "token_start": 357,
+      "token_end": 375,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 82.26,
+      "end": 85.44,
+      "text": "是它那块地终究没有救回来。",
+      "token_start": 375,
+      "token_end": 388,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 85.44,
+      "end": 86.88,
+      "text": "最后雨不再田了。",
+      "token_start": 388,
+      "token_end": 396,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 86.88,
+      "end": 92.52,
+      "text": "他把土一层层堆高堆成一座苔叫重地之台，在昆仑以北",
+      "token_start": 396,
+      "token_end": 420,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 92.52,
+      "end": 97.38,
+      "text": "蹂历以东，古人不叫它坟，叫它抬苔是给人占的，也是",
+      "token_start": 420,
+      "token_end": 444,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 97.38,
+      "end": 99.18,
+      "text": "把东西压在底下的。",
+      "token_start": 444,
+      "token_end": 453,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 99.18,
+      "end": 103.62,
+      "text": "九手的神没了，可他留下的苦水还在土底下，鲸人会把",
+      "token_start": 453,
+      "token_end": 477,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 103.62,
+      "end": 108.0,
+      "text": "这样的地方叫独地，古人没有这个词，他们只说那是一",
+      "token_start": 477,
+      "token_end": 501,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 108.0,
+      "end": 112.2,
+      "text": "个杀不掉的祸，刀能砍下九个头，却砍不掉已经坏掉的",
+      "token_start": 501,
+      "token_end": 525,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 112.2,
+      "end": 116.448,
+      "text": "水土，人能除掉凶神未必收拾得了他留下的地。",
+      "token_start": 525,
+      "token_end": 546,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

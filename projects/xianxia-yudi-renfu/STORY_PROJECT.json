@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "project_name": "玉帝认父",
+  "track": "xianxia-pingshu",
+  "content_mode": "fiction",
+  "writing_profile": "user-provided",
+  "note": "仙侠评书赛道：写作由用户提供，AI 不写稿不建语料；封面用户上传；正文图可生成或用户提供。配音与剪映草稿沿用项目本身。",
+  "last_request": {
+    "stages": {"write": false, "voice": true, "illustrate": false, "draft": false},
+    "scope": "先配音后继续：用户贴文稿 → 确认豆包配音参数 → 生成 MP3 → 用户听 → 再 Coli 转录、分镜、配图、草稿"
+  },
+  "artifacts": {
+    "manuscript": null,
+    "cover": null,
+    "audio": null,
+    "transcription": null,
+    "storyboard": null,
+    "images_dir": null,
+    "plan": null,
+    "draft": null
+  },
+  "progress": {
+    "writing": "skipped_by_track_rule",
+    "voice": "waiting_for_manuscript",
+    "transcription": "not_started",
+    "storyboard": "not_started",
+    "illustration": "not_started",
+    "draft": "not_started"
+  },
+  "issues": [
+    "等待用户提供《玉帝认父》文稿",
+    "等待用户确认豆包配音参数（沿用旧项目 speaker=seed-tts-2.0 小何2.0？还是本期另设？）",
+    "封面：用户说暂时不要，后面上传"
+  ]
+}

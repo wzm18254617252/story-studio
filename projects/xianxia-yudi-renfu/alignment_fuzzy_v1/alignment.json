@@ -1,0 +1,274 @@
+{
+  "audio": "narration.mp3",
+  "duration": 111.218,
+  "matched": 12,
+  "total_shots": 12,
+  "cue_matches": [
+    {
+      "shot_id": "S001",
+      "cue_idx": 0,
+      "cue_start": 0.06,
+      "cue_text": "咱们今天这段说出来，您绝对不信，执掌三界万劫的玉",
+      "anchor": "咱们今天这段，说出来您绝对不信"
+    },
+    {
+      "shot_id": "S002",
+      "cue_idx": 2,
+      "cue_start": 9.18,
+      "cue_text": "帝年间，玉帝在兜率宫设下蟠桃大雁，普请五方天君，",
+      "anchor": "那是隋炀帝年间，玉帝在兜率宫设下蟠桃大宴"
+    },
+    {
+      "shot_id": "S003",
+      "cue_idx": 5,
+      "cue_start": 23.82,
+      "cue_text": "正南方向一道金光冲破云霄，照得整个凌霄宝殿亮如白",
+      "anchor": "正说着，忽见正南方向一道金光冲破云霄"
+    },
+    {
+      "shot_id": "S004",
+      "cue_idx": 7,
+      "cue_start": 33.36,
+      "cue_text": "君出班祈奏，那是南方殉宫刘天君家的接天树，千年万",
+      "anchor": "葛天君出班启奏：那是南方巽宫刘天君家的接天树"
+    },
+    {
+      "shot_id": "S005",
+      "cue_idx": 9,
+      "cue_start": 41.7,
+      "cue_text": "玉帝当即差火得星君前去讨要。",
+      "anchor": "玉帝当即差火德星君前去讨要，谁料刘天君把脑袋一摇"
+    },
+    {
+      "shot_id": "S006",
+      "cue_idx": 13,
+      "cue_start": 52.56,
+      "cue_text": "玉帝回朝之后，龙岩大怒，脱口而出一句，我身为三界",
+      "anchor": "玉帝回朝之后，龙颜大怒，脱口而出一句"
+    },
+    {
+      "shot_id": "S007",
+      "cue_idx": 15,
+      "cue_start": 61.44,
+      "cue_text": "去他家投胎当后人，此生足矣，话音未落，满朝仙清齐",
+      "anchor": "话音未落，满朝仙卿齐齐跪倒"
+    },
+    {
+      "shot_id": "S008",
+      "cue_idx": 18,
+      "cue_start": 71.46,
+      "cue_text": "玉帝万般无奈，只得分出一魂，金光一闪，投胎到刘天",
+      "anchor": "玉帝万般无奈，只得分出一魂"
+    },
+    {
+      "shot_id": "S009",
+      "cue_idx": 20,
+      "cue_start": 80.76,
+      "cue_text": "接天术便心生欢喜，日日香花供养。",
+      "anchor": "长生三岁游园，一见接天树便心生欢喜"
+    },
+    {
+      "shot_id": "S010",
+      "cue_idx": 21,
+      "cue_start": 84.12,
+      "cue_text": "树中七宝如来，哪里感受玉帝的大礼，便化作一位道人",
+      "anchor": "树中七宝如来哪里敢受玉帝的大礼"
+    },
+    {
+      "shot_id": "S011",
+      "cue_idx": 22,
+      "cue_start": 88.08,
+      "cue_text": "，在树下点化他长生打碎弥障，照见前世真身。",
+      "anchor": "长生打碎迷障，照见前世真身"
+    },
+    {
+      "shot_id": "S012",
+      "cue_idx": 26,
+      "cue_start": 104.76,
+      "cue_text": "这正是一念贪念起，万劫仙辕洞，纵是天地身，也",
+      "anchor": "这正是一念贪念起，万劫仙缘动"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S001",
+      "role": "cover",
+      "start_anchor": "咱们今天这段，说出来您绝对不信",
+      "narration": "咱们今天这段，说出来您绝对不信——执掌三界万劫的玉皇大天尊，居然动了凡心，要给别人当儿子。",
+      "visual": "封面图，钩子期展示",
+      "image_prompt": null,
+      "image_filename": "cover/COVER.png",
+      "image_source": "user-provided",
+      "audio_start": 0.06,
+      "audio_end": 9.18,
+      "start": 0.06,
+      "end": 9.18,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S002",
+      "role": "正文",
+      "start_anchor": "那是隋炀帝年间，玉帝在兜率宫设下蟠桃大宴",
+      "narration": "那是隋炀帝年间，玉帝在兜率宫设下蟠桃大宴，普请五方天君。酒过三巡，玉帝忽然龙颜微叹，说自己坐了五百劫天帝，日夜操劳，还不如西方佛国清闲自在。",
+      "visual": "兜率宫蟠桃大宴：仙官云列，玉液金壶，玉帝居中却面带倦色，西方佛国祥光遥遥相对",
+      "image_prompt": null,
+      "image_filename": "images/S001.png",
+      "image_source": "generate",
+      "audio_start": 9.18,
+      "audio_end": 23.82,
+      "start": 9.18,
+      "end": 23.82,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S003",
+      "role": "正文",
+      "start_anchor": "正说着，忽见正南方向一道金光冲破云霄",
+      "narration": "正说着，忽见正南方向一道金光冲破云霄，照得整个凌霄宝殿亮如白昼。玉帝龙目定睛一看，问左右：这异光从何而来？",
+      "visual": "凌霄宝殿金光破云：正南方向一道金光照彻凌霄，仙卿皆起，玉帝龙目远瞩",
+      "image_prompt": null,
+      "image_filename": "images/S002.png",
+      "image_source": "generate",
+      "audio_start": 23.82,
+      "audio_end": 33.36,
+      "start": 23.82,
+      "end": 33.36,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S004",
+      "role": "正文",
+      "start_anchor": "葛天君出班启奏：那是南方巽宫刘天君家的接天树",
+      "narration": "葛天君出班启奏：那是南方巽宫刘天君家的接天树，千年万载，天天生出七宝，所以才有这等神光。",
+      "visual": "葛天君出班启奏 / 接天树七宝流光：仙卿出班捧笏，画面切到南方巽宫一株参天大树，七宝琳琅挂满枝头",
+      "image_prompt": null,
+      "image_filename": "images/S003.png",
+      "image_source": "generate",
+      "audio_start": 33.36,
+      "audio_end": 41.7,
+      "start": 33.36,
+      "end": 41.7,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S005",
+      "role": "正文",
+      "start_anchor": "玉帝当即差火德星君前去讨要，谁料刘天君把脑袋一摇",
+      "narration": "玉帝当即差火德星君前去讨要，谁料刘天君把脑袋一摇：这树是我家传了几十代的宝贝，一动土，七宝散，神光灭，给您也没用。",
+      "visual": "火德星君驾云前讨 / 刘天君摇头拒绝：红衣火德星君御剑而来，刘天君背手立在接天树下，神色坚决",
+      "image_prompt": null,
+      "image_filename": "images/S004.png",
+      "image_source": "generate",
+      "audio_start": 41.7,
+      "audio_end": 52.56,
+      "start": 41.7,
+      "end": 52.56,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S006",
+      "role": "正文",
+      "start_anchor": "玉帝回朝之后，龙颜大怒，脱口而出一句",
+      "narration": "玉帝回朝之后，龙颜大怒，脱口而出一句：我身为三界共主，反倒不如他家子孙能天天享用这宝树！我要是能去他家投胎当后人，此生足矣。",
+      "visual": "玉帝震怒立誓：凌霄宝殿龙颜大怒，玉带顿地，金口一开，金光迸射",
+      "image_prompt": null,
+      "image_filename": "images/S005.png",
+      "image_source": "generate",
+      "audio_start": 52.56,
+      "audio_end": 61.44,
+      "start": 52.56,
+      "end": 61.44,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S007",
+      "role": "正文",
+      "start_anchor": "话音未落，满朝仙卿齐齐跪倒",
+      "narration": "话音未落，满朝仙卿齐齐跪倒：圣人一言，驷马难追，金口玉言，断无反悔之理！",
+      "visual": "满朝仙卿齐齐跪倒：众仙卿俯伏丹墀，高呼金口玉言不可反悔",
+      "image_prompt": null,
+      "image_filename": "images/S006.png",
+      "image_source": "generate",
+      "audio_start": 61.44,
+      "audio_end": 71.46,
+      "start": 61.44,
+      "end": 71.46,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S008",
+      "role": "正文",
+      "start_anchor": "玉帝万般无奈，只得分出一魂",
+      "narration": "玉帝万般无奈，只得分出一魂，金光一闪，投胎到刘天君府上，生下一子，取名刘长生。",
+      "visual": "金光投胎 / 长生出世：一道金光从凌霄射出，直投刘府，产房祥云笼罩，仙童刘长生诞出",
+      "image_prompt": null,
+      "image_filename": "images/S007.png",
+      "image_source": "generate",
+      "audio_start": 71.46,
+      "audio_end": 80.76,
+      "start": 71.46,
+      "end": 80.76,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S009",
+      "role": "正文",
+      "start_anchor": "长生三岁游园，一见接天树便心生欢喜",
+      "narration": "长生三岁游园，一见接天树便心生欢喜，日日香花供养。",
+      "visual": "幼年长生见接天树：童子刘长生立在接天树下，手捧香花，仰头观树，满脸欢喜",
+      "image_prompt": null,
+      "image_filename": "images/S008.png",
+      "image_source": "generate",
+      "audio_start": 80.76,
+      "audio_end": 84.12,
+      "start": 80.76,
+      "end": 84.12,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S010",
+      "role": "正文",
+      "start_anchor": "树中七宝如来哪里敢受玉帝的大礼",
+      "narration": "树中七宝如来哪里敢受玉帝的大礼，便化作一位道人，在树下点化他。",
+      "visual": "道人点化长生：接天树下，一位白发道人盘膝坐定，童子长生跪坐聆听",
+      "image_prompt": null,
+      "image_filename": "images/S009.png",
+      "image_source": "generate",
+      "audio_start": 84.12,
+      "audio_end": 88.08,
+      "start": 84.12,
+      "end": 88.08,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S011",
+      "role": "正文",
+      "start_anchor": "长生打碎迷障，照见前世真身",
+      "narration": "长生打碎迷障，照见前世真身，才知自己当初一念贪心，惹下这段下凡的因果。为了返本还原，他辞别父母，孤身前往蓬莱仙山，饥食青松，渴饮甘泉，重新走一遍修行路。这正是——",
+      "visual": "长生悟道 / 辞别父母 / 独行仙山：长生头顶金光、前世帝王影浮现，拜别父母后，一人一剑行入茫茫仙山",
+      "image_prompt": null,
+      "image_filename": "images/S010.png",
+      "image_source": "generate",
+      "audio_start": 88.08,
+      "audio_end": 104.76,
+      "start": 88.08,
+      "end": 104.76,
+      "alignment_source": "fuzzy-srt-cue-match"
+    },
+    {
+      "id": "S012",
+      "role": "正文",
+      "start_anchor": "这正是一念贪念起，万劫仙缘动",
+      "narration": "这正是——一念贪念起，万劫仙缘动，纵使天帝身，也要走凡笼。",
+      "visual": "定场诗收束：金红色大字缓缓浮现，背景众帝之台与仙山云海，收尾留白定场",
+      "image_prompt": null,
+      "image_filename": "images/S011.png",
+      "image_source": "generate",
+      "audio_start": 104.76,
+      "audio_end": 111.218,
+      "start": 104.76,
+      "end": 111.218,
+      "alignment_source": "fuzzy-srt-cue-match"
+    }
+  ]
+}

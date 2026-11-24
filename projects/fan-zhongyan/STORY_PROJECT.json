@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "project_name": "范仲淹",
+  "track": "history",
+  "content_mode": "factual",
+  "writing_profile": "historical-narrative",
+  "style_id": "historical-realism",
+  "aspect_ratio": "9:16",
+  "voice_mode": "doubao",
+  "last_request": {
+    "stages": {"write": true, "illustrate": true, "draft": false},
+    "image_mode": "storyboard",
+    "scope": "按正文拆 20 镜并产出完整提示词（未生图）"
+  },
+  "artifacts": {
+    "manuscript": "manuscript.txt",
+    "facts": "facts.md",
+    "hooks": "hooks.md",
+    "audio": "narration.mp3",
+    "srt": "transcription_v1/transcript.srt",
+    "storyboard": "STORYBOARD.json",
+    "storyboard_md": "STORYBOARD.md",
+    "semantic_review": null,
+    "plan": null,
+    "draft_result": null
+  },
+  "progress": {
+    "writing": "manuscript_completed",
+    "char_count": 1718,
+    "voice": "narration_completed",
+    "transcription": "srt_verified",
+    "storyboard": "completed_20_shots",
+    "illustration": "prompts_ready_not_generated"
+  },
+  "issues": []
+}

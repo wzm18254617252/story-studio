@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "project_name": "相柳之祸",
+  "track": "shanhaijing",
+  "content_mode": "myth",
+  "writing_profile": "shanhaijing-tale",
+  "style_id": "shanhaijing-gongbi",
+  "style_name": "工笔重彩国风",
+  "aspect_ratio": "9:16",
+  "voice_mode": "doubao",
+  "note": "山海经神话赛道，全流程完成：写作→豆包配音→Coli转录→分镜→生图→剪映草稿。主据《山海经·海外北经》，异文参《大荒北经》（作\"相繇\"）。",
+  "last_request": {
+    "stages": {"write": true, "voice": true, "illustrate": true, "draft": true},
+    "scope": "《相柳之祸》全流程续做：Coli转录(28 cues, 116.448s) → fuzzy锚点对齐13镜 → plan.json → pyJianYingDraft导出剪映草稿"
+  },
+  "source": {
+    "title": "相柳（相繇）",
+    "book": "山海经",
+    "chapter": "海外北经／大荒北经",
+    "group": "A",
+    "note": "A组=山海经原典篇目，可直接讲"
+  },
+  "artifacts": {
+    "manuscript": {
+      "path": "manuscript.txt",
+      "sha256": "9f6bb7d2b5b30bcc6325ebf63a439f10acf77bf771e1efe84582ce67f28718af"
+    },
+    "facts": "facts.md",
+    "hooks": "hooks.md",
+    "audio": {
+      "path": "narration.mp3",
+      "sha256": "5a6b05f3aeb21bf79ef0f26071f25bb5d96da40830220e8451376083b4bb5e72"
+    },
+    "transcription": {
+      "dir": "transcription_v1/",
+      "cues": 28,
+      "duration_s": 116.448,
+      "tool": "coli 0.0.20 sensevoice-small",
+      "review_status": "pending_ASR_errors"
+    },
+    "alignment": {
+      "dir": "alignment_fuzzy_v1/",
+      "shots": 13,
+      "method": "fuzzy-srt-cue-match",
+      "review_status": "pending_semantic"
+    },
+    "storyboard": "STORYBOARD.json",
+    "images_dir": "images/",
+    "image_count": 13,
+    "plan": "edit/v1/plan.json",
+    "draft": {
+      "draft_name": "shanhaijing-xiangliu_v1",
+      "draft_path": "/Users/wzm/Movies/JianyingPro/User Data/Projects/com.lveditor.draft/shanhaijing-xiangliu_v1",
+      "backend": "pyJianYingDraft 0.3.1",
+      "duration_s": 116.467,
+      "audio": true,
+      "subtitles": false,
+      "motion": "frame_sampled_easing"
+    }
+  },
+  "progress": {
+    "writing": "completed",
+    "char_count": 500,
+    "voice": "completed_116.448s",
+    "transcription": "completed_28cues",
+    "alignment": "completed_fuzzy_13shots",
+    "storyboard": "completed_13_shots_timed",
+    "illustration": "completed_13_images",
+    "draft": "exported_shanhaijing-xiangliu_v1"
+  },
+  "issues": [
+    "ASR 有若干识别错误（海外北京/海外北经、象柳/相柳、雨/禹等），字幕仅用于时间定位，不用于成片上屏",
+    "相柳'人面'被渲染为龙首、图片带平台'AI生成'水印；draft未自动处理",
+    "短镜 S007(4.38s) / S013(4.25s) 已关闭 cut_punch，draft 节奏可能略紧"
+  ]
+}
