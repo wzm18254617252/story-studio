@@ -1,0 +1,4 @@
+{
+  "status": "review_required",
+  "reason": "S002: boundary context not reliably matched; review local audio/SRT"
+}
