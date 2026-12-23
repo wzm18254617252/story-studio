@@ -1,0 +1,35 @@
+{
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "9:16",
+  "style": "工笔重彩国风，墨线勾勒加矿物重彩填色，石青石绿朱砂赭石主色，9:16竖构图。",
+  "character_locks": {
+    "xuanming": "七岁男童太子玄明，圆润童脸，眉清目秀，头顶单发髻戴金色小冠，身穿朱红色团龙纹锦袍配金色绣线与青蓝滚边，体格幼小。",
+    "envoy": "中年异域男子使臣，高鼻深目，黑色卷曲络腮胡须，头缠赭红色头巾戴异域帽，身穿赭石色配墨绿边的异域长袍。",
+    "king": "中年国王，端庄威严，头戴金色皇冠，身穿金黄色团龙纹龙袍配墨绿滚边，面容威严有黑色胡须。"
+  },
+  "shots": [
+    {"id": "S001", "roles": ["xuanming", "king"], "refs": ["xuanming", "king"], "prompt": "金殿前广场高高悬挂一面巨大青铜铜鼓，{king}端坐龙椅，{xuanming}退到百步开外，左手挽弓右手搭箭，神情专注。庄重对称构图，云纹雕梁，殿内庄严。无字幕无水印。"},
+    {"id": "S002", "roles": ["xuanming", "envoy"], "refs": ["xuanming", "envoy"], "prompt": "金殿之上，{xuanming}转头向{envoy}发问，使臣上前应答。金殿背景，文武百官分列两侧。无字幕无水印。"},
+    {"id": "S003", "roles": ["envoy"], "refs": ["envoy"], "prompt": "金殿近景，{envoy}一撇嘴，露出傲然自得的神情，自信满满。使臣半身特写，金殿背景虚化。无字幕无水印。"},
+    {"id": "S004", "roles": ["envoy"], "refs": ["envoy"], "prompt": "金殿近景，{envoy}竖起一根手指傲然反将一军，神情轻蔑。使臣半身特写。无字幕无水印。"},
+    {"id": "S005", "roles": ["xuanming", "envoy"], "refs": ["xuanming", "envoy"], "prompt": "金殿之上，{xuanming}逼近一步再次发问，目光锐利，{envoy}在旁应对。两人对峙构图。无字幕无水印。"},
+    {"id": "S006", "roles": ["xuanming", "envoy"], "refs": ["xuanming", "envoy"], "prompt": "金殿近景，{envoy}微微冷笑，轻蔑地低头打量面前的七岁孩童{xuanming}，孩童仰头面对使臣。一人高大一人幼小的对比构图。无字幕无水印。"},
+    {"id": "S007", "roles": ["xuanming", "envoy"], "refs": ["xuanming", "envoy"], "prompt": "金殿之上，{xuanming}双目圆睁一瞪，伸出手指着{envoy}，放狠话，神情坚决凌厉。小太子近景特写，使臣在侧。无字幕无水印。"},
+    {"id": "S008", "roles": ["envoy"], "refs": ["envoy"], "prompt": "金殿近景，{envoy}仍在冷笑，抱臂而立，浑然不觉危险将至。使臣半身特写。无字幕无水印。"},
+    {"id": "S009", "roles": ["xuanming"], "refs": ["xuanming"], "prompt": "金殿广场，{xuanming}双手拉满强弓，弓弦拉成满月，利箭离弦飞射而出，动作果决有力。动态构图，小太子侧身瞄准。无字幕无水印。"},
+    {"id": "S010", "roles": ["xuanming"], "refs": ["xuanming"], "prompt": "巨大青铜铜鼓被一箭射穿，鼓面破开一个通透的圆洞，利箭贯穿鼓身，{xuanming}在远处拉弓的身姿。铜鼓特写与远景结合。无字幕无水印。"},
+    {"id": "S011", "roles": [], "refs": [], "prompt": "巨大青铜铜鼓特写，箭头从铜鼓另一侧钻出，整支箭连同羽毛整个没入鼓中，鼓面纹理与贯穿的箭清晰。无人物，器物质感工笔描绘。无字幕无水印。"},
+    {"id": "S012", "roles": ["king"], "refs": ["king"], "prompt": "金殿之上，满朝文武哗然沸腾纷纷起身齐声喝彩，{king}端坐龙椅露出欣喜。群臣欢腾的宏大场面，对称构图。无字幕无水印。"},
+    {"id": "S013", "roles": ["king"], "refs": ["king"], "prompt": "金殿龙椅前，{king}大喜从龙椅上站起，龙颜舒展，双手微抬，身形挺拔威严。国王全身像，金黄龙袍鲜明。无字幕无水印。"},
+    {"id": "S014", "roles": ["xuanming", "envoy"], "refs": ["xuanming", "envoy"], "prompt": "金殿之上，{xuanming}回头一指发愣的{envoy}，厉声下令斩首，小太子神情威严，使臣面露惊愕。两人互动构图。无字幕无水印。"},
+    {"id": "S015", "roles": ["xuanming", "envoy"], "refs": ["xuanming", "envoy"], "prompt": "金殿之上，刀斧手应声上前押住{envoy}，{xuanming}在一旁下令，刀斧手甲胄鲜明。行刑前的紧张场面，画面庄重不血腥。无字幕无水印。"},
+    {"id": "S016", "roles": ["envoy"], "refs": ["envoy"], "prompt": "金殿之上，刀斧手手起刀落，{envoy}伏法倒地，画面含蓄庄重，不渲染血腥，仅以刀具与身形暗示。工笔重彩处理克制。无字幕无水印。"},
+    {"id": "S017", "roles": ["xuanming"], "refs": ["xuanming"], "prompt": "金殿之上，{xuanming}端坐高处传唤蕃兵，语义威严，几名异域蕃兵战战兢兢跪地听训。小太子居高临下的构图。无字幕无水印。"},
+    {"id": "S018", "roles": ["xuanming"], "refs": ["xuanming"], "prompt": "金殿之上，{xuanming}居高临下抬起手掌，赦免蕃兵命其回国传话进贡，神情从容威严。小太子全身像，跪地蕃兵在下方。无字幕无水印。"},
+    {"id": "S019", "roles": ["xuanming"], "refs": ["xuanming"], "prompt": "金殿之上，{xuanming}目光凌厉，扬手宣告大军压境的威慑，神情果决，气势逼人。小太子近景，英气勃发。无字幕无水印。"},
+    {"id": "S020", "roles": [], "refs": [], "prompt": "金殿门口，几名异域蕃兵吓得魂飞魄散，抱头鼠窜连滚带爬逃出大殿，动态慌乱，衣袍翻飞。无主要人物特写，群像动态构图。无字幕无水印。"},
+    {"id": "S021", "roles": ["king"], "refs": ["king"], "prompt": "王宫大殿大摆庆功宴，{king}与群臣举杯同庆，灯火辉煌，觥筹交错，宴席丰盛。宏大喜庆场面，暖色调，对称构图。无字幕无水印。"},
+    {"id": "S022", "roles": ["king"], "refs": ["king"], "prompt": "金殿欢庆的全景远景，{king}与群臣同庆的场面渐远，余韵悠长，说书人式收尾画面庄重。无字幕无水印。"}
+  ]
+}

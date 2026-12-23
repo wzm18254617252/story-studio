@@ -1,0 +1,28 @@
+{
+  "episode": 5,
+  "style": "工笔重彩国风，墨线勾勒加矿物重彩填色，石青石绿朱砂赭石主色，9:16竖构图",
+  "note": "角色形象描述在每一镜的prompt中原样重复，并配合定妆锚点图做图生图参考，确保跨镜头一致，不换装不换容貌。",
+  "characters": {
+    "xuanming": {
+      "name": "七岁太子玄明",
+      "anchor_image": "images5/anchors/xuanming.png",
+      "anchor_url": "https://cos-platform-outputs.agnes-ai.cn/images/i2i/task_jZGXWzF9uke6z7m3cJN0TdgILSdh15FH/output.png",
+      "lock_description": "七岁男童太子玄明，圆润童脸，眉清目秀，头顶单发髻戴金色小冠，身穿朱红色团龙纹锦袍配金色绣线与青蓝滚边，面容天真英气，体格幼小。始终同一套红袍金冠形象，不变色不换装。",
+      "from_ep4": "S021 童子发髻锦衣华服"
+    },
+    "envoy": {
+      "name": "西蕃国使臣",
+      "anchor_image": "images5/anchors/envoy.png",
+      "anchor_url": "https://cos-platform-outputs.agnes-ai.cn/images/i2i/task_mBLbOQPHxJEzEClzwcymQihEVfAF4Aov/output.png",
+      "lock_description": "中年异域男子使臣，高鼻深目，黑色卷曲络腮胡须，头缠赭红色头巾戴异域帽，身穿赭石色配墨绿边的异域长袍，神情傲慢轻蔑。始终同一套赭袍头巾形象。",
+      "from_ep4": "S001 高鼻深目异域使臣"
+    },
+    "king": {
+      "name": "国王",
+      "anchor_image": "images5/anchors/king.png",
+      "anchor_url": "https://cos-platform-outputs.agnes-ai.cn/images/i2i/task_i8L4NC0pvGHv3b7OZtAsUDou5IEkEch8/output.png",
+      "lock_description": "中年国王，端庄威严，头戴金色皇冠，身穿金黄色团龙纹龙袍配墨绿滚边，面容威严有黑色胡须。始终同一套金黄龙袍形象，不变色不换装（即使震怒也不换袍色）。",
+      "from_ep4": "S001 金黄龙袍端坐龙椅"
+    }
+  }
+}
