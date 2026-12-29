@@ -1,0 +1,216 @@
+{
+  "mode": "storyboard",
+  "style_id": "historical-realism",
+  "aspect_ratio": "9:16",
+  "timing_status": "aligned",
+  "timing_basis": "transcription_v1/transcript.srt",
+  "opening_image_from_video_start": true,
+  "target_shots": 18,
+  "audio": "narration.mp3",
+  "characters": [
+    {"id": "pamela_werner", "name": "帕梅拉·沃纳", "role": "被害少女", "period": "1937年", "appearance": "约19-20岁，英国少女，浅色呢外套与西式连衣裙，短发，清瘦安静"},
+    {"id": "werner", "name": "倭纳", "role": "前英国外交官、汉学家（帕梅拉之父）", "period": "1937-1940年代", "appearance": "约60岁，灰白头发，圆框眼镜，深色西装或中式长衫，清瘦执拗"},
+    {"id": "french", "name": "保罗·法兰奇", "role": "英国作家", "period": "2011年", "appearance": "约40多岁英国男子，便装，戴白棉手套翻阅档案"},
+    {"id": "dentist", "name": "外籍牙医", "role": "被指认的嫌疑人", "period": "1930年代", "appearance": "中年外籍男子，西装，仅在证物照片/招牌边缘出现"}
+  ],
+  "shots": [
+    {
+      "id": "S001", "image_filename": "S001.png",
+      "narration": "1937年1月，北平。城墙根下，一具少女的尸体被人发现。19岁，英国人，死状极惨。",
+      "start_anchor": "1937年1月，北平", "cue_ids": [1, 2, 3],
+      "audio_start": 0.24, "audio_end": 12.0, "display_start": 0.0, "display_end": 12.0,
+      "description": "1937年寒冬深夜，北平古城墙根下，巡警提马灯围住一具白布覆盖的遗体，远处狐狸塔（东南角楼）巨大剪影。",
+      "shot_size": "中广景", "viewpoint": "平视微俯",
+      "character_ids": [],
+      "prompt": "1937年1月，民国时期北平，寒冬深夜的古城墙根下。老北平东南角楼（俗称狐狸塔）在远处形成巨大暗影，城墙青砖斑驳，墙根荒草结霜。几名身穿民国黑色警服、戴大檐帽的巡警提着马灯围在一具用白布覆盖的遗体旁，一人蹲下查看，一人举灯照明，橘黄灯光在大片灰蓝夜色里圈出一小片亮区。前景是低矮枯草与被踩乱的土路，中景是覆盖的遗体与警察，远景是城墙与角楼轮廓。低至中低饱和度，灰蓝夜色配局部暖灯火，面部与手部受光明确，暗部保留细节，电影剧照质感，细腻写实，轻微颗粒。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S002", "image_filename": "S002.png",
+      "narration": "死者叫帕梅拉·沃纳。她的父亲倭纳，是前英国外交官，也是研究中国神话的汉学家，在北平教书、写书，一住大半辈子。",
+      "start_anchor": "死者叫帕梅拉·沃纳", "cue_ids": [4, 5],
+      "audio_start": 12.0, "audio_end": 22.62, "display_start": 12.0, "display_end": 22.62,
+      "description": "1930年代北平英式洋房书房午后，帕梅拉与父亲倭纳在书架旁自然交谈。",
+      "shot_size": "中景", "viewpoint": "平视",
+      "character_ids": ["pamela_werner", "werner"],
+      "prompt": "1930s 北平，一处英式洋房的书房内，午后侧光。一位约二十岁的英国少女帕梅拉·沃纳站在书架旁，浅色呢外套与西式连衣裙，短发，神情安静；她身旁是一位约六十岁的英国学者倭纳，灰白头发、戴圆框眼镜、身着深色三件套西装，手持一本旧书。身后木质书架上排满中西文书籍与一叠线装书，桌上有打字机与茶具。人物正自然交谈，不看镜头。暖灰亮部、偏冷暗部，低饱和，写实油画般细腻色层，柔和边缘。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S003", "image_filename": "S003.png",
+      "narration": "谁都想不到，这样一个体面家庭，会以这种方式被写进历史。",
+      "start_anchor": "谁都想不到", "cue_ids": [6],
+      "audio_start": 22.62, "audio_end": 27.48, "display_start": 22.62, "display_end": 27.48,
+      "description": "英式洋房客厅黄昏，老学者背影独坐，桌上相框与摊开的信，气氛骤冷。",
+      "shot_size": "中景", "viewpoint": "侧逆光",
+      "character_ids": ["werner"],
+      "prompt": "1930s 北平英式洋房客厅，黄昏。壁炉未燃、窗帘半掩，一张深色木桌上摆着相框、瓷器和一封摊开的信；一位英国老学者身着深色西装，背影坐在扶手椅上，肩背微驼，望着窗外。空旷客厅只有一人，气氛沉静而骤冷。暖灰与灰褐基调，侧逆光勾出椅背轮廓，暗部厚重。写实电影剧照质感。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S004", "image_filename": "S004.png",
+      "narration": "发现尸体的地方，叫狐狸塔——老北平东南角的一座箭楼。那一带，埋着几十年前义和团事变里丧命的外国人。",
+      "start_anchor": "发现尸体的地方，叫狐狸塔", "cue_ids": [7, 8],
+      "audio_start": 27.48, "audio_end": 36.9, "display_start": 27.48, "display_end": 36.9,
+      "description": "北平东南角楼（狐狸塔）黄昏全景，城墙纵深延伸，墙根荒地散落旧石碑十字架残迹。",
+      "shot_size": "远景", "viewpoint": "高视角",
+      "character_ids": [],
+      "prompt": "1937年 北平 东南角楼（俗称狐狸塔）黄昏全景。厚重的明代城墙沿画面纵深延伸，砖缝斑驳、墙头生草，角楼为多层砖木箭楼，飞檐与垛口清晰；墙根下一片荒芜空地，散落枯草与几方倾颓的旧石碑、十字架残迹（暗示早年义和团事变遇难者墓地）。天色铅灰，远处城楼轮廓隐入薄雾。前景荒地，中景城墙与角楼，远景屋脊。低饱和烟灰与灰褐，冷调环境光。写实历史电影质感。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S005", "image_filename": "S005.png",
+      "narration": "一个外国少女，又死在这片墙根下，像是某种不祥的轮回。案子一开始，线索并不少。",
+      "start_anchor": "一个外国少女，又死在这片墙根下", "cue_ids": [9, 10],
+      "audio_start": 36.9, "audio_end": 43.74, "display_start": 36.9, "display_end": 43.74,
+      "description": "城墙根清晨薄雾近景，荒草间斜倚一辆1930年代女式自行车，旁有半没入土的十字架石碑。",
+      "shot_size": "近景", "viewpoint": "平视",
+      "character_ids": [],
+      "prompt": "1937年 北平 城墙根近景，清晨薄雾。荒草间斜倚着一辆1930年代的黑色女式自行车，旁边是半没入土的旧十字架石碑，霜色草叶。远处城墙模糊。冷灰调，柔和散射光，物件质感清晰（铁锈、石面、皮革车座）。写实、克制。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S006", "image_filename": "S006.png",
+      "narration": "警方顺着两条线查。一条，是一个她认识的外国男人；另一条，是一个疯狂追求她的中国青年。两条线，都指向她失踪前的那个傍晚。",
+      "start_anchor": "警方顺着两条线查", "cue_ids": [11, 12],
+      "audio_start": 43.74, "audio_end": 53.52, "display_start": 43.74, "display_end": 53.52,
+      "description": "民国警察局夜间，两名警官俯身研究桌上案卷与两帧人物照片（外籍男子、中国青年）。",
+      "shot_size": "中景", "viewpoint": "平视微俯",
+      "character_ids": [],
+      "prompt": "1937年 北平 民国警察局办公室，夜间。宽大木桌上一盏绿罩台灯，摊开的案卷、现场照片、两帧人物照片（一名外籍中年男子、一名中国青年学生），旁边是钢笔与放大镜。两名穿民国警服的中年警官俯身研究，一人手指照片，一人记录。墙面挂着旧地图。暖黄台灯与灰蓝暗部对比，人物面部受光。写实电影剧照。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S007", "image_filename": "S007.png",
+      "narration": "可越查，越像一团乱麻。凶手若是外国人，得交他本国领事去审；若是中国人，又归中国法庭。",
+      "start_anchor": "可越查，越像一团乱麻", "cue_ids": [13, 14],
+      "audio_start": 53.52, "audio_end": 62.28, "display_start": 53.52, "display_end": 62.28,
+      "description": "英国领事馆会客厅，中方官员与英方领事官员长桌相对而坐，桌上文件印章，气氛僵持。",
+      "shot_size": "中景", "viewpoint": "平视",
+      "character_ids": [],
+      "prompt": "1937年 北平 英国领事馆会客厅，白天侧光。一张深色长桌两侧，中方官员（长衫与中山装）与英方领事官员（西装）相对而坐，桌上是摊开的文件、印章与茶杯；双方神情克制，气氛僵持。高窗透入灰白天光，木质护墙板，吊灯。低饱和暖灰与冷调，克制的明暗。写实。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S008", "image_filename": "S008.png",
+      "narration": "一桩命案，几套规矩，谁都怕先低头。证据在几拨人手里转来转去，就是拼不成一张完整的网。",
+      "start_anchor": "一桩命案，几套规矩", "cue_ids": [15, 16],
+      "audio_start": 62.28, "audio_end": 71.82, "display_start": 62.28, "display_end": 71.82,
+      "description": "桌面俯拍近景，散乱电报、口供、现场照片、护照印章放大镜，几只手推递文件。",
+      "shot_size": "近景", "viewpoint": "俯拍",
+      "character_ids": [],
+      "prompt": "1937年 卷宗桌面俯拍近景。深色木桌上散乱铺开：电报抄件、手写口供、现场照片、护照与证件、几枚印章、放大镜、钢笔与墨水瓶，纸张边缘卷曲泛黄，几只手正把文件推来递去。暖色台灯从一角照入，形成明暗过渡。低饱和，旧纸赭黄与墨黑。极高细节写实，微距质感。9:16俯拍竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S009", "image_filename": "S009.png",
+      "narration": "父亲倭纳等不及了。他不信官方的说法，自己掏钱雇人，一条线一条线地追。女儿的案子，成了他后半生唯一的事。",
+      "start_anchor": "父亲倭纳等不及了", "cue_ids": [17, 18, 19],
+      "audio_start": 71.82, "audio_end": 81.06, "display_start": 71.82, "display_end": 81.06,
+      "description": "倭纳深夜书房伏案比对文件，身后软木板钉满地图照片线索，暖灯。",
+      "shot_size": "中景", "viewpoint": "平视",
+      "character_ids": ["werner"],
+      "prompt": "1930s 北平 老学者倭纳的书房，深夜。约六十岁的倭纳身着深色长衫外罩西装，伏在书桌前，就着一盏绿色台灯比对文件，眉头紧锁；身后软木板上钉满地图、照片与红笔标注的纸条，桌角堆着厚厚的卷宗与退信。窗外漆黑。暖黄灯光集中在面部与桌面，四周深灰暗部，写实油画般色层。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S010", "image_filename": "S010.png",
+      "narration": "1937年6月，英方验尸官终于给出结论：帕梅拉被身份不明的人杀害，凶手可能是中国人。",
+      "start_anchor": "1937年6月，英方验尸官", "cue_ids": [20, 21],
+      "audio_start": 81.06, "audio_end": 89.82, "display_start": 81.06, "display_end": 89.82,
+      "description": "英式验尸法庭，验尸官起身宣读文件，旁听席稀疏中外人士，凝重。",
+      "shot_size": "中景", "viewpoint": "平视",
+      "character_ids": [],
+      "prompt": "1937年 北平 英式验尸法庭，白天。木质审判台后，一位身着法袍、戴假发的英方验尸官起身宣读文件，手持纸张；台下稀疏坐着中外旁听者与记录员，神情凝重。高窗透入灰白冷光，木质护墙、吊灯。低饱和灰褐与冷灰，克制的侧光。写实电影剧照。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S011", "image_filename": "S011.png",
+      "narration": "话说得含含糊糊，凶手一个没抓。更戏剧性的是，结论出来不到两周，卢沟桥的枪声响了。",
+      "start_anchor": "话说得含含糊糊", "cue_ids": [22, 23],
+      "audio_start": 89.82, "audio_end": 96.48, "display_start": 89.82, "display_end": 96.48,
+      "description": "1937年7月卢沟桥与宛平城清晨战云，石桥、士兵剪影、城墙方向升起硝烟。",
+      "shot_size": "远景", "viewpoint": "平视",
+      "character_ids": [],
+      "prompt": "1937年7月 卢沟桥与宛平城，清晨战云。古老的石拱桥横跨永定河，桥栏石狮隐约；远处宛平城墙与城楼，稀疏士兵持枪的身影，硝烟自城墙方向升起，天色铅灰。前景河滩与桥栏，中景士兵剪影，远景城墙与烟。低饱和烟灰与灰蓝，冷调，压抑而克制。写实战争纪实质感。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S012", "image_filename": "S012.png",
+      "narration": "战争一来，这桩命案就像被按进了水里，再没浮上来。档案封存，证人四散。",
+      "start_anchor": "战争一来", "cue_ids": [24, 25],
+      "audio_start": 96.48, "audio_end": 102.96, "display_start": 96.48, "display_end": 102.96,
+      "description": "昏暗档案库房，连排木架堆满卷宗，职员把贴标签纸箱封口落锁，尘埃在光柱中浮动。",
+      "shot_size": "中景", "viewpoint": "平视",
+      "character_ids": [],
+      "prompt": "1930年代末 北平 档案库房，昏暗。高大连排木架上堆满卷宗与纸箱，尘埃在斜射光柱中浮动；一名身着长衫的职员正把一只贴有标签的纸箱封口、落锁，神情漠然。铁柜与木架形成纵深。低调，暖黄余光与冷灰暗部，颗粒感。写实。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S013", "image_filename": "S013.png",
+      "narration": "倭纳的申诉一封封石沉大海。他一直到病死在北平，也没等到一句答案。故事到这儿，似乎就该以\"悬案\"收场了。",
+      "start_anchor": "倭纳的申诉一封封石沉大海", "cue_ids": [26, 27, 28],
+      "audio_start": 102.96, "audio_end": 111.84, "display_start": 102.96, "display_end": 111.84,
+      "description": "冬日傍晚老宅，年迈倭纳独坐窗边，膝上退回的信件，桌上堆满未拆信与旧照片。",
+      "shot_size": "中景", "viewpoint": "平视",
+      "character_ids": ["werner"],
+      "prompt": "1940s 北平 老宅室内，冬日傍晚。年迈的倭纳（七十余岁、白发、清瘦）身着中式长衫独坐在窗边木椅上，膝上摊着几封退回的信件，桌上堆满未拆的信封与旧照片，他低头凝视，神情疲惫而执拗。窗外萧瑟灰天。侧窗冷光与室内微弱暖灯，低饱和，写实且克制。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S014", "image_filename": "S014.png",
+      "narration": "但七十四年后，转机来了。英国作家保罗·法兰奇翻出尘封的卷宗，写成《午夜北平》。",
+      "start_anchor": "但七十四年后，转机来了", "cue_ids": [29, 30],
+      "audio_start": 111.84, "audio_end": 119.4, "display_start": 111.84, "display_end": 119.4,
+      "description": "当代档案馆阅览室，英国作家戴白手套翻阅泛黄旧卷宗，阅读灯与笔记本。",
+      "shot_size": "中景", "viewpoint": "平视微俯",
+      "character_ids": ["french"],
+      "prompt": "当代（2011年）档案馆阅览室，室内。一位约四十多岁的英国男子（作家保罗·法兰奇）戴白色棉手套，在阅览桌前翻看一叠泛黄发脆的旧卷宗，桌上有一盏阅读灯、笔记本与铅笔；背景是成排档案柜。中性偏冷的环境光加局部暖阅读灯，低饱和，纪实摄影质感。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S015", "image_filename": "S015.png",
+      "narration": "他一页页比对当年的口供、验尸记录和证物，最后把矛头指向了一个人——一个常年混在北平社交圈的外国牙医。这个名字，第一次被公开点到。",
+      "start_anchor": "他一页页比对", "cue_ids": [31, 32, 33, 34],
+      "audio_start": 119.4, "audio_end": 130.5, "display_start": 119.4, "display_end": 130.5,
+      "description": "档案桌面微距，泛黄口供与验尸照片、放大镜、旧名片与斑驳牙科诊所招牌边缘（字样模糊）。",
+      "shot_size": "特写", "viewpoint": "俯拍",
+      "character_ids": ["dentist"],
+      "prompt": "当代档案桌面特写，微距。泛黄的口供笔录与1930年代验尸照片、护照影印件摊开，一枚放大镜压在上面，放大出一段手写字迹；画面一角露出旧时的名片与一块斑驳的英文牙科诊所招牌边缘（字样做模糊处理，不可辨认）。阅读灯侧照，纸纹与指纹质感清晰。低饱和，暖光与冷灰。写实。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S016", "image_filename": "S016.png",
+      "narration": "当然，这只是推理，不是判决。法律上，这桩案子到今天，仍然没有结案。可是你看——一个父亲用后半生去追，一个作家在七十四年后把它重新翻开。",
+      "start_anchor": "当然，这只是推理", "cue_ids": [35, 36, 37],
+      "audio_start": 130.5, "audio_end": 141.3, "display_start": 130.5, "display_end": 141.3,
+      "description": "空荡木质法庭，审判席与法槌静置，旁听长椅空无一人，高窗冷光斜落。",
+      "shot_size": "中景", "viewpoint": "平视",
+      "character_ids": [],
+      "prompt": "民国时期空荡的木质法庭，白昼。木质审判席与法槌静置桌上，一排旁听长椅空空如也；一束高窗冷光斜落在审判席上，尘埃浮动。无人宣判，象征悬而未决。低饱和灰褐与冷灰，庄重沉静。写实电影质感。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S017", "image_filename": "S017.png",
+      "narration": "还有一代又一代的人，仍在追问那个夜晚到底发生了什么。档案还在，证物还在，问题也还在。",
+      "start_anchor": "还有一代又一代的人", "cue_ids": [38, 39, 40],
+      "audio_start": 141.3, "audio_end": 151.8, "display_start": 141.3, "display_end": 151.8,
+      "description": "当代档案馆库房纵深，密集架排列向深处，尽头天光落在阅览桌，人影很小地查阅。",
+      "shot_size": "远景", "viewpoint": "纵深透视",
+      "character_ids": [],
+      "prompt": "当代档案馆库房纵深。高高的移动密集架上排满卷宗盒，向画面深处延伸；尽头一束天光落在一张阅览桌上，一个人背对镜头坐在桌前翻阅卷宗，身影很小。冷暖对比，尘埃光柱，低饱和，纵深构图。写实纪实。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    },
+    {
+      "id": "S018", "image_filename": "S018.png",
+      "narration": "也许真相就藏在某一份还没被读透的旧纸堆里，等着下一个不肯放手的人。只要还有人愿意追问，悬案，就永远不会真正结案。这大概就是帕梅拉，留给这个世界最不肯熄灭的一点光。",
+      "start_anchor": "也许真相就藏在", "cue_ids": [41, 42, 43],
+      "audio_start": 151.8, "audio_end": 164.352, "display_start": 151.8, "display_end": 164.352,
+      "description": "清晨阅览桌特写，晨光斜照摊开的泛黄卷宗与老照片，一杯热茶一支钢笔，尘埃在光中轻舞。",
+      "shot_size": "特写", "viewpoint": "平视微俯",
+      "character_ids": [],
+      "prompt": "清晨，档案馆阅览桌特写。柔和晨光从侧窗斜照在一叠摊开的泛黄旧卷宗与一张老照片上，旁边是一杯尚有余温的茶与一支钢笔，纸页边缘被光照亮，尘埃在光中轻舞。暖白光，低饱和，静谧而带希望。写实电影质感。9:16竖版，无字幕无水印无文字。",
+      "generation_status": "not_generated"
+    }
+  ]
+}

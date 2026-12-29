@@ -1,0 +1,536 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration18.mp3",
+  "audio_sha256": "25a886cb67e58898f8b26e354dc99f03de6bc36c23d8ee2b069252165cbccc79",
+  "duration": 251.952,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "09d733de1cca297954294c62b0d20b95af1fe3b55d0e14e45bc44ffb014a0631",
+  "srt_sha256": "3d9f2852107774ed12f6e14954d86a2e1590e06688bc1d4dedb4e7739279e711",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 5.52,
+      "text": "书皆上回上回说道，14岁的玄元太子被父王求入",
+      "token_start": 0,
+      "token_end": 22,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.52,
+      "end": 10.44,
+      "text": "冷宫，幸得窦母元君相救，挟往武当山拜师修行。",
+      "token_start": 22,
+      "token_end": 44,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.44,
+      "end": 15.48,
+      "text": "国王展了正才，出榜四方寻法，乔夫臣春接榜要来奏之",
+      "token_start": 44,
+      "token_end": 68,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 15.48,
+      "end": 20.7,
+      "text": "国王却说一日国王升殿传奏说，武当山樵夫臣",
+      "token_start": 68,
+      "token_end": 88,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 20.7,
+      "end": 23.76,
+      "text": "春见太子接榜来见我主。",
+      "token_start": 88,
+      "token_end": 99,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 23.76,
+      "end": 29.16,
+      "text": "王命宣进山瑚壁王曰，卿纪接榜见孤曾见太",
+      "token_start": 99,
+      "token_end": 118,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 29.16,
+      "end": 34.38,
+      "text": "子否臣春曰，小民日前见一人同一道士入武",
+      "token_start": 118,
+      "token_end": 137,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 34.38,
+      "end": 38.22,
+      "text": "当山去，臣思是太子特来奏王。",
+      "token_start": 137,
+      "token_end": 151,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 38.22,
+      "end": 43.8,
+      "text": "王曰，汝既见二人入山，如可引路孤及今指挥汤伯孝",
+      "token_start": 151,
+      "token_end": 174,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 43.8,
+      "end": 49.02,
+      "text": "为皇中同五百金甲，将卿为引路官去武当山巡见太",
+      "token_start": 174,
+      "token_end": 196,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 49.02,
+      "end": 50.88,
+      "text": "子回来重赏。",
+      "token_start": 196,
+      "token_end": 202,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 50.88,
+      "end": 55.74,
+      "text": "臣春谢恩出朝，同指挥等直往武当山进发。",
+      "token_start": 202,
+      "token_end": 221,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 55.74,
+      "end": 61.38,
+      "text": "入山中见太子头书阴阳角济，端然坐在石壁之下。",
+      "token_start": 221,
+      "token_end": 243,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 61.38,
+      "end": 66.18,
+      "text": "众君向前山乎太子并不发一言，默默而坐。",
+      "token_start": 243,
+      "token_end": 262,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 66.18,
+      "end": 71.46,
+      "text": "汤伯吩咐金甲将相前去扯太子回朝，只见夷霎时间，天",
+      "token_start": 262,
+      "token_end": 286,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 71.46,
+      "end": 76.74,
+      "text": "魂地暗，狂风大作，飞沙走时自北方而来，对面不能",
+      "token_start": 286,
+      "token_end": 309,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 76.74,
+      "end": 79.92,
+      "text": "见人杀时乱纷纷撒江下来。",
+      "token_start": 309,
+      "token_end": 321,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 79.92,
+      "end": 84.9,
+      "text": "金甲将大惊同汤伯等抱头掩耳，走回朝中。",
+      "token_start": 321,
+      "token_end": 340,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 84.9,
+      "end": 90.42,
+      "text": "次日国王生殿汤伯同臣春皇中入建国王问曰，卿",
+      "token_start": 340,
+      "token_end": 361,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 90.42,
+      "end": 94.98,
+      "text": "等到武当山，曾见太子被系下武当子否。",
+      "token_start": 361,
+      "token_end": 379,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 94.98,
+      "end": 100.26,
+      "text": "汤伯奏曰，臣到武当果见太子坐于延壁之下。",
+      "token_start": 379,
+      "token_end": 399,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 100.26,
+      "end": 106.14,
+      "text": "小臣吩咐金甲将向前去请太子回朝太子半言不达。",
+      "token_start": 399,
+      "token_end": 421,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 106.14,
+      "end": 111.48,
+      "text": "一霎时间飞沙走时而来对面不能见人臣等只得走",
+      "token_start": 421,
+      "token_end": 442,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 111.48,
+      "end": 116.76,
+      "text": "回奏之我主国上听罢言曰，继太子在武当山",
+      "token_start": 442,
+      "token_end": 461,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 116.76,
+      "end": 121.92,
+      "text": "，寡人即载着臣春为引道官，同闻武群臣，待与临",
+      "token_start": 461,
+      "token_end": 483,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 121.92,
+      "end": 127.38,
+      "text": "军三千牌驾接太子回朝众臣谢安出朝。",
+      "token_start": 483,
+      "token_end": 500,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 127.38,
+      "end": 132.72,
+      "text": "次日会其众了有臣春为引道官，一路而行，执抵武",
+      "token_start": 500,
+      "token_end": 522,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 132.72,
+      "end": 134.1,
+      "text": "当山进发。",
+      "token_start": 522,
+      "token_end": 527,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 134.1,
+      "end": 139.32,
+      "text": "来到武当山入见太子山胡壁太子曰，劳动众",
+      "token_start": 527,
+      "token_end": 546,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 139.32,
+      "end": 144.54,
+      "text": "卿远来，有何话说，众臣奏曰，臣等领国王旨意",
+      "token_start": 546,
+      "token_end": 567,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 144.54,
+      "end": 147.54,
+      "text": "，特来接千岁车驾回朝。",
+      "token_start": 567,
+      "token_end": 578,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 147.54,
+      "end": 152.88,
+      "text": "太子曰谓离国则可今者谁家木道，安敢望佛法而归",
+      "token_start": 578,
+      "token_end": 600,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 152.88,
+      "end": 158.04,
+      "text": "俗，天地无私，若有一念不敬，可不自取其罪乎。",
+      "token_start": 600,
+      "token_end": 622,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 158.04,
+      "end": 163.2,
+      "text": "众臣等奏曰，谋等闻人子出家学道，先蒙不孝。",
+      "token_start": 622,
+      "token_end": 643,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 163.2,
+      "end": 168.48,
+      "text": "今者千岁执意不回国主老矣，又无在以即位昼夜忧心",
+      "token_start": 643,
+      "token_end": 666,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 168.48,
+      "end": 169.14,
+      "text": "。",
+      "token_start": 666,
+      "token_end": 667,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 169.14,
+      "end": 173.16,
+      "text": "倘有威时则何人可为披马执仗者。",
+      "token_start": 667,
+      "token_end": 682,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 173.16,
+      "end": 176.22,
+      "text": "又何人可为四谓之主乎。",
+      "token_start": 682,
+      "token_end": 693,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 176.22,
+      "end": 181.02,
+      "text": "太子安保不备卿浊之异论众口之功谈乎。",
+      "token_start": 693,
+      "token_end": 711,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 181.02,
+      "end": 186.48,
+      "text": "如此则千岁学道未城，而不幸之名则先诚矣。",
+      "token_start": 711,
+      "token_end": 731,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 186.48,
+      "end": 191.7,
+      "text": "众臣乃千岁之赤子，安敢逆过见而不言乎。",
+      "token_start": 731,
+      "token_end": 750,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 191.7,
+      "end": 194.04,
+      "text": "其千岁参降参详。",
+      "token_start": 750,
+      "token_end": 758,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 194.04,
+      "end": 199.44,
+      "text": "太子闻众臣之言，忍不住塞鞭下泪，一言曰，父王吾子",
+      "token_start": 758,
+      "token_end": 782,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 199.44,
+      "end": 201.6,
+      "text": "即为我一之此久矣。",
+      "token_start": 782,
+      "token_end": 791,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 201.6,
+      "end": 206.52,
+      "text": "曾问我师时云我父王今穗当生义子即位。",
+      "token_start": 791,
+      "token_end": 809,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 206.52,
+      "end": 210.84,
+      "text": "众卿回走我父，不必忧虑卿等请回朝罢。",
+      "token_start": 809,
+      "token_end": 827,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 210.84,
+      "end": 214.62,
+      "text": "但无忌出家，安有再入朝之礼。",
+      "token_start": 827,
+      "token_end": 841,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 214.62,
+      "end": 219.84,
+      "text": "卿等为臣为子者，尽中上不能尽孝，何况出家之人，不",
+      "token_start": 841,
+      "token_end": 865,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 219.84,
+      "end": 222.36,
+      "text": "能故父母之取劳乎。",
+      "token_start": 865,
+      "token_end": 874,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 222.36,
+      "end": 227.58,
+      "text": "倘得天从人怨，他日入道，则我父母皆为佛矣。",
+      "token_start": 874,
+      "token_end": 895,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 227.58,
+      "end": 232.14,
+      "text": "如其不然是由天定亦不能保其议论也。",
+      "token_start": 895,
+      "token_end": 912,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 232.14,
+      "end": 237.42,
+      "text": "卿等勿父多言，坐诉回朝，尽忠府主以尽臣职，倘",
+      "token_start": 912,
+      "token_end": 934,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 237.42,
+      "end": 241.68,
+      "text": "他日我母有弟长成寺位，亦乃卿等府政。",
+      "token_start": 934,
+      "token_end": 952,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 241.68,
+      "end": 246.96,
+      "text": "众臣见太子不从立亦出家，只得拜赐回朝，一路而",
+      "token_start": 952,
+      "token_end": 974,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 246.96,
+      "end": 247.74,
+      "text": "回。",
+      "token_start": 974,
+      "token_end": 976,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 247.74,
+      "end": 249.66,
+      "text": "不知后来如何？",
+      "token_start": 976,
+      "token_end": 983,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 249.66,
+      "end": 251.88,
+      "text": "且听下回分解。",
+      "token_start": 983,
+      "token_end": 990,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 251.88,
+      "end": 251.952,
+      "text": "。",
+      "token_start": 990,
+      "token_end": 991,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

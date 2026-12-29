@@ -1,0 +1,320 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration14.mp3",
+  "audio_sha256": "c8f2bf8aeb066c0cbcd9218c778a9445c083bb613c0d1110483010097c7d34d2",
+  "duration": 147.144,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "97fd54ac2cab61541ea765abad3d2ada77b593950b278fc5b1e5817a0cf9e551",
+  "srt_sha256": "aa8278bc499380dc82991bc53d4064a6d77aefb45383005ae86ebb43db269faa",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.34,
+      "text": "书接上回上回说道，灵鹫山一阵狂风，将国王吹得不知",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.34,
+      "end": 9.12,
+      "text": "去向，皇后与太子值得回朝出榜寻访。",
+      "token_start": 24,
+      "token_end": 41,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.12,
+      "end": 14.1,
+      "text": "却说太子回朝之后，庙乐天尊从半空中同国王下来妙乐",
+      "token_start": 41,
+      "token_end": 65,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 14.1,
+      "end": 19.5,
+      "text": "天尊道，如可用心修行，三年后若有功则我来矣。",
+      "token_start": 65,
+      "token_end": 87,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 19.5,
+      "end": 25.08,
+      "text": "国王唯为听命，昼夜勤苦坐练积则石松可择饮水，",
+      "token_start": 87,
+      "token_end": 109,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 25.08,
+      "end": 27.78,
+      "text": "时光易过不觉三年满矣。",
+      "token_start": 109,
+      "token_end": 120,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 27.78,
+      "end": 33.0,
+      "text": "妙乐天尊一日到来，问道，弟子知道乎王道不知又问",
+      "token_start": 120,
+      "token_end": 143,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 33.0,
+      "end": 38.4,
+      "text": "道知事事乎王又答道，不知又问道之生死乎王",
+      "token_start": 143,
+      "token_end": 163,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 38.4,
+      "end": 43.62,
+      "text": "又答道，不知又问道知有身乎王又答道不知天",
+      "token_start": 163,
+      "token_end": 183,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 43.62,
+      "end": 48.9,
+      "text": "尊见国王天地间之事，拒不知之，时其心死入道，唯唯",
+      "token_start": 183,
+      "token_end": 207,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 48.9,
+      "end": 50.76,
+      "text": "孝道，功成矣。",
+      "token_start": 207,
+      "token_end": 214,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 50.76,
+      "end": 52.56,
+      "text": "王道，何得成功。",
+      "token_start": 214,
+      "token_end": 222,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 52.56,
+      "end": 56.04,
+      "text": "天尊道，子莫知之心灰矣。",
+      "token_start": 222,
+      "token_end": 234,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 56.04,
+      "end": 61.56,
+      "text": "王道吾更当如何天尊道，次如五道祥云入中天参",
+      "token_start": 234,
+      "token_end": 255,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 61.56,
+      "end": 62.46,
+      "text": "玉皇。",
+      "token_start": 255,
+      "token_end": 258,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 62.46,
+      "end": 65.94,
+      "text": "国王听罢，叩头拜谢，同天尊上天。",
+      "token_start": 258,
+      "token_end": 274,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 65.94,
+      "end": 69.3,
+      "text": "先至三清阁，参见三清，三清庆贺。",
+      "token_start": 274,
+      "token_end": 290,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 69.3,
+      "end": 74.82,
+      "text": "次日早朝玉帝生殿，重真君朝罢，三清初班奏道，臣有",
+      "token_start": 290,
+      "token_end": 314,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 74.82,
+      "end": 80.04,
+      "text": "妙乐天尊收依弟子乃西峡国王修行得道者，来见我",
+      "token_start": 314,
+      "token_end": 336,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 80.04,
+      "end": 85.44,
+      "text": "主玉帝听罢命宣进国王三呼必地问众仙，当风何",
+      "token_start": 336,
+      "token_end": 357,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 85.44,
+      "end": 90.12,
+      "text": "绝众仙奏道，此时我主亦魂化身，任主自才。",
+      "token_start": 357,
+      "token_end": 377,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 90.12,
+      "end": 94.98,
+      "text": "玉帝闻奏大惊教国王抬头一见国王美貌心中大月，即封",
+      "token_start": 377,
+      "token_end": 401,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 94.98,
+      "end": 100.44,
+      "text": "国王今却化身荡魔天尊，造以九天千软府掌管本",
+      "token_start": 401,
+      "token_end": 422,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 100.44,
+      "end": 105.72,
+      "text": "天宫管三十六元天将赐黑龙袍一领七星剑一把七",
+      "token_start": 422,
+      "token_end": 443,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 105.72,
+      "end": 109.56,
+      "text": "宝观一顶，绣敦同坐同入同行。",
+      "token_start": 443,
+      "token_end": 457,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 109.56,
+      "end": 115.02,
+      "text": "国王谢恩玉帝大赦颜宴，庆贺朝散不提，却说上帝次",
+      "token_start": 457,
+      "token_end": 480,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 115.02,
+      "end": 116.28,
+      "text": "日去太阳宫。",
+      "token_start": 480,
+      "token_end": 486,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 116.28,
+      "end": 121.74,
+      "text": "邓化出街祖师上帝见并无三十六元天将问邓化道，玉",
+      "token_start": 486,
+      "token_end": 509,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 121.74,
+      "end": 126.0,
+      "text": "帝封某在此掌管三六元天将，为何不见一将。",
+      "token_start": 509,
+      "token_end": 529,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 126.0,
+      "end": 131.4,
+      "text": "邓化禀道，元日乃是玉帝一魂化身掌管，因其一滩堕",
+      "token_start": 529,
+      "token_end": 552,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 131.4,
+      "end": 135.96,
+      "text": "去凡间，无人在此，故此天将拒下凡间去了。",
+      "token_start": 552,
+      "token_end": 572,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 135.96,
+      "end": 141.12,
+      "text": "祖师道既有此情，某当来日面君不提这三十六元天",
+      "token_start": 572,
+      "token_end": 594,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 141.12,
+      "end": 145.68,
+      "text": "将究竟去了何处，祖师面君之后，玉帝又怎样发落，且",
+      "token_start": 594,
+      "token_end": 618,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 145.68,
+      "end": 147.144,
+      "text": "听下回分解。",
+      "token_start": 618,
+      "token_end": 624,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

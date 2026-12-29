@@ -1,0 +1,473 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration13.mp3",
+  "audio_sha256": "2c82faaf8fb1870ff0990745c93f9c843888e0e3417ed72e737abb5b3a9e30ec",
+  "duration": 211.176,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "ecae92966119db88394ed02df7aec81804d6de1d4f56ef650dc998323a3c6411",
+  "srt_sha256": "c30ad8b220cbf4fc7e02520eff366f64439a5de3c44d345367cec82782840812",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.52,
+      "text": "书接上回上回说道，道士在空中只明灵鹫山，国王唯",
+      "token_start": 0,
+      "token_end": 23,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.52,
+      "end": 10.14,
+      "text": "唯一命，在清华庭上坐下，要向群臣宣告大事。",
+      "token_start": 23,
+      "token_end": 44,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.14,
+      "end": 15.66,
+      "text": "国王对群臣言道，孤今弃国出家，去灵鹫山，如等重臣",
+      "token_start": 44,
+      "token_end": 68,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 15.66,
+      "end": 21.36,
+      "text": "不必随驾，可回朝立孤太子继昌即位，各以忠心服国，",
+      "token_start": 68,
+      "token_end": 92,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 21.36,
+      "end": 26.52,
+      "text": "众臣俯福奏道，天下修行者多，岂有凡胎能为先者，况",
+      "token_start": 92,
+      "token_end": 116,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 26.52,
+      "end": 31.86,
+      "text": "且陛下为君，世民如子，焉有轮回随处之报，此必邀恕",
+      "token_start": 116,
+      "token_end": 140,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 31.86,
+      "end": 35.64,
+      "text": "无疑，岂陛下参降，免有他日之回。",
+      "token_start": 140,
+      "token_end": 156,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 35.64,
+      "end": 40.98,
+      "text": "王道寡人去心难留，非卿等可见死不入国不必多",
+      "token_start": 156,
+      "token_end": 177,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 40.98,
+      "end": 41.64,
+      "text": "言。",
+      "token_start": 177,
+      "token_end": 179,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 41.64,
+      "end": 46.8,
+      "text": "众臣只得从旨，又奏道陛下此去当用数百人为保驾，臣",
+      "token_start": 179,
+      "token_end": 203,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 46.8,
+      "end": 48.3,
+      "text": "等方才放心。",
+      "token_start": 203,
+      "token_end": 209,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 48.3,
+      "end": 53.46,
+      "text": "国王笑道，孤在国之有此去出家则不知矣何用保",
+      "token_start": 209,
+      "token_end": 230,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 53.46,
+      "end": 58.92,
+      "text": "驾，请等不必在言众臣只得演送国王直至望不见处",
+      "token_start": 230,
+      "token_end": 252,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 58.92,
+      "end": 60.36,
+      "text": "方才回朝。",
+      "token_start": 252,
+      "token_end": 257,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 60.36,
+      "end": 62.88,
+      "text": "国王孤身一人入在山中。",
+      "token_start": 257,
+      "token_end": 268,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 62.88,
+      "end": 68.1,
+      "text": "妙乐天尊先在时言陛下坐定国王一见拜道，其师父指引",
+      "token_start": 268,
+      "token_end": 292,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 68.1,
+      "end": 69.12,
+      "text": "弟子迷路。",
+      "token_start": 292,
+      "token_end": 297,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 69.12,
+      "end": 73.74,
+      "text": "天尊道子来矣可起立于旁，听无说法。",
+      "token_start": 297,
+      "token_end": 314,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 73.74,
+      "end": 79.2,
+      "text": "天尊即将本来面目阴阳地狱轮回说了一遍，再将苦行坐",
+      "token_start": 314,
+      "token_end": 338,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 79.2,
+      "end": 81.48,
+      "text": "望本身修炼，又说一遍。",
+      "token_start": 338,
+      "token_end": 349,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 81.48,
+      "end": 83.04,
+      "text": "国王俯福拜谢。",
+      "token_start": 349,
+      "token_end": 356,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 83.04,
+      "end": 88.38,
+      "text": "天尊又道可对天受戒王即对天跪下，妙乐天尊又待",
+      "token_start": 356,
+      "token_end": 378,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 88.38,
+      "end": 90.9,
+      "text": "国王受五戒，讲经说法。",
+      "token_start": 378,
+      "token_end": 389,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 90.9,
+      "end": 95.7,
+      "text": "天尊驾云上天而去，撇下国王一人在山修炼，积时轻松",
+      "token_start": 389,
+      "token_end": 413,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 95.7,
+      "end": 101.16,
+      "text": "，可引留权话分两头，却说众臣回见皇后太子从",
+      "token_start": 413,
+      "token_end": 434,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 101.16,
+      "end": 105.48,
+      "text": "头将欲道士驾空国王入灵鹫山一事，说了一遍。",
+      "token_start": 434,
+      "token_end": 455,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 105.48,
+      "end": 110.76,
+      "text": "皇后太子大哭，即欲牌驾同太子去寻国王，众臣奏道，",
+      "token_start": 455,
+      "token_end": 479,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 110.76,
+      "end": 112.5,
+      "text": "天下不可一日无君。",
+      "token_start": 479,
+      "token_end": 488,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 112.5,
+      "end": 117.72,
+      "text": "娘娘若要去寻回国王必须先立太子即位，妻妻四9日，",
+      "token_start": 488,
+      "token_end": 512,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 117.72,
+      "end": 120.36,
+      "text": "然后方可离朝去寻国王。",
+      "token_start": 512,
+      "token_end": 523,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 120.36,
+      "end": 125.64,
+      "text": "皇后依奏即立太子继昌即位，国号为四祥元年大",
+      "token_start": 523,
+      "token_end": 544,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 125.64,
+      "end": 130.92,
+      "text": "赦天下，设宴群臣至49日，皇后命太子去灵鹫山看",
+      "token_start": 544,
+      "token_end": 567,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 130.92,
+      "end": 136.2,
+      "text": "父太子生殿传下旨意，吩咐排三成车驾，一承自坐，",
+      "token_start": 567,
+      "token_end": 590,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 136.2,
+      "end": 141.54,
+      "text": "亦承太后坐，亦成空行后皆复回，又吩咐大小官员各待",
+      "token_start": 590,
+      "token_end": 614,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 141.54,
+      "end": 146.7,
+      "text": "好乡，一路焚典又吩咐驾前指挥礼通无尽待三千御林",
+      "token_start": 614,
+      "token_end": 637,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 146.7,
+      "end": 152.16,
+      "text": "君保驾，直至灵鹫山众臣得指一对对整齐队伍声箫古",
+      "token_start": 637,
+      "token_end": 660,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 152.16,
+      "end": 157.56,
+      "text": "月缓缓而来，只抵灵鹫山下满山循之不见后去到一处",
+      "token_start": 660,
+      "token_end": 683,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 157.56,
+      "end": 163.02,
+      "text": "四面轻松左有鹤武又有援吟，有一大石璧身八丈于",
+      "token_start": 683,
+      "token_end": 705,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 163.02,
+      "end": 167.94,
+      "text": "理有一座国王坐在团上不似人行骨受如柴。",
+      "token_start": 705,
+      "token_end": 724,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 167.94,
+      "end": 171.24,
+      "text": "皇后太子向前看见相报大哭。",
+      "token_start": 724,
+      "token_end": 737,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 171.24,
+      "end": 172.86,
+      "text": "众臣无不伤感。",
+      "token_start": 737,
+      "token_end": 744,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 172.86,
+      "end": 174.9,
+      "text": "皇后太子跪告复回。",
+      "token_start": 744,
+      "token_end": 753,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 174.9,
+      "end": 180.18,
+      "text": "国王但默默而坐，半言不达只见一刹时间，风云大作，",
+      "token_start": 753,
+      "token_end": 777,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 180.18,
+      "end": 184.56,
+      "text": "对面不见人，一阵狂风，将国王不知吹去何方。",
+      "token_start": 777,
+      "token_end": 798,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 184.56,
+      "end": 189.24,
+      "text": "云收雾散皇后太子一看不见父王太子大哭。",
+      "token_start": 798,
+      "token_end": 817,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 189.24,
+      "end": 194.64,
+      "text": "众臣向前奏道，云雾弥漫，乃天意拆散我王恩爱，今者",
+      "token_start": 817,
+      "token_end": 841,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 194.64,
+      "end": 196.62,
+      "text": "不知去向，难以寻觅。",
+      "token_start": 841,
+      "token_end": 851,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 196.62,
+      "end": 201.24,
+      "text": "太后可同圣上回朝，出榜张挂，有人知国王去向再坐商",
+      "token_start": 851,
+      "token_end": 875,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 201.24,
+      "end": 205.92,
+      "text": "议，不然则难寻矣主母陛下痛之枉然。",
+      "token_start": 875,
+      "token_end": 892,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 205.92,
+      "end": 210.84,
+      "text": "太子依奏，只得同母回巢，不知后来如何，且听下回分",
+      "token_start": 892,
+      "token_end": 916,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 210.84,
+      "end": 211.176,
+      "text": "解。",
+      "token_start": 916,
+      "token_end": 918,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

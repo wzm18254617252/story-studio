@@ -1,0 +1,8 @@
+{
+  "mode": "provided",
+  "engine": "edge-tts",
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "-5%",
+  "from_episode": 18,
+  "note": "第18集起改用本地免费 edge-tts 云健（自备 MP3 路线），不再调用豆包；第1-17集保留原 .voice.json 与豆包音色。"
+}

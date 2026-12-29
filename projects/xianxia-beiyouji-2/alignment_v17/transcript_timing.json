@@ -1,0 +1,428 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration17.mp3",
+  "audio_sha256": "3454c0bd46ac5324b2bc50c033f1d61486c42b53627a65310a3a021ada6eb2b9",
+  "duration": 207.864,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "81ddb596e1e7d6b1e68ca1eef083e9b2f11288e87fedb60b26495c4147ad30fa",
+  "srt_sha256": "e84e9a59c38dd3c76e6756c30fc1e883ead828e0bbbc9a2ddbeddec25cdae961",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.7,
+      "text": "书接上回上回说到，14岁的玄辕太子元宵关登见九",
+      "token_start": 0,
+      "token_end": 23,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.7,
+      "end": 11.1,
+      "text": "色才气之苦，得斗母元君现身点画，望空立院",
+      "token_start": 23,
+      "token_end": 43,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 11.1,
+      "end": 16.56,
+      "text": "弃江山出家，同只挥汤伯回朝，次日平明国王生殿太",
+      "token_start": 43,
+      "token_end": 66,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 16.56,
+      "end": 20.04,
+      "text": "子出朝，奏欲道人事，欲去修行。",
+      "token_start": 66,
+      "token_end": 81,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 20.04,
+      "end": 25.5,
+      "text": "国王道，今者天下妖邪多矣，岂有天仙来凡度人无",
+      "token_start": 81,
+      "token_end": 103,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 25.5,
+      "end": 30.84,
+      "text": "而不可知迷，江山之贵不响而目望外之势乎，绝不准",
+      "token_start": 103,
+      "token_end": 126,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 30.84,
+      "end": 31.62,
+      "text": "辱之奏。",
+      "token_start": 126,
+      "token_end": 130,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 31.62,
+      "end": 37.02,
+      "text": "太子又奏道，神仙之说，王王有之修行之事，自古流",
+      "token_start": 130,
+      "token_end": 153,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 37.02,
+      "end": 40.26,
+      "text": "传，安可不信真言而媚正道。",
+      "token_start": 153,
+      "token_end": 166,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 40.26,
+      "end": 45.54,
+      "text": "但他日一旦而事，吾尝训速则何以改前过，岂父",
+      "token_start": 166,
+      "token_end": 187,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 45.54,
+      "end": 51.12,
+      "text": "王赐臣离公出家，倘他日攻城，则久足可超生矣。",
+      "token_start": 187,
+      "token_end": 209,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 51.12,
+      "end": 55.86,
+      "text": "国王见太子执意要出家修行，心中大怒，即若孝尉正才",
+      "token_start": 209,
+      "token_end": 233,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 55.86,
+      "end": 61.08,
+      "text": "，将太子求去冷宫受苦，后其回心，然后射出正",
+      "token_start": 233,
+      "token_end": 254,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 61.08,
+      "end": 66.42,
+      "text": "才即将太子求去冷宫王退朝太子入道冷宫思想叹",
+      "token_start": 254,
+      "token_end": 275,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 66.42,
+      "end": 71.88,
+      "text": "道若无阴阳，岂有昼夜，若无天堂岂有地狱前夜",
+      "token_start": 275,
+      "token_end": 296,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 71.88,
+      "end": 76.26,
+      "text": "见者若邪，则无劝我修行之心，必有私意。",
+      "token_start": 296,
+      "token_end": 315,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 76.26,
+      "end": 81.36,
+      "text": "前者道士又说他是斗母元君，若是元君点我修行，见我",
+      "token_start": 315,
+      "token_end": 339,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 81.36,
+      "end": 86.76,
+      "text": "被求必来救我若不稍其好乡，当天祷告，请元君道",
+      "token_start": 339,
+      "token_end": 361,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 86.76,
+      "end": 91.98,
+      "text": "此，只因我修行之路，有何不可想罢即点动好",
+      "token_start": 361,
+      "token_end": 381,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 91.98,
+      "end": 97.62,
+      "text": "乡，当天起助，告辞谓罢元君在云头教道太子汝",
+      "token_start": 381,
+      "token_end": 402,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 97.62,
+      "end": 103.02,
+      "text": "今被父求尽在此，谋量难以托之，不若从父之命，弃",
+      "token_start": 402,
+      "token_end": 425,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 103.02,
+      "end": 105.66,
+      "text": "却修行，早作托身之计。",
+      "token_start": 425,
+      "token_end": 436,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 105.66,
+      "end": 111.06,
+      "text": "太子道，弟子自从幸欲师傅心无变异，虽死不从复",
+      "token_start": 436,
+      "token_end": 458,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 111.06,
+      "end": 111.6,
+      "text": "命。",
+      "token_start": 458,
+      "token_end": 460,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 111.6,
+      "end": 117.18,
+      "text": "倘父将谋苦尽于此，由死而已，何肯毁言而听复乎。",
+      "token_start": 460,
+      "token_end": 483,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 117.18,
+      "end": 122.1,
+      "text": "元君道，如果有真心出家，此处非修行之所。",
+      "token_start": 483,
+      "token_end": 503,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 122.1,
+      "end": 127.02,
+      "text": "太子道，既非修行之所，安能托身而忘他处乎。",
+      "token_start": 503,
+      "token_end": 524,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 127.02,
+      "end": 132.42,
+      "text": "元君道，汝若肯去，离城有八十无里，有一山名武当",
+      "token_start": 524,
+      "token_end": 547,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 132.42,
+      "end": 134.52,
+      "text": "山，那里可以行修。",
+      "token_start": 547,
+      "token_end": 556,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 134.52,
+      "end": 136.62,
+      "text": "太子道，焉能去得。",
+      "token_start": 556,
+      "token_end": 565,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 136.62,
+      "end": 140.22,
+      "text": "元君道可避着良眼，同汝离此。",
+      "token_start": 565,
+      "token_end": 579,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 140.22,
+      "end": 145.08,
+      "text": "太子即必良眼，元君驾一朵祥云，将太子抱在怀中，离",
+      "token_start": 579,
+      "token_end": 603,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 145.08,
+      "end": 147.0,
+      "text": "了冷宫直到武当山。",
+      "token_start": 603,
+      "token_end": 612,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 147.0,
+      "end": 152.4,
+      "text": "但见青山隐隐时必柳绿飘飘其花四周山色",
+      "token_start": 612,
+      "token_end": 630,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 152.4,
+      "end": 154.86,
+      "text": "圣谕，真乃神仙造化。",
+      "token_start": 630,
+      "token_end": 640,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 154.86,
+      "end": 160.14,
+      "text": "却说太子同元君到山拜元君为师，朝夕讲经说法坐",
+      "token_start": 640,
+      "token_end": 662,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 160.14,
+      "end": 165.42,
+      "text": "练修行不提话分两头，却说次日国王生殿效尉正",
+      "token_start": 662,
+      "token_end": 683,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 165.42,
+      "end": 170.4,
+      "text": "才奏道，不见了太子国王大怒斩了正才，十分烦恼。",
+      "token_start": 683,
+      "token_end": 706,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 170.4,
+      "end": 175.74,
+      "text": "有文武赵全孙月逢元王戎王戎一般臣子出",
+      "token_start": 706,
+      "token_end": 724,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 175.74,
+      "end": 181.26,
+      "text": "班奏道，我主若要寻回太子可初下榜文于四方张卦有",
+      "token_start": 724,
+      "token_end": 747,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 181.26,
+      "end": 186.48,
+      "text": "人知太子者奏之赏金千两，留得太子者家风官",
+      "token_start": 747,
+      "token_end": 767,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 186.48,
+      "end": 187.08,
+      "text": "职。",
+      "token_start": 767,
+      "token_end": 769,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 187.08,
+      "end": 192.6,
+      "text": "国王依奏即初下榜文于路上各处张卦呼以樵夫幸陈",
+      "token_start": 769,
+      "token_end": 791,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 192.6,
+      "end": 197.76,
+      "text": "明春住在武当山下，日前见一人同一道人入山中去。",
+      "token_start": 791,
+      "token_end": 814,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 197.76,
+      "end": 203.1,
+      "text": "今闻朝中不见太子出有榜文自料前日见者必是太子去",
+      "token_start": 814,
+      "token_end": 837,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 203.1,
+      "end": 207.864,
+      "text": "接榜文奏之国王，不知后来如何，且听下回分解。",
+      "token_start": 837,
+      "token_end": 859,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

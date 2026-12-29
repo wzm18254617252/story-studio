@@ -1,0 +1,392 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration11.mp3",
+  "audio_sha256": "6bd734487f565d15dc9dc4fb73da201755f71d209741fd828a5d627ee831e578",
+  "duration": 166.68,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "4e175b0fdab290c7342cdd5e63e98afb7147022a95451b8d72402cc1b7dd095d",
+  "srt_sha256": "3c17295a4f152e6af7b94e423dd33e7e457620eb202c9be3cc5e70f49db47dd5",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.4,
+      "text": "书接上回上回说道，皇后腹中孩儿开口说，今夜虚实离",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.4,
+      "end": 9.6,
+      "text": "怀，话音未落，肚中隐隐作痛，公娥纷纷趋世。",
+      "token_start": 24,
+      "token_end": 45,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.6,
+      "end": 14.88,
+      "text": "死至有谓虚出，祖师离了母父，乃是子雪元年3月初三",
+      "token_start": 45,
+      "token_end": 69,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 14.88,
+      "end": 18.48,
+      "text": "日虚时降生豪光闪闪满世异乡。",
+      "token_start": 69,
+      "token_end": 83,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 18.48,
+      "end": 20.7,
+      "text": "公娥尽看却是一男子。",
+      "token_start": 83,
+      "token_end": 93,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 20.7,
+      "end": 25.5,
+      "text": "公娥出奏国王国王亲自排嫁进宫，吩咐报太子出看。",
+      "token_start": 93,
+      "token_end": 116,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 25.5,
+      "end": 30.18,
+      "text": "公娥将太子报出国王玉眼观看，只见太子生的容貌端正",
+      "token_start": 116,
+      "token_end": 140,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 30.18,
+      "end": 31.5,
+      "text": "，心中大喜。",
+      "token_start": 140,
+      "token_end": 146,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 31.5,
+      "end": 36.78,
+      "text": "次日平明生殿大牌颜燕欢宴群臣，众臣庆贺国王大",
+      "token_start": 146,
+      "token_end": 168,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 36.78,
+      "end": 40.26,
+      "text": "月即待太子取名叫做玄皇太子。",
+      "token_start": 168,
+      "token_end": 182,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 40.26,
+      "end": 45.48,
+      "text": "众臣退朝不觉光阴亦过转眼西霞国王又想十5年太平之",
+      "token_start": 182,
+      "token_end": 206,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 45.48,
+      "end": 45.96,
+      "text": "基。",
+      "token_start": 206,
+      "token_end": 208,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 45.96,
+      "end": 48.48,
+      "text": "一日国王生殿重臣朝霸。",
+      "token_start": 208,
+      "token_end": 219,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 48.48,
+      "end": 53.94,
+      "text": "国王说道，孤今年五十有八年亦老矣，揽置国政，今",
+      "token_start": 219,
+      "token_end": 242,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 53.94,
+      "end": 59.22,
+      "text": "者太子长成孝道可观堪为一国之主，孤今传位于太",
+      "token_start": 242,
+      "token_end": 264,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 59.22,
+      "end": 62.16,
+      "text": "子玄皇矣尔等之意如何。",
+      "token_start": 264,
+      "token_end": 275,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 62.16,
+      "end": 67.38,
+      "text": "众文武俯福奏道，我主慈爱之君，太子孝顺之主，岂",
+      "token_start": 275,
+      "token_end": 298,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 67.38,
+      "end": 72.78,
+      "text": "有不可国王大喜即宣出太子，太子之殿山呼必国王",
+      "token_start": 298,
+      "token_end": 320,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 72.78,
+      "end": 77.4,
+      "text": "亲捧国玺，复予太子太子行二十四拜跪接欲喜。",
+      "token_start": 320,
+      "token_end": 341,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 77.4,
+      "end": 82.68,
+      "text": "国王退入养老宫，太子转身即位，大赦天下，宴重群臣",
+      "token_start": 341,
+      "token_end": 365,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 82.68,
+      "end": 87.9,
+      "text": "，出旨选三六宫七十二飞自十5岁登基至太平基",
+      "token_start": 365,
+      "token_end": 386,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 87.9,
+      "end": 93.06,
+      "text": "业一5年，正宫皇后范事，生下一子名唤纪昌年",
+      "token_start": 386,
+      "token_end": 407,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 93.06,
+      "end": 95.34,
+      "text": "有一2岁聪明领立。",
+      "token_start": 407,
+      "token_end": 416,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 95.34,
+      "end": 100.44,
+      "text": "话分两头却说妙乐天尊自送祖师三魂七魄去西霞之后，",
+      "token_start": 416,
+      "token_end": 440,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 100.44,
+      "end": 105.0,
+      "text": "已有30年，恐祖师贪心不厌，弥确本来面目，一日在",
+      "token_start": 440,
+      "token_end": 464,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 105.0,
+      "end": 109.56,
+      "text": "云头，看见国王要去拜会，便嫁义祥云，坠下西峡国城",
+      "token_start": 464,
+      "token_end": 488,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 109.56,
+      "end": 114.54,
+      "text": "外，欲要转祖师回头，远远遥望见国王百驾而来，天尊",
+      "token_start": 488,
+      "token_end": 512,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 114.54,
+      "end": 118.8,
+      "text": "将身一变，便做一道士，在路旁坐下，不言不语，若尼",
+      "token_start": 512,
+      "token_end": 536,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 118.8,
+      "end": 119.82,
+      "text": "婢如来。",
+      "token_start": 536,
+      "token_end": 540,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 119.82,
+      "end": 124.74,
+      "text": "乾官鹤去不动，回奏国王国王道，若不惧孤折，莫非是",
+      "token_start": 540,
+      "token_end": 564,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 124.74,
+      "end": 129.96,
+      "text": "以有道德者，待孤嫁至一冠，嫁到道人身旁，道人亦不",
+      "token_start": 564,
+      "token_end": 588,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 129.96,
+      "end": 130.56,
+      "text": "动身。",
+      "token_start": 588,
+      "token_end": 591,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 130.56,
+      "end": 135.42,
+      "text": "国王见道人容貌端正，自私必是好人，吩咐手下助驾出",
+      "token_start": 591,
+      "token_end": 615,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 135.42,
+      "end": 138.9,
+      "text": "年，来与道士失礼，道士动身回礼避。",
+      "token_start": 615,
+      "token_end": 632,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 138.9,
+      "end": 143.88,
+      "text": "国王问道，道士因慎坐于路上，不言不语，必有其故道",
+      "token_start": 632,
+      "token_end": 656,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 143.88,
+      "end": 149.28,
+      "text": "士答道，臣无他故见陛下走错路头，欲来指陛下迷",
+      "token_start": 656,
+      "token_end": 678,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 149.28,
+      "end": 149.76,
+      "text": "路。",
+      "token_start": 678,
+      "token_end": 680,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 149.76,
+      "end": 154.38,
+      "text": "王道，寡人有前官引路，何曾有错，要清指示。",
+      "token_start": 680,
+      "token_end": 701,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 154.38,
+      "end": 158.1,
+      "text": "道士道，前官只能指阳间今生之路不错。",
+      "token_start": 701,
+      "token_end": 719,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 158.1,
+      "end": 161.04,
+      "text": "臣来指陛下阴间来世之路。",
+      "token_start": 719,
+      "token_end": 731,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 161.04,
+      "end": 166.26,
+      "text": "这阴间来世之路，道士又如何只给国王看，且听下回分",
+      "token_start": 731,
+      "token_end": 755,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 166.26,
+      "end": 166.68,
+      "text": "解。",
+      "token_start": 755,
+      "token_end": 757,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

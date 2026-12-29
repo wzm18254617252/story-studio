@@ -1,0 +1,18 @@
+{
+  "voice": {
+    "speaker": "zh_male_liufei_uranus_bigtts",
+    "resource_id": "seed-tts-2.0",
+    "model": null,
+    "speech_rate": 0,
+    "loudness_rate": 0
+  },
+  "text_sha256": "61291c3b30ea94b7e701ae586f86d7a9f0852ded39db596b52be82be2a3b9e63",
+  "characters": 891,
+  "protocol": "doubao-v3-bidirectional-websocket",
+  "duration": 173.424,
+  "audio_sha256": "994d8868ba4f410efb056d688062af6a7f73f6366ec820bf5691ce1c17f1b03f",
+  "output": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration6.mp3",
+  "voice_confirmed": true,
+  "structure_verified": true,
+  "listening_verified": false
+}

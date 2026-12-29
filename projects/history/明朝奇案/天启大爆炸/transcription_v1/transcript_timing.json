@@ -1,0 +1,725 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/明朝奇案/天启大爆炸/narration.mp3",
+  "audio_sha256": "5256f5f9526f19905a99216bba0c3de816247564426fff36464d2a75a47177b5",
+  "duration": 353.352,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "6fedfb94c23833b222363ac6812b636e99fd688be95f3a13d0ec407999abb98b",
+  "srt_sha256": "17813a9b93963637c760ceb8aeb83eced9ae9ca4e3c8ae88053d37e2fc2623c3",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.52,
+      "text": "一六26年5月30日上午9点，北京城里的人先听",
+      "token_start": 0,
+      "token_end": 23,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.52,
+      "end": 10.5,
+      "text": "到一声闷响，从东北方向滚过来，向有人在云里推一辆",
+      "token_start": 23,
+      "token_end": 47,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.5,
+      "end": 15.72,
+      "text": "巨大的车响生一路滚到城西南角，然后天黑了不",
+      "token_start": 47,
+      "token_end": 68,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 15.72,
+      "end": 21.3,
+      "text": "是乌云是灰紧接着一声巨响史书上记的是四个字天",
+      "token_start": 68,
+      "token_end": 90,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 21.3,
+      "end": 26.76,
+      "text": "崩地塌那一刻，北京城西南于从顺城门大街往北到刑",
+      "token_start": 90,
+      "token_end": 113,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 26.76,
+      "end": 32.46,
+      "text": "部街长三四里方圆十三里的地方数万间房子同时塌了木",
+      "token_start": 113,
+      "token_end": 137,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 32.46,
+      "end": 36.96,
+      "text": "头砖瓦人和牲口一起被抛上天再落下来。",
+      "token_start": 137,
+      "token_end": 155,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 36.96,
+      "end": 42.36,
+      "text": "这一天是明西宗天起六年5月初六四十爆炸的中心",
+      "token_start": 155,
+      "token_end": 177,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 42.36,
+      "end": 46.62,
+      "text": "是公布下属的王宫场大明的皇家火药场。",
+      "token_start": 177,
+      "token_end": 195,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 46.62,
+      "end": 48.96,
+      "text": "先把当时人记下的三件事说清楚。",
+      "token_start": 195,
+      "token_end": 210,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 48.96,
+      "end": 53.58,
+      "text": "因为这三件事四百年过去了，没有一件得到公人的解释",
+      "token_start": 210,
+      "token_end": 234,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 53.58,
+      "end": 55.68,
+      "text": "第一件石头飞了。",
+      "token_start": 234,
+      "token_end": 242,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 55.68,
+      "end": 60.84,
+      "text": "宣武门内石父马街有一对石狮子重五千斤爆炸之后，其",
+      "token_start": 242,
+      "token_end": 266,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 60.84,
+      "end": 66.54,
+      "text": "中一只被抛到了舜城门外，五千斤两吨半隔着城墙飞",
+      "token_start": 266,
+      "token_end": 289,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 66.54,
+      "end": 67.32,
+      "text": "出去了。",
+      "token_start": 289,
+      "token_end": 293,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 67.32,
+      "end": 73.02,
+      "text": "第二件树飞了城里的树被连根拔起抛到几十里外的密云",
+      "token_start": 293,
+      "token_end": 317,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 73.02,
+      "end": 78.48,
+      "text": "记载写的是大树二十余株尽拔出土，根或向上而秒或",
+      "token_start": 317,
+      "token_end": 340,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 78.48,
+      "end": 82.68,
+      "text": "向下树根朝上树烧朝下从天上掉下来。",
+      "token_start": 340,
+      "token_end": 357,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 82.68,
+      "end": 84.54,
+      "text": "第三件衣服没了。",
+      "token_start": 357,
+      "token_end": 365,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 84.54,
+      "end": 89.4,
+      "text": "这是最让人说不出话的一条爆炸之后，死者寸丝不挂伤",
+      "token_start": 365,
+      "token_end": 389,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 89.4,
+      "end": 94.68,
+      "text": "者赤身，而衣服并没有被烧掉，他们被吹到了西山昌平",
+      "token_start": 389,
+      "token_end": 413,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 94.68,
+      "end": 99.0,
+      "text": "通州挂在树上屋顶上一件一件散落在几十里外。",
+      "token_start": 413,
+      "token_end": 434,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 99.0,
+      "end": 103.14,
+      "text": "也就是说那天早上，北京城西南角的人不是被烧死的，",
+      "token_start": 434,
+      "token_end": 458,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 103.14,
+      "end": 108.6,
+      "text": "是被一股力量连人带衣拨开抛散的再说公里天启地",
+      "token_start": 458,
+      "token_end": 480,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 108.6,
+      "end": 113.82,
+      "text": "当时正在乾清宫用膳殿雨震动进士全都趴倒在地皇帝一",
+      "token_start": 480,
+      "token_end": 504,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 113.82,
+      "end": 118.68,
+      "text": "个人跑出乾清宫直奔焦太殿身边的太监有被砸死的他未",
+      "token_start": 504,
+      "token_end": 528,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 118.68,
+      "end": 123.72,
+      "text": "满周岁的黄三子诸此九受京不久夭折紫禁城里正在施工",
+      "token_start": 528,
+      "token_end": 552,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 123.72,
+      "end": 128.22,
+      "text": "的工匠从脚手架上掉下来摔死的有两000多人爆炸之",
+      "token_start": 552,
+      "token_end": 576,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 128.22,
+      "end": 133.92,
+      "text": "后，皇帝下了一道御址这道纸收在明西宗十路里原话是",
+      "token_start": 576,
+      "token_end": 600,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 133.92,
+      "end": 139.26,
+      "text": "5月初六日4十地名震系乌语动摇而京城西南一方",
+      "token_start": 600,
+      "token_end": 622,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 139.26,
+      "end": 144.72,
+      "text": "王公厂一带其房屋进署清颓震压多命镇以藐宫御",
+      "token_start": 622,
+      "token_end": 643,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 144.72,
+      "end": 150.0,
+      "text": "吉执此变异飞常引石不黄历历未惧请注意他",
+      "token_start": 643,
+      "token_end": 662,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 150.0,
+      "end": 155.28,
+      "text": "用的词地名震系是皇帝自己把这件事定性城地震一",
+      "token_start": 662,
+      "token_end": 684,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 155.28,
+      "end": 160.8,
+      "text": "类的变异，然后他做了三件事斋戒亲自去太庙行问卫里",
+      "token_start": 684,
+      "token_end": 708,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 160.8,
+      "end": 166.14,
+      "text": "下罪己诏命中外城功一律素服绞带宿福是传",
+      "token_start": 708,
+      "token_end": 727,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 166.14,
+      "end": 171.54,
+      "text": "给天看的那到底死了多少人民间记载说人以万计后事",
+      "token_start": 727,
+      "token_end": 750,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 171.54,
+      "end": 176.64,
+      "text": "流传最广的说法是死者两万余而当时的西城御石李灿然",
+      "token_start": 750,
+      "token_end": 774,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 176.64,
+      "end": 182.16,
+      "text": "查报上去的官方数字是他防一万零930余间压死南复",
+      "token_start": 774,
+      "token_end": 798,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 182.16,
+      "end": 187.8,
+      "text": "537名口五37一个说两万一个说537",
+      "token_start": 798,
+      "token_end": 817,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 187.8,
+      "end": 189.42,
+      "text": "差了将近四十倍。",
+      "token_start": 817,
+      "token_end": 825,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 189.42,
+      "end": 194.28,
+      "text": "这两个数字不可能都对但比数字更值得说的是灾后朝廷",
+      "token_start": 825,
+      "token_end": 849,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 194.28,
+      "end": 199.32,
+      "text": "做了一次很认真的调查查塌了多少房死了多少人该发多",
+      "token_start": 849,
+      "token_end": 873,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 199.32,
+      "end": 200.28,
+      "text": "少腐絮。",
+      "token_start": 873,
+      "token_end": 877,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 200.28,
+      "end": 204.72,
+      "text": "他没有查另一件事，王公厂里为什么会有那么多火药。",
+      "token_start": 877,
+      "token_end": 901,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 204.72,
+      "end": 209.52,
+      "text": "那时候的王公厂是京城的火药制造中心日夜生产日常火",
+      "token_start": 901,
+      "token_end": 925,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 209.52,
+      "end": 214.8,
+      "text": "药约两吨长楚火药上千吨上千吨黑火药堆在人",
+      "token_start": 925,
+      "token_end": 945,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 214.8,
+      "end": 219.6,
+      "text": "口最稠密的城西南角四周是民房衙署寺庙。",
+      "token_start": 945,
+      "token_end": 964,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 219.6,
+      "end": 223.62,
+      "text": "这不是秘密，这是制度至于那一刻究竟发生了什么。",
+      "token_start": 964,
+      "token_end": 987,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 223.62,
+      "end": 225.96,
+      "text": "30多年来提过五种说法。",
+      "token_start": 987,
+      "token_end": 999,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 225.96,
+      "end": 231.24,
+      "text": "火药自然爆炸地震陨石坠落龙卷风地下天然气爆",
+      "token_start": 999,
+      "token_end": 1020,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 231.24,
+      "end": 231.84,
+      "text": "燃。",
+      "token_start": 1020,
+      "token_end": 1022,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 231.84,
+      "end": 236.46,
+      "text": "每一种都能解释一部分现象，每一种都解释不了全部尤",
+      "token_start": 1022,
+      "token_end": 1046,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 236.46,
+      "end": 240.96,
+      "text": "其是衣府被拨光这一条他更像是冲击波在极短时间内造",
+      "token_start": 1046,
+      "token_end": 1070,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 240.96,
+      "end": 245.46,
+      "text": "成的负压剥离，而不是燃烧但一六二6年没有人知道什",
+      "token_start": 1070,
+      "token_end": 1094,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 245.46,
+      "end": 246.66,
+      "text": "么叫冲击波。",
+      "token_start": 1094,
+      "token_end": 1100,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 246.66,
+      "end": 249.72,
+      "text": "所以这一案真正的旗不再爆炸。",
+      "token_start": 1100,
+      "token_end": 1114,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 249.72,
+      "end": 254.76,
+      "text": "其在一个地国在自己的首都中心一次炸掉上万间房子，",
+      "token_start": 1114,
+      "token_end": 1138,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 254.76,
+      "end": 259.26,
+      "text": "然后从上到下的第一反应，不是为什么而是这御示着什",
+      "token_start": 1138,
+      "token_end": 1162,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 259.26,
+      "end": 264.6,
+      "text": "么皇帝斋戒群臣素福岩官上书东临党人说是燕党招",
+      "token_start": 1162,
+      "token_end": 1184,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 264.6,
+      "end": 269.52,
+      "text": "来的天谴燕党说是盐官不休得所有人都在解释天意没有",
+      "token_start": 1184,
+      "token_end": 1208,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 269.52,
+      "end": 273.96,
+      "text": "一个人去查火药的仗，而这一年最讽刺的一笔记在另一",
+      "token_start": 1208,
+      "token_end": 1232,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 273.96,
+      "end": 279.06,
+      "text": "本书里爆炸当时魏忠贤正和亲信密谋，罗知东临党人的",
+      "token_start": 1232,
+      "token_end": 1256,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 279.06,
+      "end": 284.04,
+      "text": "罪名震动把他座位上方那只屋脊兽震落下来，当场砸死",
+      "token_start": 1256,
+      "token_end": 1280,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 284.04,
+      "end": 288.42,
+      "text": "了他身边两个小太监他和亲信因此心怀恐惧，一时不敢",
+      "token_start": 1280,
+      "token_end": 1304,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 288.42,
+      "end": 292.98,
+      "text": "再往南抓人一场死了上万人的灾难在政治上最大的作用",
+      "token_start": 1304,
+      "token_end": 1328,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 292.98,
+      "end": 298.68,
+      "text": "，是让一个全烟怕了几天事情还没完同一年6月2日西",
+      "token_start": 1328,
+      "token_end": 1352,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 67,
+      "start": 298.68,
+      "end": 303.72,
+      "text": "直门内改名为安民场的旧火药局又炸了一次死伤万余人",
+      "token_start": 1352,
+      "token_end": 1376,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 68,
+      "start": 303.72,
+      "end": 308.64,
+      "text": "西之门复城门的门楼被震坏连城墙都炸塌了一段8月初",
+      "token_start": 1376,
+      "token_end": 1400,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 69,
+      "start": 308.64,
+      "end": 314.1,
+      "text": "七旧古楼大街东掏尔胡同的枪局再炸一次烟如灵之如",
+      "token_start": 1400,
+      "token_end": 1423,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 70,
+      "start": 314.1,
+      "end": 319.5,
+      "text": "云如浪同一个北京城同一年炸了三次而这一年距",
+      "token_start": 1423,
+      "token_end": 1444,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 71,
+      "start": 319.5,
+      "end": 321.96,
+      "text": "离明朝灭亡，还有十八年。",
+      "token_start": 1444,
+      "token_end": 1456,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 72,
+      "start": 321.96,
+      "end": 324.36,
+      "text": "所以天启大爆炸到今天也没有答案。",
+      "token_start": 1456,
+      "token_end": 1472,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 73,
+      "start": 324.36,
+      "end": 328.68,
+      "text": "他没有一个凶手没有一份叛瓷，没有一个人被追责到为",
+      "token_start": 1472,
+      "token_end": 1496,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 74,
+      "start": 328.68,
+      "end": 333.48,
+      "text": "什么火药会堆在那里他只留下一个数字的反差民间两万",
+      "token_start": 1496,
+      "token_end": 1520,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 75,
+      "start": 333.48,
+      "end": 338.76,
+      "text": "官方537以及一个更冷的反差灾后这个王朝恢复运",
+      "token_start": 1520,
+      "token_end": 1543,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 76,
+      "start": 338.76,
+      "end": 344.52,
+      "text": "转的方式是让所有人换一身白衣去太庙里占一会大",
+      "token_start": 1543,
+      "token_end": 1565,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 77,
+      "start": 344.52,
+      "end": 349.86,
+      "text": "明又是谁的一南平明朝二76年这样的案子不止",
+      "token_start": 1565,
+      "token_end": 1586,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 78,
+      "start": 349.86,
+      "end": 353.28,
+      "text": "一庄下一案我们从天上回到人间。",
+      "token_start": 1586,
+      "token_end": 1601,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 79,
+      "start": 353.28,
+      "end": 353.352,
+      "text": "。",
+      "token_start": 1601,
+      "token_end": 1602,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

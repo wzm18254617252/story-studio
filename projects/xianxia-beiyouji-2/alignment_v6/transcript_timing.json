@@ -1,0 +1,410 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration6.mp3",
+  "audio_sha256": "994d8868ba4f410efb056d688062af6a7f73f6366ec820bf5691ce1c17f1b03f",
+  "duration": 173.424,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "91860e78dde4680033ca875ec828c28ae31a89b5855ef7c4a6c07d484a602e4c",
+  "srt_sha256": "6c8fc1972180c6a016e12c77d2186722fe21569b15e8448cffb43003cb4e9eb4",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.34,
+      "text": "书接上回，上回说道，7岁的太子玄明一箭射穿了一十",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.34,
+      "end": 9.9,
+      "text": "二寸后的铜鼓，斩了西藩使臣，还放那几个藩兵回去带",
+      "token_start": 24,
+      "token_end": 48,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.9,
+      "end": 14.04,
+      "text": "话，火速前来进贡，要不然大军压境，踏平你们的国家",
+      "token_start": 48,
+      "token_end": 72,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 14.04,
+      "end": 14.7,
+      "text": "。",
+      "token_start": 72,
+      "token_end": 73,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 14.7,
+      "end": 19.56,
+      "text": "格格国国王当场大摆宴席，大会群臣，庆贺了一整天。",
+      "token_start": 73,
+      "token_end": 97,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 19.56,
+      "end": 22.32,
+      "text": "可这话西藩国能焉得下去吗？",
+      "token_start": 97,
+      "token_end": 110,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 22.32,
+      "end": 25.56,
+      "text": "却说西藩国藩王名叫歌礼天。",
+      "token_start": 110,
+      "token_end": 123,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 25.56,
+      "end": 31.14,
+      "text": "这一天，他升殿左班文臣毛达海李一云右班将军箭",
+      "token_start": 123,
+      "token_end": 145,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 31.14,
+      "end": 36.36,
+      "text": "开破务助顺清众文武山呼壁传表官进来报藩",
+      "token_start": 145,
+      "token_end": 164,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 36.36,
+      "end": 37.44,
+      "text": "卒回朝了。",
+      "token_start": 164,
+      "token_end": 169,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 37.44,
+      "end": 41.82,
+      "text": "藩王说，玄金来那几个连滚带爬逃回去的藩兵跪在殿下",
+      "token_start": 169,
+      "token_end": 193,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 41.82,
+      "end": 46.14,
+      "text": "，把格格国太子怎么设透铜鼓，怎么斩了使名，一五一",
+      "token_start": 193,
+      "token_end": 217,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 46.14,
+      "end": 47.28,
+      "text": "十揍了一遍。",
+      "token_start": 217,
+      "token_end": 223,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 47.28,
+      "end": 50.1,
+      "text": "好家伙，歌礼天这火可就上来了。",
+      "token_start": 223,
+      "token_end": 238,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 50.1,
+      "end": 55.68,
+      "text": "好个7岁娃娃斩我使臣还敢让我进贡，传旨点藩兵五万",
+      "token_start": 238,
+      "token_end": 262,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 55.68,
+      "end": 61.02,
+      "text": "毛达海压兵箭开破务助为先锋顺清为副将三人各赐御",
+      "token_start": 262,
+      "token_end": 285,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 61.02,
+      "end": 66.24,
+      "text": "九三杯，谢恩出朝，浩浩荡荡一直望格格国进发，不提",
+      "token_start": 285,
+      "token_end": 309,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 66.24,
+      "end": 71.1,
+      "text": "再说格格国这边成安王今年六一了，见太子玄明这么有",
+      "token_start": 309,
+      "token_end": 333,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 71.1,
+      "end": 76.56,
+      "text": "能耐，心里又喜又福，一晃六年玄名长到13岁，成",
+      "token_start": 333,
+      "token_end": 356,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 76.56,
+      "end": 81.84,
+      "text": "安王大宴群臣当众把王位善让给太子玄名百败即",
+      "token_start": 356,
+      "token_end": 377,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 81.84,
+      "end": 87.18,
+      "text": "位，定下年号叫定大元年，从此人称定大王新王",
+      "token_start": 377,
+      "token_end": 398,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 87.18,
+      "end": 92.52,
+      "text": "登基众臣朝见设宴同乐共庆太平，可这太平日子未",
+      "token_start": 398,
+      "token_end": 420,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 92.52,
+      "end": 93.48,
+      "text": "满三个月。",
+      "token_start": 420,
+      "token_end": 425,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 93.48,
+      "end": 96.84,
+      "text": "一日，定大王升殿传表官即报。",
+      "token_start": 425,
+      "token_end": 439,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 96.84,
+      "end": 102.24,
+      "text": "齐禀我王惜藩歌里天差毛达海压兵同五万藩兵杀到俺国",
+      "token_start": 439,
+      "token_end": 463,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 102.24,
+      "end": 104.34,
+      "text": "来了，定大王闻奏大怒。",
+      "token_start": 463,
+      "token_end": 474,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 104.34,
+      "end": 108.96,
+      "text": "我留他们一条狗命，他们到反打上门来，当即传令保驾",
+      "token_start": 474,
+      "token_end": 498,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 108.96,
+      "end": 114.0,
+      "text": "将军赵世能领总兵之印，马孟明为先锋，李世吉为副将",
+      "token_start": 498,
+      "token_end": 522,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 114.0,
+      "end": 115.44,
+      "text": "前去对敌。",
+      "token_start": 522,
+      "token_end": 527,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 115.44,
+      "end": 120.42,
+      "text": "赵世能谢恩出朝，统兵来到谏官下战，次日平明两军对",
+      "token_start": 527,
+      "token_end": 551,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 120.42,
+      "end": 125.58,
+      "text": "阵，藩将误助出马，南军马孟明出马，二人大战马孟",
+      "token_start": 551,
+      "token_end": 574,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 125.58,
+      "end": 128.28,
+      "text": "明抵敌不住，大败退入关内。",
+      "token_start": 574,
+      "token_end": 587,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 128.28,
+      "end": 133.26,
+      "text": "第二日，赵世能亲自督大军出关下战，藩营李毛达海也",
+      "token_start": 587,
+      "token_end": 611,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 133.26,
+      "end": 138.48,
+      "text": "压兵出阵，自陈时杀到魏时，南军到底战不过藩将大败",
+      "token_start": 611,
+      "token_end": 635,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 138.48,
+      "end": 142.86,
+      "text": "而回，急急退进关中，紧闭关门，再不敢出战。",
+      "token_start": 635,
+      "token_end": 656,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 142.86,
+      "end": 145.98,
+      "text": "关中赶紧差人持表奏之定大王。",
+      "token_start": 656,
+      "token_end": 670,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 145.98,
+      "end": 151.44,
+      "text": "定大王接的表彰大怒，朕亲自出征，众臣一起奏道不可",
+      "token_start": 670,
+      "token_end": 694,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 151.44,
+      "end": 156.42,
+      "text": "定大王说朕若不去，何以继之，众臣奏曰，朝中如今没",
+      "token_start": 694,
+      "token_end": 718,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 156.42,
+      "end": 161.28,
+      "text": "有主将，望我王出一道皇榜，倘能招得一员上将，何愁",
+      "token_start": 718,
+      "token_end": 742,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 161.28,
+      "end": 163.2,
+      "text": "战不退这五万藩兵。",
+      "token_start": 742,
+      "token_end": 751,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 163.2,
+      "end": 166.02,
+      "text": "定大王依奏，当即出了黄榜。",
+      "token_start": 751,
+      "token_end": 764,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 166.02,
+      "end": 170.28,
+      "text": "榜文贴出去了，可究竟谁来接绑，怎么退这五万藩兵呢",
+      "token_start": 764,
+      "token_end": 788,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 170.28,
+      "end": 170.58,
+      "text": "？",
+      "token_start": 788,
+      "token_end": 789,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 170.58,
+      "end": 173.424,
+      "text": "不知后来如何，且听下回分解。",
+      "token_start": 789,
+      "token_end": 803,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

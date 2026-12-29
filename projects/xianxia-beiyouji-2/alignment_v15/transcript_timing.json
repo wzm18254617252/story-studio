@@ -1,0 +1,356 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration15.mp3",
+  "audio_sha256": "13d685194de1bca8bec875a475dbe611cb1f9a8de146a451efc25767de4bb239",
+  "duration": 153.864,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "30f8fea7d03cb9a229d01277bd875e8a9b503c60f6b81e4ad7d62ba5873f3829",
+  "srt_sha256": "4043bb0c7982c71a10d7c066d545b3b0e73df4d29dc44854b4027abae2d6c073",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.04,
+      "text": "书接上回上回说道祖师到太阳宫接任，却见三六元天将",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.04,
+      "end": 5.88,
+      "text": "一个也不在。",
+      "token_start": 24,
+      "token_end": 30,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 5.88,
+      "end": 10.14,
+      "text": "邓化炳说都随前翻堕凡的化身下界去了。",
+      "token_start": 30,
+      "token_end": 48,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 10.14,
+      "end": 15.48,
+      "text": "却说次日平明玉帝升殿祖师奏道蒙我主卓臣去太",
+      "token_start": 48,
+      "token_end": 69,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 15.48,
+      "end": 20.7,
+      "text": "阳宫管三六元天将，因无主管拒走下凡矣岂我主上才",
+      "token_start": 69,
+      "token_end": 92,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 20.7,
+      "end": 21.18,
+      "text": "。",
+      "token_start": 92,
+      "token_end": 93,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 21.18,
+      "end": 26.4,
+      "text": "玉帝闻奏问重臣道，祖师奏此当复何如众臣道，太",
+      "token_start": 93,
+      "token_end": 115,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 26.4,
+      "end": 31.5,
+      "text": "阳宫即是祖师掌管天将若走下凡，自就令祖师去凡间收",
+      "token_start": 115,
+      "token_end": 139,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 31.5,
+      "end": 36.66,
+      "text": "归天朝，则为庙矣第一奏即卓祖师去凡间收天降。",
+      "token_start": 139,
+      "token_end": 161,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 36.66,
+      "end": 41.34,
+      "text": "祖师谢恩出朝，心下十分忧闷，因不知众天将去相，不",
+      "token_start": 161,
+      "token_end": 185,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 41.34,
+      "end": 46.5,
+      "text": "若去见我师妙乐天尊，以问其故斯罢即入都率宫妙",
+      "token_start": 185,
+      "token_end": 207,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 46.5,
+      "end": 50.16,
+      "text": "乐天尊正在禅坛打坐祖师向前打个何何。",
+      "token_start": 207,
+      "token_end": 225,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 50.16,
+      "end": 52.5,
+      "text": "天尊道，弟子到此为何。",
+      "token_start": 225,
+      "token_end": 236,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 52.5,
+      "end": 54.66,
+      "text": "祖师道，非为他室而来。",
+      "token_start": 236,
+      "token_end": 247,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 54.66,
+      "end": 59.76,
+      "text": "蒙圣上风去太阳宫掌管三六元天将，弟子去时，一个也",
+      "token_start": 247,
+      "token_end": 271,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 59.76,
+      "end": 65.04,
+      "text": "无回奏玉帝地问重臣众臣奏地命弟子自去收复待归",
+      "token_start": 271,
+      "token_end": 293,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 65.04,
+      "end": 65.34,
+      "text": "。",
+      "token_start": 293,
+      "token_end": 294,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 65.34,
+      "end": 70.08,
+      "text": "弟子下凡，不知去相，竟来请问师傅天尊道，我若不说",
+      "token_start": 294,
+      "token_end": 318,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 70.08,
+      "end": 74.76,
+      "text": "你不知之你有42年灾难未满，故有此事而来。",
+      "token_start": 318,
+      "token_end": 339,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 74.76,
+      "end": 80.1,
+      "text": "天将此回亦收不得更要投胎入凡，受尽苦难才得入极",
+      "token_start": 339,
+      "token_end": 362,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 80.1,
+      "end": 81.06,
+      "text": "乐之界。",
+      "token_start": 362,
+      "token_end": 366,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 81.06,
+      "end": 83.4,
+      "text": "祖师道，今从何处投生。",
+      "token_start": 366,
+      "token_end": 377,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 83.4,
+      "end": 88.74,
+      "text": "天尊道，目今静若国王无子，善圣皇后烧夜乡当天求",
+      "token_start": 377,
+      "token_end": 400,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 88.74,
+      "end": 94.08,
+      "text": "子汝今化一道金光去投入皇后胎中，后日长丞修",
+      "token_start": 400,
+      "token_end": 421,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 94.08,
+      "end": 97.44,
+      "text": "行宫满，那时方得入天朝享用。",
+      "token_start": 421,
+      "token_end": 435,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 97.44,
+      "end": 102.54,
+      "text": "祖师听罢，只得拜别化一道金光飘飘荡荡飞入静若国来",
+      "token_start": 435,
+      "token_end": 459,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 102.54,
+      "end": 103.02,
+      "text": "。",
+      "token_start": 459,
+      "token_end": 460,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 103.02,
+      "end": 106.32,
+      "text": "善圣皇后正在玉园烧夜乡，忽然睡去。",
+      "token_start": 460,
+      "token_end": 477,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 106.32,
+      "end": 108.78,
+      "text": "那一道金光投入皇后腹中。",
+      "token_start": 477,
+      "token_end": 489,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 108.78,
+      "end": 114.18,
+      "text": "皇后即梦见吞一红日入腹，身怀有运，不觉1个月满开",
+      "token_start": 489,
+      "token_end": 513,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 114.18,
+      "end": 119.34,
+      "text": "皇25年3月初三日午时静落国皇后生下太子。",
+      "token_start": 513,
+      "token_end": 534,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 119.34,
+      "end": 124.74,
+      "text": "太子从后泪状出皇后弃绝庙乐天尊念动咒语，即吹",
+      "token_start": 534,
+      "token_end": 556,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 124.74,
+      "end": 129.24,
+      "text": "泣入皇后左肋皇后渐渐返魂，苏醒人世。",
+      "token_start": 556,
+      "token_end": 574,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 129.24,
+      "end": 134.22,
+      "text": "满宫中竟是子务诏主，有九条龙吐没，待太子沐玉壁，",
+      "token_start": 574,
+      "token_end": 598,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 134.22,
+      "end": 139.5,
+      "text": "一时间庙乐天尊带龙腾空而去，宫中如旧，宫娥初奏国",
+      "token_start": 598,
+      "token_end": 622,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 139.5,
+      "end": 144.84,
+      "text": "王，国王大喜命抱出太子见其眉清目秀骨骼惜奇，心",
+      "token_start": 622,
+      "token_end": 645,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 144.84,
+      "end": 150.06,
+      "text": "中大月，即待太子取名叫做玄辕太子这玄辕太子长大",
+      "token_start": 645,
+      "token_end": 668,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 150.06,
+      "end": 153.864,
+      "text": "之后，又有什么姻缘际遇，且听下回分解。",
+      "token_start": 668,
+      "token_end": 687,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

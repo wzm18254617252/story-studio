@@ -1,0 +1,18 @@
+{
+  "voice": {
+    "speaker": "zh_male_liufei_uranus_bigtts",
+    "resource_id": "seed-tts-2.0",
+    "model": null,
+    "speech_rate": 0,
+    "loudness_rate": 0
+  },
+  "text_sha256": "5cee0c322b7728c7afca6ecca01e0217a4ebc80637eb71ee79732587cc13761b",
+  "characters": 977,
+  "protocol": "doubao-v3-bidirectional-websocket",
+  "duration": 183.48,
+  "audio_sha256": "eea5bb58c7d842fbe351121bdf61c9a3a261788dd3c2b85021b93474d572cd04",
+  "output": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/刺马案/narration.mp3",
+  "voice_confirmed": true,
+  "structure_verified": true,
+  "listening_verified": false
+}

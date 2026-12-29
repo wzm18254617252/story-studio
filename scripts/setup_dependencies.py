@@ -41,7 +41,20 @@ from studio_runtime import (ROOT, data_dir, choose_drafts_root, find_executable,
 DRAFT_PACKAGE = "pyJianYingDraft==0.3.1"
 COLI_PACKAGE = "@marswave/coli@0.0.20"
 TTS_PACKAGE = "websockets==15.0.1"
+LOCAL_TTS_PACKAGE = "edge-tts==7.3.1"
 FEATURES = {"write", "storyboard", "images", "tts", "asr", "draft"}
+
+
+def local_tts_default() -> bool:
+    """True when the global default voice is the free local edge-tts route."""
+    path = data_dir() / "tts_default.json"
+    if not path.is_file():
+        return False
+    try:
+        profile = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return False
+    return isinstance(profile, dict) and profile.get("engine") == "edge-tts-local"
 
 
 def run(command: list[str], **kwargs) -> subprocess.CompletedProcess:
@@ -54,7 +67,7 @@ def python_packages(features: set[str]) -> list[str]:
     if "draft" in features:
         packages = [DRAFT_PACKAGE, "Pillow>=10,<13", "numpy>=1.24,<3"]
     if "tts" in features:
-        packages.append(TTS_PACKAGE)
+        packages.append(LOCAL_TTS_PACKAGE if local_tts_default() else TTS_PACKAGE)
     return packages
 
 
@@ -166,13 +179,19 @@ def inspect(features: set[str], python: Path,
                 add("draft Python imports", True, False, detail)
     voice_configuration_required = []
     if "tts" in features:
-        from voice_settings import api_key_present, load_profile
-        if not api_key_present():
-            voice_configuration_required.append("Doubao speech API key (secure input)")
-        try:
-            load_profile()
-        except (OSError, ValueError):
-            voice_configuration_required.append("speaker ID and matching model resource_id")
+        if local_tts_default():
+            try:
+                import edge_tts  # noqa: F401  (free local default voice)
+            except ImportError:
+                voice_configuration_required.append("edge-tts package in the configured Python runtime")
+        else:
+            from voice_settings import api_key_present, load_profile
+            if not api_key_present():
+                voice_configuration_required.append("Doubao speech API key (secure input)")
+            try:
+                load_profile()
+            except (OSError, ValueError):
+                voice_configuration_required.append("speaker ID and matching model resource_id")
     return {"ready": all(row["ready"] for row in rows if row["required"]),
             "features": sorted(features), "checks": rows,
             "voice_configuration_required": voice_configuration_required,

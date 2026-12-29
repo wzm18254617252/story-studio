@@ -1,0 +1,851 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/太原奇案/narration.mp3",
+  "audio_sha256": "17c5ddce730b824d65abacfd180b00a9e58250f38269d6e14639aaf58f1deadb",
+  "duration": 328.824,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "3b8ffef4cec923c7e618fbb036133ced45d09bb4180277baeeddc4113f375b24",
+  "srt_sha256": "95869592314e46c2fa8019db284d5f7a1ce886cf273b2a13e9dd5c40442b3b61",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.36,
+      "end": 5.58,
+      "text": "一840年，山西太原府阳曲县一户人家的女儿死了",
+      "token_start": 0,
+      "token_end": 23,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.58,
+      "end": 10.5,
+      "text": "，庭零三天，第三天半夜，灵堂里的尸体做了起来。",
+      "token_start": 23,
+      "token_end": 46,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.5,
+      "end": 14.04,
+      "text": "穿着大红嫁衣推开后门跑了。",
+      "token_start": 46,
+      "token_end": 59,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 14.04,
+      "end": 15.24,
+      "text": "这不是鬼故事。",
+      "token_start": 59,
+      "token_end": 66,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 15.24,
+      "end": 17.58,
+      "text": "这是一个父亲自己编出来的谎。",
+      "token_start": 66,
+      "token_end": 80,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 17.58,
+      "end": 20.94,
+      "text": "然后这个谎一路滚成了三条人命。",
+      "token_start": 80,
+      "token_end": 95,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 20.94,
+      "end": 24.78,
+      "text": "先把这桩事从头说一遍，这是民间传了100多年的版",
+      "token_start": 95,
+      "token_end": 119,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 24.78,
+      "end": 25.44,
+      "text": "本。",
+      "token_start": 119,
+      "token_end": 121,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 25.44,
+      "end": 30.42,
+      "text": "阳曲县有个富商人称张百万他有个女儿叫玉姑，早就许",
+      "token_start": 121,
+      "token_end": 145,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 30.42,
+      "end": 33.24,
+      "text": "给了本县一个穷书生曹文黄。",
+      "token_start": 145,
+      "token_end": 158,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 33.24,
+      "end": 37.86,
+      "text": "后来张百万嫌曹家琼毁了这门清要把女儿改嫁给一户有",
+      "token_start": 158,
+      "token_end": 182,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 37.86,
+      "end": 42.6,
+      "text": "钱人家，预估不肯他跟曹文黄连夜跑了，去投奔曹家的",
+      "token_start": 182,
+      "token_end": 206,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 42.6,
+      "end": 46.38,
+      "text": "一位故交当时做交城县令的陈底劫。",
+      "token_start": 206,
+      "token_end": 222,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 46.38,
+      "end": 51.06,
+      "text": "女儿跑了，张百万第一件想到的事不是找人，是丢脸怎",
+      "token_start": 222,
+      "token_end": 246,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 51.06,
+      "end": 54.0,
+      "text": "么着他说女儿得了疾病，死了。",
+      "token_start": 246,
+      "token_end": 260,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 54.0,
+      "end": 57.72,
+      "text": "说出去的话要能对上，于是他需要一具尸体。",
+      "token_start": 260,
+      "token_end": 280,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 57.72,
+      "end": 59.58,
+      "text": "半路上他撞见一个和尚。",
+      "token_start": 280,
+      "token_end": 291,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 59.58,
+      "end": 64.08,
+      "text": "他把和尚弄晕拨了僧衣，换上女儿的嫁衣，抬回家停在",
+      "token_start": 291,
+      "token_end": 315,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 64.08,
+      "end": 68.46,
+      "text": "灵堂里，对外说，这是我女儿一个活着的和尚穿着一个",
+      "token_start": 315,
+      "token_end": 339,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 68.46,
+      "end": 72.72,
+      "text": "活着的姑娘的嫁衣，躺在棺材盖上替一个跑掉的女儿死",
+      "token_start": 339,
+      "token_end": 363,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 72.72,
+      "end": 73.2,
+      "text": "。",
+      "token_start": 363,
+      "token_end": 364,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 73.2,
+      "end": 75.18,
+      "text": "到了半夜，和尚醒了。",
+      "token_start": 364,
+      "token_end": 374,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 75.18,
+      "end": 79.68,
+      "text": "他睁眼看见自己一身凤官霞配，屋里点着白竹，有人在",
+      "token_start": 374,
+      "token_end": 398,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 79.68,
+      "end": 84.66,
+      "text": "哭丧，他魂都吓飞了，摸黑翻墙跑了，跑到街上一身嫁",
+      "token_start": 398,
+      "token_end": 422,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 84.66,
+      "end": 89.1,
+      "text": "衣太扎眼，他敲开了巷口莫老汉的门，用那身嫁衣，换",
+      "token_start": 422,
+      "token_end": 446,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 89.1,
+      "end": 90.24,
+      "text": "了一身旧衣裳。",
+      "token_start": 446,
+      "token_end": 453,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 90.24,
+      "end": 92.22,
+      "text": "莫老汉是个做小买卖的老实人。",
+      "token_start": 453,
+      "token_end": 467,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 92.22,
+      "end": 97.2,
+      "text": "他觉得这和尚怪，但嫁衣值前就换了第二天，井里捞出",
+      "token_start": 467,
+      "token_end": 491,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 97.2,
+      "end": 98.28,
+      "text": "一具尸体。",
+      "token_start": 491,
+      "token_end": 496,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 98.28,
+      "end": 99.66,
+      "text": "和尚死了。",
+      "token_start": 496,
+      "token_end": 501,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 99.66,
+      "end": 103.98,
+      "text": "有人在他返城路上见过他他去调戏一个富人被富人的丈",
+      "token_start": 501,
+      "token_end": 525,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 103.98,
+      "end": 107.7,
+      "text": "夫一个姓吴的屠户当场砍死，扔进了井。",
+      "token_start": 525,
+      "token_end": 543,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 107.7,
+      "end": 112.02,
+      "text": "可井里捞上来的这个人身上穿的是莫老汉的旧衣上，于",
+      "token_start": 543,
+      "token_end": 567,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 112.02,
+      "end": 114.72,
+      "text": "是阳曲县令杨崇民定了案。",
+      "token_start": 567,
+      "token_end": 579,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 114.72,
+      "end": 119.34,
+      "text": "莫老汉杀人一个换了一身衣服的老头成了杀人犯。",
+      "token_start": 579,
+      "token_end": 601,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 119.34,
+      "end": 122.22,
+      "text": "这时候第二个知道真相的人出现了。",
+      "token_start": 601,
+      "token_end": 617,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 122.22,
+      "end": 126.0,
+      "text": "曹文黄带着玉姑赶路路上在一家酒店歇脚。",
+      "token_start": 617,
+      "token_end": 636,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 126.0,
+      "end": 130.86,
+      "text": "店主正是那个无屠户吴徒户喝多了，把沙和尚抛井里的",
+      "token_start": 636,
+      "token_end": 660,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 130.86,
+      "end": 132.6,
+      "text": "事当笑话讲了出来。",
+      "token_start": 660,
+      "token_end": 669,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 132.6,
+      "end": 135.9,
+      "text": "曹文黄听完立刻明白莫老汉是被冤枉的。",
+      "token_start": 669,
+      "token_end": 687,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 135.9,
+      "end": 140.46,
+      "text": "他没跑，他转身回了阳曲县去县衙替一个跟自己毫无关",
+      "token_start": 687,
+      "token_end": 711,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 140.46,
+      "end": 142.02,
+      "text": "系的老头深冤。",
+      "token_start": 711,
+      "token_end": 718,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 142.02,
+      "end": 144.54,
+      "text": "接下来是这一案最冷的一段。",
+      "token_start": 718,
+      "token_end": 731,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 144.54,
+      "end": 146.64,
+      "text": "杨崇民听完知道错了。",
+      "token_start": 731,
+      "token_end": 741,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 146.64,
+      "end": 149.64,
+      "text": "他知道莫老汉没杀人也知道真凶是谁。",
+      "token_start": 741,
+      "token_end": 758,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 149.64,
+      "end": 152.82,
+      "text": "然后他做了一个选择将错就错。",
+      "token_start": 758,
+      "token_end": 772,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 152.82,
+      "end": 157.5,
+      "text": "因为案子是他判的翻过来错判的就是他于是他把来深冤",
+      "token_start": 772,
+      "token_end": 796,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 157.5,
+      "end": 161.04,
+      "text": "的曹文黄案成同谋，一起关进了老李。",
+      "token_start": 796,
+      "token_end": 813,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 161.04,
+      "end": 165.12,
+      "text": "一个人为了不认错，可以把另一个来旧人的好人也变成",
+      "token_start": 813,
+      "token_end": 837,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 165.12,
+      "end": 169.86,
+      "text": "犯人案子眼看就要这么定了，转机来自一纸认命。",
+      "token_start": 837,
+      "token_end": 859,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 169.86,
+      "end": 175.32,
+      "text": "陈底杰从交城县令升任山西提刑暗查史，专管全省刑",
+      "token_start": 859,
+      "token_end": 882,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 175.32,
+      "end": 175.74,
+      "text": "狱。",
+      "token_start": 882,
+      "token_end": 884,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 175.74,
+      "end": 177.84,
+      "text": "他上任就提审了这个案子。",
+      "token_start": 884,
+      "token_end": 896,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 177.84,
+      "end": 182.64,
+      "text": "吴屠户如实昭供张百万没法再瞒，交代了冒失诈死的家",
+      "token_start": 896,
+      "token_end": 920,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 182.64,
+      "end": 187.98,
+      "text": "丑结局是莫老汉曹文黄无罪开事吴屠户因和尚先调",
+      "token_start": 920,
+      "token_end": 942,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 187.98,
+      "end": 193.44,
+      "text": "戏其妻免死发配充军张百万被训斥，认下了这个穷女婿",
+      "token_start": 942,
+      "token_end": 966,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 193.44,
+      "end": 198.6,
+      "text": "杨崇民草间人命革职查办预估和曹文黄最后成了婚。",
+      "token_start": 966,
+      "token_end": 989,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 198.6,
+      "end": 203.46,
+      "text": "到这儿故事讲完了一环寇一环每个巧合都把好人往绝路",
+      "token_start": 989,
+      "token_end": 1013,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 203.46,
+      "end": 205.92,
+      "text": "上又推一步，确实是奇案。",
+      "token_start": 1013,
+      "token_end": 1025,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 205.92,
+      "end": 209.58,
+      "text": "但我今天真正想说的是这故事之外的一件事。",
+      "token_start": 1025,
+      "token_end": 1045,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 209.58,
+      "end": 211.8,
+      "text": "前三案我们都能查到东西。",
+      "token_start": 1045,
+      "token_end": 1057,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 211.8,
+      "end": 217.08,
+      "text": "杨乃五案申报从光绪三年一路追到平反次马案军机处",
+      "token_start": 1057,
+      "token_end": 1080,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 217.08,
+      "end": 222.12,
+      "text": "陆复上狱结案奏折都还在杨月楼案当时的报纸连篇炒了",
+      "token_start": 1080,
+      "token_end": 1104,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 222.12,
+      "end": 222.9,
+      "text": "一年。",
+      "token_start": 1104,
+      "token_end": 1107,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 222.9,
+      "end": 228.3,
+      "text": "这一案没有翻遍清代官方档案地方志和当时的报刊，找",
+      "token_start": 1107,
+      "token_end": 1131,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 228.3,
+      "end": 230.82,
+      "text": "不到一条案发当时的一手记录。",
+      "token_start": 1131,
+      "token_end": 1145,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 67,
+      "start": 230.82,
+      "end": 236.16,
+      "text": "他的纪术只见于晚清笔记清代野妓清败泪钞民国年",
+      "token_start": 1145,
+      "token_end": 1167,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 68,
+      "start": 236.16,
+      "end": 241.2,
+      "text": "间重印的阳曲县制以及后来的禁剧巨目，没有一件是一",
+      "token_start": 1167,
+      "token_end": 1191,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 69,
+      "start": 241.2,
+      "end": 243.48,
+      "text": "840年那一年留下来的。",
+      "token_start": 1191,
+      "token_end": 1203,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 70,
+      "start": 243.48,
+      "end": 247.86,
+      "text": "更麻烦的是，四大旗案这个名号本身有考证者指出，最",
+      "token_start": 1203,
+      "token_end": 1227,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 71,
+      "start": 247.86,
+      "end": 252.36,
+      "text": "早把四案编在一起刊刑时，原本选的并不是太原这一案",
+      "token_start": 1227,
+      "token_end": 1251,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 72,
+      "start": 252.36,
+      "end": 256.86,
+      "text": "，原来那一案写的太过血腥，编者觉得不宜渲染才换成",
+      "token_start": 1251,
+      "token_end": 1275,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 73,
+      "start": 256.86,
+      "end": 258.06,
+      "text": "了太原旗案。",
+      "token_start": 1275,
+      "token_end": 1281,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 74,
+      "start": 258.06,
+      "end": 262.14,
+      "text": "也就是说这一案能做进四大的位置，可能不是历史筛选",
+      "token_start": 1281,
+      "token_end": 1305,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 75,
+      "start": 262.14,
+      "end": 264.54,
+      "text": "的结果，而是一次编辑的选择。",
+      "token_start": 1305,
+      "token_end": 1319,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 76,
+      "start": 264.54,
+      "end": 268.2,
+      "text": "而且这个换稿的说法本身也还需要更多证据。",
+      "token_start": 1319,
+      "token_end": 1339,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 77,
+      "start": 268.2,
+      "end": 271.38,
+      "text": "这就是我讲到第四案时最想说的一句话。",
+      "token_start": 1339,
+      "token_end": 1357,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 78,
+      "start": 271.38,
+      "end": 275.46,
+      "text": "连四大旗案是哪四案都有一半是后人的手笔。",
+      "token_start": 1357,
+      "token_end": 1377,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 79,
+      "start": 275.46,
+      "end": 280.02,
+      "text": "所以这案子真正的旗不再诈尸，也不在井里的尸体，其",
+      "token_start": 1377,
+      "token_end": 1401,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 80,
+      "start": 280.02,
+      "end": 284.7,
+      "text": "在一个查不到原始卷宗的案子被讲了180年，讲的比",
+      "token_start": 1401,
+      "token_end": 1425,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 81,
+      "start": 284.7,
+      "end": 288.6,
+      "text": "有卷宗的那三案还完整，还生动还有名有姓。",
+      "token_start": 1425,
+      "token_end": 1445,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 82,
+      "start": 288.6,
+      "end": 293.46,
+      "text": "我们记住的历史有多少来自档案有多少来自戏台前三案",
+      "token_start": 1445,
+      "token_end": 1469,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 83,
+      "start": 293.46,
+      "end": 298.26,
+      "text": "我从卷宗奏折报纸里往外扣细节，扣到最后都得说一句",
+      "token_start": 1469,
+      "token_end": 1493,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 84,
+      "start": 298.26,
+      "end": 301.32,
+      "text": "这条是推测这一案恰好反过来。",
+      "token_start": 1493,
+      "token_end": 1507,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 85,
+      "start": 301.32,
+      "end": 305.52,
+      "text": "他没有一条原始纪录，却有一个所有人都记得的故事。",
+      "token_start": 1507,
+      "token_end": 1531,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 86,
+      "start": 305.52,
+      "end": 308.94,
+      "text": "档案会散卷宗会烧戏台不散。",
+      "token_start": 1531,
+      "token_end": 1544,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 87,
+      "start": 308.94,
+      "end": 313.32,
+      "text": "最后说一句，那个替莫老汉深冤的曹文黄本来已经跑出",
+      "token_start": 1544,
+      "token_end": 1568,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 88,
+      "start": 313.32,
+      "end": 313.86,
+      "text": "去了。",
+      "token_start": 1568,
+      "token_end": 1571,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 89,
+      "start": 313.86,
+      "end": 317.88,
+      "text": "他大可以带着姑娘远走高飞，一辈子没人知道这件事。",
+      "token_start": 1571,
+      "token_end": 1595,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 90,
+      "start": 317.88,
+      "end": 323.16,
+      "text": "他回来了四大旗案讲到这里，四个案子三种衙门一条规",
+      "token_start": 1595,
+      "token_end": 1619,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 91,
+      "start": 323.16,
+      "end": 323.82,
+      "text": "律。",
+      "token_start": 1619,
+      "token_end": 1621,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 92,
+      "start": 323.82,
+      "end": 327.24,
+      "text": "每次有人愿意回头案子才有翻的可能。",
+      "token_start": 1621,
+      "token_end": 1638,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 93,
+      "start": 327.24,
+      "end": 328.824,
+      "text": "这条不用查档案。",
+      "token_start": 1638,
+      "token_end": 1646,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

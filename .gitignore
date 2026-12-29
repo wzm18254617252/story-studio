@@ -36,3 +36,23 @@ Thumbs.db
 
 # Trae project skills (symlinked local skill)
 .trae/
+
+# Generated images and audio (keep locally, do not upload)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+!assets/sponsor/alipay.png
+!assets/sponsor/wechat-pay.png

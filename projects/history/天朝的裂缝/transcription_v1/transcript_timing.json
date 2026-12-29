@@ -1,0 +1,374 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/天朝的裂缝/narration.mp3",
+  "audio_sha256": "b50d387098a2d03edacd80e647451ff778bd363e357c0bfaece6490c09ebcbfd",
+  "duration": 146.304,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "6132563f6a3dcd8974752cf7d44fd8154056091c98cbb5253249d717feca876a",
+  "srt_sha256": "5e0be7c3642c0009cb4c6701025e0e22a3341d8bb0154712e0fbdcd5417a9b33",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 5.58,
+      "text": "1873年，杭州一位妻子死了，活着的两个人却被判",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.58,
+      "end": 9.78,
+      "text": "了凌迟，消息传开，整个杭州城都炸了。",
+      "token_start": 24,
+      "token_end": 42,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.78,
+      "end": 14.4,
+      "text": "死者叫葛翠莲同治12年11月的一个下午，他在家里",
+      "token_start": 42,
+      "token_end": 66,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 14.4,
+      "end": 17.22,
+      "text": "突然不省人事，当天就断了气。",
+      "token_start": 66,
+      "token_end": 80,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 17.22,
+      "end": 22.2,
+      "text": "邻居报了官一口咬定是丈夫杨乃武和住在隔壁的表妹小",
+      "token_start": 80,
+      "token_end": 104,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 22.2,
+      "end": 24.12,
+      "text": "白菜合谋下毒。",
+      "token_start": 104,
+      "token_end": 111,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 24.12,
+      "end": 29.04,
+      "text": "小白菜本名毕秀姑16岁，杨乃武的表妹就住在同一院",
+      "token_start": 111,
+      "token_end": 135,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 29.04,
+      "end": 33.54,
+      "text": "子里，谁都想不到这样一个体面人家会以这种方式被写",
+      "token_start": 135,
+      "token_end": 159,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 33.54,
+      "end": 34.56,
+      "text": "进历史。",
+      "token_start": 159,
+      "token_end": 163,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 34.56,
+      "end": 37.62,
+      "text": "可这案子从第一天起就不干净。",
+      "token_start": 163,
+      "token_end": 177,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 37.62,
+      "end": 41.1,
+      "text": "县官验尸没有验出毒药，却照样化押。",
+      "token_start": 177,
+      "token_end": 194,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 41.1,
+      "end": 46.8,
+      "text": "杨乃武不服连上三级衙门喊冤府暗查史巡抚一",
+      "token_start": 194,
+      "token_end": 214,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 46.8,
+      "end": 50.04,
+      "text": "路驳回，他告到秋审被勾了绝。",
+      "token_start": 214,
+      "token_end": 228,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 50.04,
+      "end": 53.1,
+      "text": "一个死刑犯眼看就要押赴刑场。",
+      "token_start": 228,
+      "token_end": 242,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 53.1,
+      "end": 56.88,
+      "text": "真正让这事翻天的，是经理的御史。",
+      "token_start": 242,
+      "token_end": 258,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 56.88,
+      "end": 62.1,
+      "text": "督察院左督御史胡光池文庆连名上奏，谈劾浙江",
+      "token_start": 258,
+      "token_end": 279,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 62.1,
+      "end": 67.26,
+      "text": "官场说验尸不时定案草率奏折递道御前，慈禧下了",
+      "token_start": 279,
+      "token_end": 301,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 67.26,
+      "end": 72.66,
+      "text": "一道御旨命刑部会同浙江提审刑部的潘茂源奉旨",
+      "token_start": 301,
+      "token_end": 322,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 72.66,
+      "end": 78.18,
+      "text": "在审，把案卷一夜夜翻回去看同治14年，杨乃武革职",
+      "token_start": 322,
+      "token_end": 346,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 78.18,
+      "end": 80.82,
+      "text": "光绪三年清廷下诏改判。",
+      "token_start": 346,
+      "token_end": 357,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 80.82,
+      "end": 82.86,
+      "text": "小白菜开事改嫁。",
+      "token_start": 357,
+      "token_end": 365,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 82.86,
+      "end": 87.54,
+      "text": "经手官员一个个被摘了顶带，这是晚清少有的一个死刑",
+      "token_start": 365,
+      "token_end": 389,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 87.54,
+      "end": 92.52,
+      "text": "冤案被自上而下翻过来的事，但翻案不等于清白葛翠莲",
+      "token_start": 389,
+      "token_end": 413,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 92.52,
+      "end": 94.02,
+      "text": "当年到底怎么死的。",
+      "token_start": 413,
+      "token_end": 422,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 94.02,
+      "end": 98.7,
+      "text": "卷宗里的验尸记录前后矛盾，毒从何来始终没有铁证。",
+      "token_start": 422,
+      "token_end": 446,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 98.7,
+      "end": 103.44,
+      "text": "杨乃武和小白菜是遗罪被放出来的，不是证名无罪，他",
+      "token_start": 446,
+      "token_end": 470,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 103.44,
+      "end": 106.56,
+      "text": "们逃过了刀，却逃不出那个年代的规则。",
+      "token_start": 470,
+      "token_end": 488,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 106.56,
+      "end": 111.3,
+      "text": "只要没人敢质疑衙门下一个葛翠莲照样死在没人翻开的",
+      "token_start": 488,
+      "token_end": 512,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 111.3,
+      "end": 112.38,
+      "text": "眼皮底下。",
+      "token_start": 512,
+      "token_end": 517,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 112.38,
+      "end": 116.88,
+      "text": "可正是这道裂缝，把天朝不可恨的旧秩序撕开了一个口",
+      "token_start": 517,
+      "token_end": 541,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 116.88,
+      "end": 117.54,
+      "text": "子。",
+      "token_start": 541,
+      "token_end": 543,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 117.54,
+      "end": 122.4,
+      "text": "地方衙门不敢再把死刑当生意做报管敢把官府的案卷摊",
+      "token_start": 543,
+      "token_end": 567,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 122.4,
+      "end": 126.96,
+      "text": "在所有人面前，京官愿意为一个外省的读书人跟整个官",
+      "token_start": 567,
+      "token_end": 591,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 126.96,
+      "end": 128.1,
+      "text": "场叫板。",
+      "token_start": 591,
+      "token_end": 595,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 128.1,
+      "end": 132.66,
+      "text": "杨乃武们没赢在制度，他们赢在那一年，有一群人不肯",
+      "token_start": 595,
+      "token_end": 619,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 132.66,
+      "end": 133.38,
+      "text": "闭嘴。",
+      "token_start": 619,
+      "token_end": 622,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 133.38,
+      "end": 137.88,
+      "text": "150年后，这桩案子被重新写进书里，成了晚清第一",
+      "token_start": 622,
+      "token_end": 646,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 137.88,
+      "end": 138.54,
+      "text": "冤案。",
+      "token_start": 646,
+      "token_end": 649,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 138.54,
+      "end": 143.4,
+      "text": "一个读书人用40年把天朝罪硬的那面墙敲出了一条缝",
+      "token_start": 649,
+      "token_end": 673,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 143.4,
+      "end": 146.304,
+      "text": "，只要逢还在光就还在。",
+      "token_start": 673,
+      "token_end": 684,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

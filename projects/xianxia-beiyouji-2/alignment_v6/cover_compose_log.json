@@ -1,0 +1,14 @@
+{
+  "template": "COVER5.png",
+  "base": "公用封面底座.png",
+  "art_source": "COVER6_退蕃军_ai_raw.png",
+  "output": "COVER6_退蕃军.png",
+  "size": [
+    1254,
+    1881
+  ],
+  "edits": [
+    "circle_numeral_5_to_6",
+    "lower_illustration_feather_blend"
+  ]
+}

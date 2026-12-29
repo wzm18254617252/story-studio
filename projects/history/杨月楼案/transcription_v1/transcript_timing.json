@@ -1,0 +1,734 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/杨月楼案/narration.mp3",
+  "audio_sha256": "f15c159768354fa8c2e42056713d92e6d51b9910200dff64bcf4b2facde70b36",
+  "duration": 326.424,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "2e2b15c9e125ceb51bfbba2e6c8c0ee9bfaa1e82e7017cef99e08b5615860cba",
+  "srt_sha256": "4b6d86729e406ced992e033d906e75ca93ab19a5546486758be8adce92d52e0c",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 5.4,
+      "text": "1873年，上海一个戏子娶了一个茶商的女儿，婚礼",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.4,
+      "end": 10.2,
+      "text": "当天，喜堂已经摆好和锦里刚要开始，衙门的差役和巡",
+      "token_start": 24,
+      "token_end": 48,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.2,
+      "end": 13.38,
+      "text": "捕冲了进来，把新郎新娘一起扭走。",
+      "token_start": 48,
+      "token_end": 64,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 13.38,
+      "end": 17.28,
+      "text": "新郎叫杨月楼是当时上海滩罪红的武生。",
+      "token_start": 64,
+      "token_end": 82,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 17.28,
+      "end": 21.48,
+      "text": "新娘姓韦17岁广东香山茶商家的女儿。",
+      "token_start": 82,
+      "token_end": 100,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 21.48,
+      "end": 26.52,
+      "text": "他们犯的罪叫梁建不婚，先把这个人说清楚，杨月楼安",
+      "token_start": 100,
+      "token_end": 124,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 26.52,
+      "end": 29.76,
+      "text": "徽淮宁人本名九昌字月楼。",
+      "token_start": 124,
+      "token_end": 136,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 29.76,
+      "end": 35.1,
+      "text": "他擅演侯戏人称杨侯子，后来名列同光十三绝识人",
+      "token_start": 136,
+      "token_end": 158,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 35.1,
+      "end": 40.32,
+      "text": "形容他玉立亭亭一兼文武站在台上是能让满场瞬间安",
+      "token_start": 158,
+      "token_end": 181,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 40.32,
+      "end": 41.7,
+      "text": "静的那种长相。",
+      "token_start": 181,
+      "token_end": 188,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 41.7,
+      "end": 44.82,
+      "text": "1873年，他在上海的丹桂茶园唱戏。",
+      "token_start": 188,
+      "token_end": 206,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 44.82,
+      "end": 48.66,
+      "text": "台下有个17岁的姑娘，跟着母亲连看了三天。",
+      "token_start": 206,
+      "token_end": 227,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 48.66,
+      "end": 52.68,
+      "text": "散场之后，他回家写了一封信，把自己的心意一字一句",
+      "token_start": 227,
+      "token_end": 251,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 52.68,
+      "end": 57.24,
+      "text": "写下来，托人送到后台这封信是整个案子的起典。",
+      "token_start": 251,
+      "token_end": 273,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 57.24,
+      "end": 59.76,
+      "text": "杨月楼回了信两人见了命。",
+      "token_start": 273,
+      "token_end": 285,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 59.76,
+      "end": 64.2,
+      "text": "姑娘的母亲王氏点了头，这里要说清楚，点头的是母亲",
+      "token_start": 285,
+      "token_end": 309,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 64.2,
+      "end": 65.34,
+      "text": "不是族里。",
+      "token_start": 309,
+      "token_end": 314,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 65.34,
+      "end": 69.12,
+      "text": "杨月楼按规矩下了聘定了亲挑了日子。",
+      "token_start": 314,
+      "token_end": 331,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 69.12,
+      "end": 74.22,
+      "text": "然后就到了婚礼那天报官的不是别人是韦家的族党理由",
+      "token_start": 331,
+      "token_end": 355,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 74.22,
+      "end": 79.5,
+      "text": "写在状旨上梁建不婚戏子是建民茶商家是梁",
+      "token_start": 355,
+      "token_end": 374,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 79.5,
+      "end": 84.72,
+      "text": "家这门亲事有辱门楣拜坏乡风，他们递上去的罪名是两",
+      "token_start": 374,
+      "token_end": 398,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 84.72,
+      "end": 90.06,
+      "text": "个字诱拐，于是婚礼变成了抓捕新郎新娘一起扭送县",
+      "token_start": 398,
+      "token_end": 421,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 90.06,
+      "end": 93.0,
+      "text": "署审这个案子的是上海之县。",
+      "token_start": 421,
+      "token_end": 434,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 93.0,
+      "end": 97.8,
+      "text": "据当时记载，这位知县也是广东人堂上的情形记在申报",
+      "token_start": 434,
+      "token_end": 458,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 97.8,
+      "end": 99.12,
+      "text": "和石人的比记里。",
+      "token_start": 458,
+      "token_end": 466,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 99.12,
+      "end": 104.46,
+      "text": "对杨月楼用了刑敲打其靖鼓白五一50下打在小腿",
+      "token_start": 466,
+      "token_end": 488,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 104.46,
+      "end": 109.74,
+      "text": "鼓上对韦阿宝批掌女嘴二百一个17岁的姑娘在公堂上",
+      "token_start": 488,
+      "token_end": 512,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 109.74,
+      "end": 111.12,
+      "text": "被打了200个嘴巴。",
+      "token_start": 512,
+      "token_end": 522,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 111.12,
+      "end": 116.58,
+      "text": "他说了什么，他说嫁鸡随机嫁狗随狗绝无懿志，于是又",
+      "token_start": 522,
+      "token_end": 546,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 116.58,
+      "end": 122.22,
+      "text": "打了2百判决下来，原话是将阿宝长则发善堂泽沛",
+      "token_start": 546,
+      "token_end": 568,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 122.22,
+      "end": 127.62,
+      "text": "如母王氏半语从众长则加号严门试众杨月楼再与",
+      "token_start": 568,
+      "token_end": 589,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 127.62,
+      "end": 132.6,
+      "text": "吃责收禁上须另刑纠结，请留意这三个处置。",
+      "token_start": 589,
+      "token_end": 609,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 132.6,
+      "end": 137.88,
+      "text": "一庄诱拐案吏被诱拐的那个人判的是泽沛由善堂替他",
+      "token_start": 609,
+      "token_end": 632,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 137.88,
+      "end": 142.62,
+      "text": "另找一个丈夫真正被当成罪人的是那个在堂上说了绝无",
+      "token_start": 632,
+      "token_end": 656,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 142.62,
+      "end": 145.56,
+      "text": "懿志的姑娘和那个替他做主的母亲。",
+      "token_start": 656,
+      "token_end": 672,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 145.56,
+      "end": 150.3,
+      "text": "而梁建不婚这四个字，从头到尾没有出现在大清律吏的",
+      "token_start": 672,
+      "token_end": 696,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 150.3,
+      "end": 154.08,
+      "text": "任何一条里，他只出现在族挡的状旨上。",
+      "token_start": 696,
+      "token_end": 714,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 154.08,
+      "end": 159.6,
+      "text": "案子没有停在县衙松江府审过江苏暗查史审过江苏巡",
+      "token_start": 714,
+      "token_end": 737,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 159.6,
+      "end": 165.0,
+      "text": "抚审过，最后报到刑部杨月楼被押着从上海到苏州到华",
+      "token_start": 737,
+      "token_end": 761,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 165.0,
+      "end": 170.1,
+      "text": "庭一战一战的过唐，他翻过供又在言刑之下任了据记载",
+      "token_start": 761,
+      "token_end": 785,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 170.1,
+      "end": 175.62,
+      "text": "，江苏暗查史魏荣光曾不肯用刑案子发回松江府重审几",
+      "token_start": 785,
+      "token_end": 809,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 175.62,
+      "end": 181.14,
+      "text": "经反复结论还是那四个字依诱拐律苛以军钱充",
+      "token_start": 809,
+      "token_end": 829,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 181.14,
+      "end": 186.48,
+      "text": "军案子从1873年审到1874年底杨月楼已经在",
+      "token_start": 829,
+      "token_end": 852,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 186.48,
+      "end": 187.98,
+      "text": "等着起戒发配。",
+      "token_start": 852,
+      "token_end": 859,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 187.98,
+      "end": 192.42,
+      "text": "而就在这段时间，上海滩发生了一件从前没有过的事。",
+      "token_start": 859,
+      "token_end": 883,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 192.42,
+      "end": 194.46,
+      "text": "申报刚创刊一年多。",
+      "token_start": 883,
+      "token_end": 892,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 194.46,
+      "end": 199.26,
+      "text": "他连着报道这个案子，从唐审细节到叛词一篇接一篇。",
+      "token_start": 892,
+      "token_end": 916,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 199.26,
+      "end": 203.82,
+      "text": "上海的文人身上报人全被卷了进来，为戏子该不该娶梁",
+      "token_start": 916,
+      "token_end": 940,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 203.82,
+      "end": 206.34,
+      "text": "家女打了整整一年的比账。",
+      "token_start": 940,
+      "token_end": 952,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 206.34,
+      "end": 211.38,
+      "text": "一派替杨月楼喊冤，说律立里根本没有良建不婚这一条",
+      "token_start": 952,
+      "token_end": 976,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 211.38,
+      "end": 214.92,
+      "text": "一派替阻挡说话，说封话大于一切。",
+      "token_start": 976,
+      "token_end": 992,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 214.92,
+      "end": 219.54,
+      "text": "这是中国近代第一次舆论站到一个建民这边，而且声音",
+      "token_start": 992,
+      "token_end": 1016,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 219.54,
+      "end": 221.4,
+      "text": "大到连官府都听见了。",
+      "token_start": 1016,
+      "token_end": 1026,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 221.4,
+      "end": 223.62,
+      "text": "但舆论没有改变判决。",
+      "token_start": 1026,
+      "token_end": 1036,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 223.62,
+      "end": 228.84,
+      "text": "县衙府衙暗查史巡抚刑部武道官全部维持原",
+      "token_start": 1036,
+      "token_end": 1055,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 228.84,
+      "end": 231.78,
+      "text": "判道理赢了人没赢。",
+      "token_start": 1055,
+      "token_end": 1064,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 231.78,
+      "end": 233.46,
+      "text": "转籍来得很荒谬。",
+      "token_start": 1064,
+      "token_end": 1072,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 233.46,
+      "end": 236.76,
+      "text": "1875年一月12日同治地驾崩。",
+      "token_start": 1072,
+      "token_end": 1088,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 236.76,
+      "end": 240.54,
+      "text": "又赶上慈禧四十寿臣赵吏大赦天下。",
+      "token_start": 1088,
+      "token_end": 1104,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 240.54,
+      "end": 246.12,
+      "text": "杨月楼在赦免之猎光绪元年经上海县江苏暗查史",
+      "token_start": 1104,
+      "token_end": 1125,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 246.12,
+      "end": 251.46,
+      "text": "巡抚合准，他免于次配起介被递解回安庆原籍，他没",
+      "token_start": 1125,
+      "token_end": 1148,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 251.46,
+      "end": 255.84,
+      "text": "有洗清罪名，他是被赦掉的，这是两件完全不同的事。",
+      "token_start": 1148,
+      "token_end": 1172,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 255.84,
+      "end": 258.72,
+      "text": "前者叫平反，后者叫运起。",
+      "token_start": 1172,
+      "token_end": 1184,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 258.72,
+      "end": 263.7,
+      "text": "那韦阿宝呢申报后来的报道说，他被善唐泽沛配给了一",
+      "token_start": 1184,
+      "token_end": 1208,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 263.7,
+      "end": 268.38,
+      "text": "个70多岁的老翁，这就是泽沛杨月楼回了安庆，他后",
+      "token_start": 1208,
+      "token_end": 1232,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 268.38,
+      "end": 271.98,
+      "text": "来又重新登台，一直唱到1889年去世。",
+      "token_start": 1232,
+      "token_end": 1251,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 67,
+      "start": 271.98,
+      "end": 277.14,
+      "text": "他的儿子叫杨小楼是京剧武生的一代宗师与梅兰芳于叔",
+      "token_start": 1251,
+      "token_end": 1275,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 68,
+      "start": 277.14,
+      "end": 278.16,
+      "text": "延齐名。",
+      "token_start": 1275,
+      "token_end": 1279,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 69,
+      "start": 278.16,
+      "end": 282.36,
+      "text": "所以这案子真正的旗不在那200个嘴巴，也不在那1",
+      "token_start": 1279,
+      "token_end": 1303,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 70,
+      "start": 282.36,
+      "end": 287.94,
+      "text": "50下靖谷其在一个县衙审了一桩婚事，一路审到刑部",
+      "token_start": 1303,
+      "token_end": 1327,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 71,
+      "start": 287.94,
+      "end": 291.66,
+      "text": "武道衙门给出的答案是同一个戏子不配。",
+      "token_start": 1327,
+      "token_end": 1345,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 72,
+      "start": 291.66,
+      "end": 296.82,
+      "text": "而这条规矩从来没有写进过大清律吏他写在族谱里写在",
+      "token_start": 1345,
+      "token_end": 1369,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 73,
+      "start": 296.82,
+      "end": 301.44,
+      "text": "乡约里，写在每一个我们这一族不能这样的演审里。",
+      "token_start": 1369,
+      "token_end": 1392,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 74,
+      "start": 301.44,
+      "end": 304.26,
+      "text": "官府的板子只是替他执行。",
+      "token_start": 1392,
+      "token_end": 1404,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 75,
+      "start": 304.26,
+      "end": 308.94,
+      "text": "杨月楼在台上演的是侯王一个跟头十万八千里下了台，",
+      "token_start": 1404,
+      "token_end": 1428,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 76,
+      "start": 308.94,
+      "end": 313.5,
+      "text": "他连取一个愿意嫁给他的姑娘的资格都没有可20年后",
+      "token_start": 1428,
+      "token_end": 1452,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 77,
+      "start": 313.5,
+      "end": 318.42,
+      "text": "，他的儿子成了宗师等籍能判一个人的罪，判不了他儿",
+      "token_start": 1452,
+      "token_end": 1476,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 78,
+      "start": 318.42,
+      "end": 319.74,
+      "text": "子的嗓子。",
+      "token_start": 1476,
+      "token_end": 1481,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 79,
+      "start": 319.74,
+      "end": 324.96,
+      "text": "下一个案子往北走山西太原一桩新婚之业的命案，越",
+      "token_start": 1481,
+      "token_end": 1504,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 80,
+      "start": 324.96,
+      "end": 326.424,
+      "text": "审月不向命案。",
+      "token_start": 1504,
+      "token_end": 1511,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

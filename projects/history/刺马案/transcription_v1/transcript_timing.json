@@ -1,0 +1,491 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/刺马案/narration.mp3",
+  "audio_sha256": "eea5bb58c7d842fbe351121bdf61c9a3a261788dd3c2b85021b93474d572cd04",
+  "duration": 183.48,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "60ec8628c9678c2ef35ce682f3bb7996b490cbfef2d4aed6c1959e08c6e1b524",
+  "srt_sha256": "50a63dd555304f2d777be37e3647ebd69ddc0e13dd2ca57a3b1ef84087a5939b",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.52,
+      "text": "1870年8月22日，南京两江总督马新贻在衙署门",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.52,
+      "end": 8.22,
+      "text": "口被一刀捅倒，刺客没有跑。",
+      "token_start": 24,
+      "token_end": 37,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 8.22,
+      "end": 12.84,
+      "text": "那天上午，马新贻在建道阅设完璧，不行回蜀，走到后",
+      "token_start": 37,
+      "token_end": 61,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 12.84,
+      "end": 15.78,
+      "text": "院门口，人群里有人举着状旨喊冤。",
+      "token_start": 61,
+      "token_end": 77,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 15.78,
+      "end": 20.04,
+      "text": "就在众人目光被引开的那一瞬，另一个人从侧旁闪出短",
+      "token_start": 77,
+      "token_end": 101,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 20.04,
+      "end": 23.88,
+      "text": "刀直入右肋，刀没有拔出来，伤口没有流血。",
+      "token_start": 101,
+      "token_end": 121,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 23.88,
+      "end": 28.86,
+      "text": "马新贻低头看清了那张脸，说了一句，是耳焉又回头对",
+      "token_start": 121,
+      "token_end": 145,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 28.86,
+      "end": 30.9,
+      "text": "左右说，不要难为他。",
+      "token_start": 145,
+      "token_end": 155,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 30.9,
+      "end": 32.64,
+      "text": "第二天，他死了。",
+      "token_start": 155,
+      "token_end": 163,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 32.64,
+      "end": 34.08,
+      "text": "刺客没有逃。",
+      "token_start": 163,
+      "token_end": 169,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 34.08,
+      "end": 39.3,
+      "text": "他站在原地等兵丁围上来，喊了一句，务冤他人刺马者",
+      "token_start": 169,
+      "token_end": 193,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 39.3,
+      "end": 42.96,
+      "text": "，我也我愿以碎，我绝不逃。",
+      "token_start": 193,
+      "token_end": 206,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 42.96,
+      "end": 47.58,
+      "text": "这是同治朝第一个被当街杀掉的封疆大吏，朝廷必须审",
+      "token_start": 206,
+      "token_end": 230,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 47.58,
+      "end": 51.78,
+      "text": "，而且必须审出一个所有人都信的结果，先接手的是江",
+      "token_start": 230,
+      "token_end": 254,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 51.78,
+      "end": 54.84,
+      "text": "宁将军魁玉和曹运总督张之万。",
+      "token_start": 254,
+      "token_end": 268,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 54.84,
+      "end": 59.52,
+      "text": "张之万跟马新贻同绑进士，审了几个月供辞改了几回。",
+      "token_start": 268,
+      "token_end": 292,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 59.52,
+      "end": 64.14,
+      "text": "朝廷不满意，把曾国藩从直吏调回两江，又派刑部尚书",
+      "token_start": 292,
+      "token_end": 316,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 64.14,
+      "end": 69.36,
+      "text": "正蹲锦做钦差兴夜赶往江宁复审复审之后，正敦锦和曾",
+      "token_start": 316,
+      "token_end": 340,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 69.36,
+      "end": 72.42,
+      "text": "国藩连名上奏，给出了定案说法。",
+      "token_start": 340,
+      "token_end": 355,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 72.42,
+      "end": 77.04,
+      "text": "张文祥太平军漏网之卒，又通浙江南田海盗。",
+      "token_start": 355,
+      "token_end": 375,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 77.04,
+      "end": 79.86,
+      "text": "马新贻坐浙江巡抚时大举捕杀海盗。",
+      "token_start": 375,
+      "token_end": 391,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 79.86,
+      "end": 81.48,
+      "text": "他的同伙多被政法。",
+      "token_start": 391,
+      "token_end": 400,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 81.48,
+      "end": 85.98,
+      "text": "他的妻子罗氏被无秉谢右逃，他告到衙门，马新贻不准",
+      "token_start": 400,
+      "token_end": 424,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 85.98,
+      "end": 86.34,
+      "text": "审理。",
+      "token_start": 424,
+      "token_end": 427,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 86.34,
+      "end": 90.96,
+      "text": "他在新市镇四开小鸭当铺，正好撞上马新贻出告使查禁",
+      "token_start": 427,
+      "token_end": 451,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 90.96,
+      "end": 91.32,
+      "text": "。",
+      "token_start": 451,
+      "token_end": 452,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 91.32,
+      "end": 95.1,
+      "text": "三件事叠在一起，他怀恨在心，于是行刺。",
+      "token_start": 452,
+      "token_end": 471,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 95.1,
+      "end": 98.16,
+      "text": "时无另有主使，也无知情同谋。",
+      "token_start": 471,
+      "token_end": 485,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 98.16,
+      "end": 102.96,
+      "text": "1871年4月4日，张文祥在金陵小营被凌池处死，",
+      "token_start": 485,
+      "token_end": 509,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 102.96,
+      "end": 105.42,
+      "text": "斋心制继于马新贻就前。",
+      "token_start": 509,
+      "token_end": 520,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 105.42,
+      "end": 108.72,
+      "text": "案子结了悬夷才真正开始。",
+      "token_start": 520,
+      "token_end": 532,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 108.72,
+      "end": 113.52,
+      "text": "一个人一把短刀，怎么就能穿过总督的亲兵，当时就有",
+      "token_start": 532,
+      "token_end": 556,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 113.52,
+      "end": 118.86,
+      "text": "人不信同朝的乔嵩年在诗里写群公张奏分明在，不及",
+      "token_start": 556,
+      "token_end": 579,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 118.86,
+      "end": 120.72,
+      "text": "歌场毒写针。",
+      "token_start": 579,
+      "token_end": 585,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 120.72,
+      "end": 125.1,
+      "text": "官府的公章奏折写的清清楚楚，抵不上戏台上演的那一",
+      "token_start": 585,
+      "token_end": 609,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 125.1,
+      "end": 127.8,
+      "text": "出针民间流传的是另一个版本。",
+      "token_start": 609,
+      "token_end": 623,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 127.8,
+      "end": 132.18,
+      "text": "张文祥为结拜兄弟报仇，马新贻占了兄弟的妻子又把兄",
+      "token_start": 623,
+      "token_end": 647,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 132.18,
+      "end": 133.02,
+      "text": "弟害死。",
+      "token_start": 647,
+      "token_end": 651,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 133.02,
+      "end": 137.7,
+      "text": "张文祥隐忍多年，等的就是这一刀这个故事被编城戏叫",
+      "token_start": 651,
+      "token_end": 675,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 137.7,
+      "end": 142.98,
+      "text": "刺马一直唱到今天但戏是戏现存档案里能坐实的只",
+      "token_start": 675,
+      "token_end": 697,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 142.98,
+      "end": 146.46,
+      "text": "有那份挟私院无主使的供词。",
+      "token_start": 697,
+      "token_end": 710,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 146.46,
+      "end": 151.32,
+      "text": "为有报仇湘军内斗政治灭口，都只是后人的推测，没有",
+      "token_start": 710,
+      "token_end": 734,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 151.32,
+      "end": 153.06,
+      "text": "一条拿得出铁证。",
+      "token_start": 734,
+      "token_end": 742,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 153.06,
+      "end": 157.98,
+      "text": "所以这案子真正的旗，不在谁杀了马新贻一个朝廷动用",
+      "token_start": 742,
+      "token_end": 766,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 157.98,
+      "end": 162.66,
+      "text": "三拨重臣审了8个月，最后交出的答案，谁也不信，可",
+      "token_start": 766,
+      "token_end": 790,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 162.66,
+      "end": 164.04,
+      "text": "人人都签了字。",
+      "token_start": 790,
+      "token_end": 797,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 164.04,
+      "end": 168.48,
+      "text": "张文祥那一刀捅穿的不只是一个总督的肋骨，是封疆大",
+      "token_start": 797,
+      "token_end": 821,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 168.48,
+      "end": 170.28,
+      "text": "吏不可犯那层皮。",
+      "token_start": 821,
+      "token_end": 829,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 170.28,
+      "end": 173.16,
+      "text": "从这天起，晚清的官场记住了一件事。",
+      "token_start": 829,
+      "token_end": 846,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 173.16,
+      "end": 177.06,
+      "text": "最上面的位置也会被一个普通人一刀够到。",
+      "token_start": 846,
+      "token_end": 865,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 177.06,
+      "end": 178.92,
+      "text": "三年后，浙江余杭。",
+      "token_start": 865,
+      "token_end": 874,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 178.92,
+      "end": 183.18,
+      "text": "另一桩案子让同一套衙门第一次低了头，那是下一个故",
+      "token_start": 874,
+      "token_end": 898,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 183.18,
+      "end": 183.48,
+      "text": "事。",
+      "token_start": 898,
+      "token_end": 900,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

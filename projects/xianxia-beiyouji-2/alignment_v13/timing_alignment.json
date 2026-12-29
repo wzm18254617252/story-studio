@@ -1,0 +1,309 @@
+{
+  "audio": "narration13.mp3",
+  "audio_sha256": "2c82faaf8fb1870ff0990745c93f9c843888e0e3417ed72e737abb5b3a9e30ec",
+  "duration": 211.176,
+  "asr_similarity": 0.84,
+  "boundary_basis": "measured Coli token onsets; start=0.0, end=audio_duration",
+  "shots": [
+    {
+      "id": "S001",
+      "manuscript_span": [
+        0,
+        45
+      ],
+      "matched_chars": 39,
+      "total_chars": 45,
+      "match_ratio": 0.8667,
+      "first_token": 0,
+      "last_token": 43,
+      "audio_start": 0.0,
+      "audio_end": 10.14,
+      "duration": 10.14
+    },
+    {
+      "id": "S002",
+      "manuscript_span": [
+        45,
+        95
+      ],
+      "matched_chars": 43,
+      "total_chars": 50,
+      "match_ratio": 0.86,
+      "first_token": 44,
+      "last_token": 90,
+      "audio_start": 10.14,
+      "audio_end": 21.36,
+      "duration": 11.22
+    },
+    {
+      "id": "S003",
+      "manuscript_span": [
+        95,
+        162
+      ],
+      "matched_chars": 51,
+      "total_chars": 67,
+      "match_ratio": 0.7612,
+      "first_token": 92,
+      "last_token": 155,
+      "audio_start": 21.36,
+      "audio_end": 35.64,
+      "duration": 14.28
+    },
+    {
+      "id": "S004",
+      "manuscript_span": [
+        162,
+        189
+      ],
+      "matched_chars": 22,
+      "total_chars": 27,
+      "match_ratio": 0.8148,
+      "first_token": 156,
+      "last_token": 178,
+      "audio_start": 35.64,
+      "audio_end": 41.64,
+      "duration": 6.0
+    },
+    {
+      "id": "S005",
+      "manuscript_span": [
+        189,
+        223
+      ],
+      "matched_chars": 29,
+      "total_chars": 34,
+      "match_ratio": 0.8529,
+      "first_token": 179,
+      "last_token": 208,
+      "audio_start": 41.64,
+      "audio_end": 48.3,
+      "duration": 6.66
+    },
+    {
+      "id": "S006",
+      "manuscript_span": [
+        223,
+        280
+      ],
+      "matched_chars": 41,
+      "total_chars": 57,
+      "match_ratio": 0.7193,
+      "first_token": 209,
+      "last_token": 256,
+      "audio_start": 48.3,
+      "audio_end": 60.36,
+      "duration": 12.06
+    },
+    {
+      "id": "S007",
+      "manuscript_span": [
+        280,
+        344
+      ],
+      "matched_chars": 51,
+      "total_chars": 64,
+      "match_ratio": 0.7969,
+      "first_token": 257,
+      "last_token": 313,
+      "audio_start": 60.36,
+      "audio_end": 73.74,
+      "duration": 13.38
+    },
+    {
+      "id": "S008",
+      "manuscript_span": [
+        344,
+        382
+      ],
+      "matched_chars": 34,
+      "total_chars": 38,
+      "match_ratio": 0.8947,
+      "first_token": 314,
+      "last_token": 348,
+      "audio_start": 73.74,
+      "audio_end": 81.48,
+      "duration": 7.74
+    },
+    {
+      "id": "S009",
+      "manuscript_span": [
+        382,
+        426
+      ],
+      "matched_chars": 37,
+      "total_chars": 44,
+      "match_ratio": 0.8409,
+      "first_token": 349,
+      "last_token": 388,
+      "audio_start": 81.48,
+      "audio_end": 90.9,
+      "duration": 9.42
+    },
+    {
+      "id": "S010",
+      "manuscript_span": [
+        426,
+        456
+      ],
+      "matched_chars": 22,
+      "total_chars": 30,
+      "match_ratio": 0.7333,
+      "first_token": 389,
+      "last_token": 413,
+      "audio_start": 90.9,
+      "audio_end": 97.32,
+      "duration": 6.42
+    },
+    {
+      "id": "S011",
+      "manuscript_span": [
+        456,
+        496
+      ],
+      "matched_chars": 35,
+      "total_chars": 40,
+      "match_ratio": 0.875,
+      "first_token": 418,
+      "last_token": 454,
+      "audio_start": 97.32,
+      "audio_end": 105.48,
+      "duration": 8.16
+    },
+    {
+      "id": "S012",
+      "manuscript_span": [
+        496,
+        601
+      ],
+      "matched_chars": 89,
+      "total_chars": 105,
+      "match_ratio": 0.8476,
+      "first_token": 455,
+      "last_token": 551,
+      "audio_start": 105.48,
+      "audio_end": 127.74,
+      "duration": 22.26
+    },
+    {
+      "id": "S013",
+      "manuscript_span": [
+        601,
+        658
+      ],
+      "matched_chars": 39,
+      "total_chars": 57,
+      "match_ratio": 0.6842,
+      "first_token": 552,
+      "last_token": 604,
+      "audio_start": 127.74,
+      "audio_end": 139.74,
+      "duration": 12.0
+    },
+    {
+      "id": "S014",
+      "manuscript_span": [
+        658,
+        704
+      ],
+      "matched_chars": 33,
+      "total_chars": 46,
+      "match_ratio": 0.7174,
+      "first_token": 605,
+      "last_token": 645,
+      "audio_start": 139.74,
+      "audio_end": 149.04,
+      "duration": 9.3
+    },
+    {
+      "id": "S015",
+      "manuscript_span": [
+        704,
+        740
+      ],
+      "matched_chars": 24,
+      "total_chars": 36,
+      "match_ratio": 0.6667,
+      "first_token": 646,
+      "last_token": 677,
+      "audio_start": 149.04,
+      "audio_end": 156.48,
+      "duration": 7.44
+    },
+    {
+      "id": "S016",
+      "manuscript_span": [
+        740,
+        794
+      ],
+      "matched_chars": 36,
+      "total_chars": 54,
+      "match_ratio": 0.6667,
+      "first_token": 678,
+      "last_token": 723,
+      "audio_start": 156.48,
+      "audio_end": 167.94,
+      "duration": 11.46
+    },
+    {
+      "id": "S017",
+      "manuscript_span": [
+        794,
+        839
+      ],
+      "matched_chars": 36,
+      "total_chars": 45,
+      "match_ratio": 0.8,
+      "first_token": 724,
+      "last_token": 763,
+      "audio_start": 167.94,
+      "audio_end": 177.6,
+      "duration": 9.66
+    },
+    {
+      "id": "S018",
+      "manuscript_span": [
+        839,
+        872
+      ],
+      "matched_chars": 32,
+      "total_chars": 33,
+      "match_ratio": 0.9697,
+      "first_token": 765,
+      "last_token": 797,
+      "audio_start": 177.6,
+      "audio_end": 184.56,
+      "duration": 6.96
+    },
+    {
+      "id": "S019",
+      "manuscript_span": [
+        872,
+        890
+      ],
+      "matched_chars": 14,
+      "total_chars": 18,
+      "match_ratio": 0.7778,
+      "first_token": 798,
+      "last_token": 811,
+      "audio_start": 184.56,
+      "audio_end": 187.92,
+      "duration": 3.36
+    },
+    {
+      "id": "S020",
+      "manuscript_span": [
+        890,
+        1001
+      ],
+      "matched_chars": 99,
+      "total_chars": 111,
+      "match_ratio": 0.8919,
+      "first_token": 812,
+      "last_token": 917,
+      "audio_start": 187.92,
+      "audio_end": 211.176,
+      "duration": 23.256
+    }
+  ]
+}

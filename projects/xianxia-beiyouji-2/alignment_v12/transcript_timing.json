@@ -1,0 +1,473 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration12.mp3",
+  "audio_sha256": "328f8cb6892c94d8b759b5953a21e79a73291bd5826b29492eea5a58c4750eeb",
+  "duration": 198.552,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "b5337e243852e43b4e5edc6737b8715b04b63e94fb765af581022d330a282378",
+  "srt_sha256": "116f5d984358ef65ac68fa7254c103bfb689629aee6c58ec3c05038f2489db68",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.46,
+      "text": "书接上回上回说道，路旁道士自称不指阳间今生之",
+      "token_start": 0,
+      "token_end": 22,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.46,
+      "end": 8.58,
+      "text": "路，单指陛下阴间来世之路。",
+      "token_start": 22,
+      "token_end": 35,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 8.58,
+      "end": 10.5,
+      "text": "国王听了不由得动问。",
+      "token_start": 35,
+      "token_end": 45,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 10.5,
+      "end": 16.26,
+      "text": "王道，听青之言，能指来生之路，莫非仙狐道士道",
+      "token_start": 45,
+      "token_end": 67,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 16.26,
+      "end": 17.1,
+      "text": "山人也。",
+      "token_start": 67,
+      "token_end": 71,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 17.1,
+      "end": 22.62,
+      "text": "王又道卿何以知来世道士道，夫知今生及知来世",
+      "token_start": 71,
+      "token_end": 92,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 22.62,
+      "end": 28.02,
+      "text": "之乐及即之生悲知聚会及知离别，莫言来世虽百",
+      "token_start": 92,
+      "token_end": 113,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 28.02,
+      "end": 29.52,
+      "text": "事可知也。",
+      "token_start": 113,
+      "token_end": 118,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 29.52,
+      "end": 34.68,
+      "text": "王又道何以见得道士道，昔日梁武帝曾有诗云，名",
+      "token_start": 118,
+      "token_end": 140,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 34.68,
+      "end": 39.9,
+      "text": "利虚花水上欧，酒色才气似千牛，眼前逍遥容易",
+      "token_start": 140,
+      "token_end": 161,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 39.9,
+      "end": 42.84,
+      "text": "过酒后终事亦枯骸。",
+      "token_start": 161,
+      "token_end": 170,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 42.84,
+      "end": 48.24,
+      "text": "王听罢说道，卿既知超生免死之方，请回孤巢中",
+      "token_start": 170,
+      "token_end": 191,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 48.24,
+      "end": 49.98,
+      "text": "只是孤之来阴。",
+      "token_start": 191,
+      "token_end": 198,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 49.98,
+      "end": 55.26,
+      "text": "道士闻言，假作战经之状，大哭奏道，臣因十岁出家，",
+      "token_start": 198,
+      "token_end": 222,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 55.26,
+      "end": 60.36,
+      "text": "今四世有五，未曾敢错了念头，绝不敢入地狱之门。",
+      "token_start": 222,
+      "token_end": 245,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 60.36,
+      "end": 65.52,
+      "text": "国王闻言大怒忽驾前指挥韩通斩道士道士容貌不",
+      "token_start": 245,
+      "token_end": 266,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 65.52,
+      "end": 70.32,
+      "text": "改奏道，斩贫道不妨且问我主原是圣人降生。",
+      "token_start": 266,
+      "token_end": 286,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 70.32,
+      "end": 75.42,
+      "text": "王道吾不知之，汝之之乎道士道，贫道安有不知。",
+      "token_start": 286,
+      "token_end": 308,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 75.42,
+      "end": 80.88,
+      "text": "国王道汝乱言可知百事，将何以考分明是汝托死之",
+      "token_start": 308,
+      "token_end": 330,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 80.88,
+      "end": 81.42,
+      "text": "言。",
+      "token_start": 330,
+      "token_end": 332,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 81.42,
+      "end": 85.14,
+      "text": "道士大笑道，安无考政，将言抵死。",
+      "token_start": 332,
+      "token_end": 348,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 85.14,
+      "end": 90.54,
+      "text": "国王道，将何以正道士道，可命取水一盆，兆之便见。",
+      "token_start": 348,
+      "token_end": 372,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 90.54,
+      "end": 93.72,
+      "text": "国王闻言即命韩通取水一盆来道。",
+      "token_start": 372,
+      "token_end": 387,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 93.72,
+      "end": 98.7,
+      "text": "道士请国王去诏国王一诏见一仙与玉帝对镜讲话。",
+      "token_start": 387,
+      "token_end": 409,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 98.7,
+      "end": 101.34,
+      "text": "道士问道陛下曾见慎恶否。",
+      "token_start": 409,
+      "token_end": 421,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 101.34,
+      "end": 105.0,
+      "text": "王道无他只有一仙与玉帝讲话。",
+      "token_start": 421,
+      "token_end": 435,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 105.0,
+      "end": 110.34,
+      "text": "道士道，请王在诏王又召见小盆里有一头牛在田羹",
+      "token_start": 435,
+      "token_end": 457,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 110.34,
+      "end": 111.12,
+      "text": "雏。",
+      "token_start": 457,
+      "token_end": 459,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 111.12,
+      "end": 113.94,
+      "text": "道士又问道，此回见时无否。",
+      "token_start": 459,
+      "token_end": 472,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 113.94,
+      "end": 118.2,
+      "text": "王道，亦无他只见一头牛在田中羹雏。",
+      "token_start": 472,
+      "token_end": 489,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 118.2,
+      "end": 123.36,
+      "text": "道士道，陛下省得否王道不知道士道，玉皇大",
+      "token_start": 489,
+      "token_end": 509,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 123.36,
+      "end": 125.76,
+      "text": "地乃陛下亦魂化身。",
+      "token_start": 509,
+      "token_end": 518,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 125.76,
+      "end": 128.34,
+      "text": "先人乃陛下今生可休者。",
+      "token_start": 518,
+      "token_end": 529,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 128.34,
+      "end": 133.74,
+      "text": "陛下今生不休，来世即为牛矣此现三世之形容。",
+      "token_start": 529,
+      "token_end": 550,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 133.74,
+      "end": 139.08,
+      "text": "国王听罢心中以道士行妖法，谎他修行，传旨令韩通",
+      "token_start": 550,
+      "token_end": 573,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 139.08,
+      "end": 140.64,
+      "text": "向前斩道士。",
+      "token_start": 573,
+      "token_end": 579,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 140.64,
+      "end": 145.56,
+      "text": "道士见韩通近身，吹一口气，将韩通吹倒在地，驾云腾",
+      "token_start": 579,
+      "token_end": 603,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 145.56,
+      "end": 146.76,
+      "text": "起半空中。",
+      "token_start": 603,
+      "token_end": 608,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 146.76,
+      "end": 152.28,
+      "text": "国王一见道士腾空，悔之不及望空下拜，欲求舍前罪过",
+      "token_start": 608,
+      "token_end": 632,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 152.28,
+      "end": 154.86,
+      "text": "道士在半空微笑吟道。",
+      "token_start": 632,
+      "token_end": 642,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 154.86,
+      "end": 158.28,
+      "text": "富贵谁不愈贫穷谁所受。",
+      "token_start": 642,
+      "token_end": 653,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 158.28,
+      "end": 163.62,
+      "text": "贫修而能复，复迷终受穷太极终遇否，府",
+      "token_start": 653,
+      "token_end": 671,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 163.62,
+      "end": 165.3,
+      "text": "及有泰来。",
+      "token_start": 671,
+      "token_end": 676,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 165.3,
+      "end": 168.84,
+      "text": "贵高难免死，乐及见悲哀。",
+      "token_start": 676,
+      "token_end": 688,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 168.84,
+      "end": 174.18,
+      "text": "畜前人所目，人后处中排，君不离乐畜，难免为",
+      "token_start": 688,
+      "token_end": 709,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 174.18,
+      "end": 179.58,
+      "text": "牛泰，惩畜如此弱，万劫不复回国王听罢大",
+      "token_start": 709,
+      "token_end": 728,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 179.58,
+      "end": 184.8,
+      "text": "惊拂地告道寡人愿归依仙掌，欲离国中何处修",
+      "token_start": 728,
+      "token_end": 748,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 184.8,
+      "end": 185.4,
+      "text": "行。",
+      "token_start": 748,
+      "token_end": 750,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 185.4,
+      "end": 190.08,
+      "text": "道士在空中答道，真心归佛道，早入灵旧山。",
+      "token_start": 750,
+      "token_end": 770,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 190.08,
+      "end": 195.36,
+      "text": "国王唯唯一命，于清华庭上坐下，开口便对群臣说出一",
+      "token_start": 770,
+      "token_end": 794,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 195.36,
+      "end": 198.552,
+      "text": "句惊天的话来，且听下回分解。",
+      "token_start": 794,
+      "token_end": 808,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

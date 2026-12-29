@@ -1,0 +1,16 @@
+{
+  "template": "COVER5.png",
+  "base": "公用封面底座.png",
+  "art_source": "COVER10_天尊二度玉帝①_ai_raw.png",
+  "output": "COVER10_天尊二度玉帝①.png",
+  "size": [
+    1254,
+    1881
+  ],
+  "edits": [
+    "series_line_哥阁国历⑤_to_天尊二度玉帝",
+    "lower_illustration_feather_blend"
+  ],
+  "title_font": "Songti SC Bold 80px + circled 1 (Times New Roman Bold) centered on circled 之",
+  "style_reference": "COVER_哥阁国历2.png"
+}

@@ -272,10 +272,11 @@ class WorkflowTests(unittest.TestCase):
             mocks["synthesize"].assert_not_called()
 
     def test_tts_dependency_profile_does_not_install_draft_or_coli(self):
-        self.assertEqual(setup.python_packages({"tts"}), ["websockets==15.0.1"])
+        expected_tts = ["edge-tts==7.3.1"] if setup.local_tts_default() else ["websockets==15.0.1"]
+        self.assertEqual(setup.python_packages({"tts"}), expected_tts)
         packages = setup.python_packages({"draft", "tts"})
         self.assertIn("pyJianYingDraft==0.3.1", packages)
-        self.assertIn("websockets==15.0.1", packages)
+        self.assertIn(expected_tts[0], packages)
 
     def test_validation_requires_actual_mp3_and_complete_decode(self):
         with patch.object(tts.subprocess, "run", return_value=subprocess.CompletedProcess([], 0, '{"format":{"duration":"1"},"streams":[{"codec_name":"mp3"}]}')) as run:

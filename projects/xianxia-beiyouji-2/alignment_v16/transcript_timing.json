@@ -1,0 +1,338 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration16.mp3",
+  "audio_sha256": "dbf9d5bdb314549d5c491a01ea0271e626dc150957c4a5ada3ef79756c0cf9a8",
+  "duration": 130.08,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "65b8900509223348e2fd9783f993850d1a8a521c68ac525e0e8e3f66f311fca4",
+  "srt_sha256": "8a36d47f2c53a398c643bd1acde91a82c09dcdeb390947139182374f0e354c22",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.4,
+      "text": "书接上回上回说道，祖师画一道金光，投入善圣皇后胎",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.4,
+      "end": 10.86,
+      "text": "中开黄25年3月初三日午时降生，取名悬辕太子。",
+      "token_start": 24,
+      "token_end": 47,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.86,
+      "end": 16.02,
+      "text": "不觉春去秋来，光阴迅速，祖师于静若国投胎，年有十",
+      "token_start": 47,
+      "token_end": 71,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 16.02,
+      "end": 17.1,
+      "text": "4岁矣。",
+      "token_start": 71,
+      "token_end": 75,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 17.1,
+      "end": 22.08,
+      "text": "有一年静若国元宵放灯，国王生殿，太子出来奏父王要",
+      "token_start": 75,
+      "token_end": 99,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 22.08,
+      "end": 22.92,
+      "text": "去看灯。",
+      "token_start": 99,
+      "token_end": 103,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 22.92,
+      "end": 26.4,
+      "text": "父王道，你乃东宫太子不可夜出观灯。",
+      "token_start": 103,
+      "token_end": 120,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 26.4,
+      "end": 29.52,
+      "text": "太子道儿半为民去看便回。",
+      "token_start": 120,
+      "token_end": 132,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 29.52,
+      "end": 34.68,
+      "text": "国王依奏即着指挥汤伯同太监四明，保太子出朝，去世",
+      "token_start": 132,
+      "token_end": 156,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 34.68,
+      "end": 35.52,
+      "text": "关灯。",
+      "token_start": 156,
+      "token_end": 159,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 35.52,
+      "end": 40.86,
+      "text": "太子正出朝门，行不一见之路，但见灿烂花灯高挂，生",
+      "token_start": 159,
+      "token_end": 183,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 40.86,
+      "end": 42.9,
+      "text": "箫管月宣天唱。",
+      "token_start": 183,
+      "token_end": 190,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 42.9,
+      "end": 46.38,
+      "text": "采骄娥盛天仙引乐胡将欢庆。",
+      "token_start": 190,
+      "token_end": 203,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 46.38,
+      "end": 51.3,
+      "text": "太子同汤伯转过南街，见几个饮酒醉人东倒西歪，不省",
+      "token_start": 203,
+      "token_end": 227,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 51.3,
+      "end": 51.96,
+      "text": "人事。",
+      "token_start": 227,
+      "token_end": 230,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 51.96,
+      "end": 56.64,
+      "text": "太子又转过北街，一见几个在花街上梦姐家作乐，二人",
+      "token_start": 230,
+      "token_end": 254,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 56.64,
+      "end": 58.26,
+      "text": "争风打浆起来。",
+      "token_start": 254,
+      "token_end": 261,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 58.26,
+      "end": 62.7,
+      "text": "太子又转过东街，又见一人在街上偷人银带，被人乱打",
+      "token_start": 261,
+      "token_end": 285,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 62.7,
+      "end": 67.92,
+      "text": "无休，打得叫天叫地，太子看罢，猛然大声叹道，如何",
+      "token_start": 285,
+      "token_end": 309,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 67.92,
+      "end": 71.46,
+      "text": "免得酒色才气似事，则我何必为君。",
+      "token_start": 309,
+      "token_end": 325,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 71.46,
+      "end": 76.8,
+      "text": "有天上斗母元君因元宵下凡，便一道士，以叹人心，遇",
+      "token_start": 325,
+      "token_end": 349,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 76.8,
+      "end": 80.04,
+      "text": "见太子出此言，向前依而达道。",
+      "token_start": 349,
+      "token_end": 363,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 80.04,
+      "end": 85.44,
+      "text": "贫道方才听见客官说，要托酒色才气似事，莫非要求得",
+      "token_start": 363,
+      "token_end": 387,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 85.44,
+      "end": 87.3,
+      "text": "此方，贫道有之。",
+      "token_start": 387,
+      "token_end": 395,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 87.3,
+      "end": 89.58,
+      "text": "太子道，如何以托得。",
+      "token_start": 395,
+      "token_end": 405,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 89.58,
+      "end": 94.8,
+      "text": "道人道，贫道弃父母别妻子，随缘度日，可不是托得",
+      "token_start": 405,
+      "token_end": 428,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 94.8,
+      "end": 95.16,
+      "text": "。",
+      "token_start": 428,
+      "token_end": 429,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 95.16,
+      "end": 100.44,
+      "text": "言未已，旁边指挥汤伯，但见道士出此言，劝太子咬牙",
+      "token_start": 429,
+      "token_end": 453,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 100.44,
+      "end": 106.02,
+      "text": "欲斩道士，道士一见驾降云腾空半天现出本身言道，道",
+      "token_start": 453,
+      "token_end": 477,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 106.02,
+      "end": 111.54,
+      "text": "本无根，要人自寻，若练富贵，恐妹真灵，无非他人乃",
+      "token_start": 477,
+      "token_end": 501,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 111.54,
+      "end": 112.92,
+      "text": "斗母元君也。",
+      "token_start": 501,
+      "token_end": 507,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 112.92,
+      "end": 117.18,
+      "text": "太子一见望空拜道，弟子情愿弃江山出家。",
+      "token_start": 507,
+      "token_end": 526,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 117.18,
+      "end": 121.38,
+      "text": "那道士道，无去矣君不进来，天公无畏。",
+      "token_start": 526,
+      "token_end": 544,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 121.38,
+      "end": 123.84,
+      "text": "太子大惊，同汤伯回朝。",
+      "token_start": 544,
+      "token_end": 555,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 123.84,
+      "end": 126.6,
+      "text": "太子回朝之后，奏名欲道人事。",
+      "token_start": 555,
+      "token_end": 569,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 126.6,
+      "end": 130.08,
+      "text": "父王可肯准他出家，且听下回分解。",
+      "token_start": 569,
+      "token_end": 585,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

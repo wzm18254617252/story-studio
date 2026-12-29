@@ -160,6 +160,13 @@ def parse_srt(path: Path) -> list[dict]:
 
 _SPLIT_PATTERN = re.compile(r'[，。！？、；：—\-…\n]+')
 
+# 字幕需要彻底去标点时使用（plan.subtitle.strip_punct）
+_ALL_PUNCT = re.compile(r'[，。！？、；：—\-…“”‘’"\'（）《》〈〉·・,\.!\?;:]')
+
+
+def _strip_punct(text: str) -> str:
+    return _ALL_PUNCT.sub('', text).strip()
+
 
 def _split_subclauses(text: str, max_chars: int = 18) -> list[str]:
     """把一条字幕按中文标点拆成短子句；单句仍嫌长就硬切到 max_chars 防止溢出单行。
@@ -183,16 +190,35 @@ def _split_subclauses(text: str, max_chars: int = 18) -> list[str]:
             buf = ''
     if buf.strip():
         clauses.append(buf.strip())
-    # 没有标点或者拆出的句都太长——兜底：硬切
+    # 没有标点或者拆出的句都太长——兜底：按等长均分硬切，避免出现「捅倒」这类一两个字的残句
+    # 断点优先落在虚词之后（在/了/的/被/把/从/对…），避免把「衙署」这类双字词劈开
+    soft = '在了的被把从对向和与是有就也都又而但却着过让给'
     final: list[str] = []
     for c in clauses:
         if len(c) <= max_chars:
             final.append(c)
-        else:
-            for i in range(0, len(c), max_chars):
-                chunk = c[i:i + max_chars].strip()
-                if chunk:
-                    final.append(chunk)
+            continue
+        n = -(-len(c) // max_chars)  # ceil
+        base, extra = divmod(len(c), n)
+        pos = 0
+        for k in range(n):
+            if k == n - 1:
+                size = len(c) - pos  # 末块吃掉剩余全部，避免前面调整断点后漏字
+            else:
+                size = base + (1 if k < extra else 0)
+                target = pos + size
+                best = None
+                for delta in (0, 1, -1, 2, -2, 3, -3):
+                    cand = target + delta
+                    if pos + 3 <= cand <= len(c) - 3 and c[cand - 1] in soft:
+                        best = cand
+                        break
+                if best:
+                    size = best - pos
+            chunk = c[pos:pos + size].strip()
+            pos += size
+            if chunk:
+                final.append(chunk)
     return final
 
 
@@ -240,12 +266,20 @@ def build_shot_subtitles(plan: dict) -> tuple[list[dict], str]:
     只要存在任一 caption 就采用分镜字幕；否则返回空表，由调用方决定是否回退 SRT。
     """
     fps = plan["fps"]
+    sub_conf = plan.get("subtitle") or {}
+    strip_punct = bool(sub_conf.get("strip_punct", False))
+    # 字号越大单行可容纳的字越少，按 7.5 号 18 字为基准等比收缩
+    base_size = float(sub_conf.get("size", 7.5)) or 7.5
+    max_chars = max(8, int(18 * 7.5 / base_size))
     subtitles: list[dict] = []
     for shot in plan["shots"]:
         caption = shot.get("caption")
         if not caption:
             continue
-        lines = _split_subclauses(str(caption))
+        lines = _split_subclauses(str(caption), max_chars=max_chars)
+        if strip_punct:
+            lines = [_strip_punct(x) for x in lines]
+            lines = [x for x in lines if x]
         if not lines:
             continue
         s_us = round(shot["start_frame"] * 1_000_000 / fps)
@@ -385,13 +419,29 @@ def export_plan(plan_path: Path, name: str, overwrite: bool = False,
                 sub_max_w = sub_conf.get("max_line_width", 0.95)
                 sub_border_w = sub_conf.get("border_width", 40)
                 sub_ty = sub_conf.get("transform_y", 0.6)
-                script.add_segment(draft.TextSegment(
+                sub_anim = sub_conf.get("anim")
+                sub_anim_ratio = float(sub_conf.get("anim_ratio", 0.6))
+                seg = draft.TextSegment(
                     cue["text"], draft.Timerange(seg_start, seg_end - seg_start),
                     style=draft.TextStyle(size=sub_size, align=sub_align,
                                           auto_wrapping=sub_wrap, max_line_width=sub_max_w),
                     border=draft.TextBorder(width=sub_border_w),
                     clip_settings=draft.ClipSettings(transform_y=sub_ty),
-                ), "Subtitles")
+                )
+                if sub_anim:
+                    # 入场动画（如「逐字显影」）：时长取该行时长的一定比例，逐字播完即静止
+                    intro = getattr(draft.TextIntro, str(sub_anim), None)
+                    if intro is None:
+                        raise ValueError(f"Unknown TextIntro animation: {sub_anim}")
+                    anim_us = min(int((seg_end - seg_start) * sub_anim_ratio),
+                                  round(float(sub_conf.get("anim_max_sec", 1.2)) * 1_000_000))
+                    seg.add_animation(intro, duration=max(anim_us, 200_000))
+                script.add_segment(seg, "Subtitles")
+                # pyJianYingDraft 0.3.1 只在 VideoSegment 分支登记 animations 素材，
+                # 文字片段的动画引用会悬空，这里补登记，否则动画不生效。
+                if getattr(seg, "animations_instance", None) is not None \
+                        and seg.animations_instance not in script.materials:
+                    script.materials.animations.append(seg.animations_instance)
         script.save()
         content_path = staging / "draft_content.json"
         content = relocate(json.loads(content_path.read_text(encoding="utf-8")), staging, target)

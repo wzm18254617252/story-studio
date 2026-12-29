@@ -1,0 +1,18 @@
+{
+  "voice": {
+    "speaker": "zh_male_liufei_uranus_bigtts",
+    "resource_id": "seed-tts-2.0",
+    "model": null,
+    "speech_rate": 0,
+    "loudness_rate": 0
+  },
+  "text_sha256": "c57aea607046f5f6a981e6456c6b0247754c6ff542e4987359a3f49aaebe8e38",
+  "characters": 1766,
+  "protocol": "doubao-v3-bidirectional-websocket",
+  "duration": 326.424,
+  "audio_sha256": "f15c159768354fa8c2e42056713d92e6d51b9910200dff64bcf4b2facde70b36",
+  "output": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/杨月楼案/narration.mp3",
+  "voice_confirmed": true,
+  "structure_verified": true,
+  "listening_verified": false
+}

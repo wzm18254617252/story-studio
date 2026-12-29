@@ -1,0 +1,18 @@
+{
+  "voice": {
+    "speaker": "zh_male_liufei_uranus_bigtts",
+    "resource_id": "seed-tts-2.0",
+    "model": null,
+    "speech_rate": 0,
+    "loudness_rate": 0
+  },
+  "text_sha256": "256476d030d21881a6f30e8de450dd2660d4c1f47b3650d76f9f449545a6b606",
+  "characters": 920,
+  "protocol": "doubao-v3-bidirectional-websocket",
+  "duration": 164.352,
+  "audio_sha256": "a7fc9a6afd666eee7dbfa01c80138b0c040db70cc669f6da98ea9891a44ca5b4",
+  "output": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/午夜北平/narration.mp3",
+  "voice_confirmed": true,
+  "structure_verified": true,
+  "listening_verified": false
+}

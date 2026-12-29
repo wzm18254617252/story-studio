@@ -1,0 +1,887 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration7.mp3",
+  "audio_sha256": "b12288b26c3faf90b6026363c76fd8a714d3b33404218e0e02646d19835d750a",
+  "duration": 385.656,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "3357b2249ef47fad88558589196ad4d7d06f8fc2c9ab4e19f8666b43c5d64608",
+  "srt_sha256": "dfc0cb80ffbfb2424c693b9ec9aa8ead105b32592b9f95a09f6897fb02dbe669",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.46,
+      "text": "书阶上回上回说道五万藩兵为了见官，定大王没",
+      "token_start": 0,
+      "token_end": 21,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.46,
+      "end": 9.72,
+      "text": "法子，只得贴出黄榜，朝一元上将退敌。",
+      "token_start": 21,
+      "token_end": 39,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.72,
+      "end": 14.88,
+      "text": "榜文贴出去可谁来接榜呢，却说云端之上坐着一位庙乐",
+      "token_start": 39,
+      "token_end": 63,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 14.88,
+      "end": 19.74,
+      "text": "天尊，他一眼望见玉帝化身将生在哥哥国做了国王，心",
+      "token_start": 63,
+      "token_end": 87,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 19.74,
+      "end": 21.0,
+      "text": "里暗暗思存。",
+      "token_start": 87,
+      "token_end": 93,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 21.0,
+      "end": 25.68,
+      "text": "若我不去点化度他修行，恐怕他一弥了本姓破了金身，",
+      "token_start": 93,
+      "token_end": 117,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 25.68,
+      "end": 27.72,
+      "text": "到后来就南还圆了。",
+      "token_start": 117,
+      "token_end": 126,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 27.72,
+      "end": 32.4,
+      "text": "想到这儿庙乐天尊在云端上摇身一变，便做一个道士暗",
+      "token_start": 126,
+      "token_end": 150,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 32.4,
+      "end": 37.56,
+      "text": "下云头，径直下凡，来到哥哥国五凤楼前，身手就把那",
+      "token_start": 150,
+      "token_end": 174,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 37.56,
+      "end": 39.06,
+      "text": "张黄榜接了下来。",
+      "token_start": 174,
+      "token_end": 182,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 39.06,
+      "end": 44.28,
+      "text": "次日，定大王升殿，传表官进来奏道骑禀我王有一道",
+      "token_start": 182,
+      "token_end": 205,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 44.28,
+      "end": 46.32,
+      "text": "士前来楼前接榜。",
+      "token_start": 205,
+      "token_end": 213,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 46.32,
+      "end": 50.22,
+      "text": "定大王传旨宣进来道士进殿山呼以毙。",
+      "token_start": 213,
+      "token_end": 230,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 50.22,
+      "end": 55.68,
+      "text": "定大王问道，卿接了孤的榜门来见寡人卿有什么本领退",
+      "token_start": 230,
+      "token_end": 254,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 55.68,
+      "end": 57.3,
+      "text": "得这五万藩兵。",
+      "token_start": 254,
+      "token_end": 261,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 57.3,
+      "end": 62.82,
+      "text": "道士奏道臣虽不才，曾得一人传授，能令飞沙走时",
+      "token_start": 261,
+      "token_end": 283,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 62.82,
+      "end": 68.64,
+      "text": "呼风换雨，何愁翻兵，臣能一战破藩兵如风言草。",
+      "token_start": 283,
+      "token_end": 305,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 68.64,
+      "end": 73.92,
+      "text": "国王一听龙言大月，又问道卿这一去要多少兵马随卿出",
+      "token_start": 305,
+      "token_end": 329,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 73.92,
+      "end": 74.46,
+      "text": "战。",
+      "token_start": 329,
+      "token_end": 331,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 74.46,
+      "end": 79.86,
+      "text": "道士说不用一人国王愣住了翻将数十元翻兵五",
+      "token_start": 331,
+      "token_end": 351,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 79.86,
+      "end": 85.32,
+      "text": "万，卿说不用一人，单身前去，孤只怕卿寡不敌众啊。",
+      "token_start": 351,
+      "token_end": 375,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 85.32,
+      "end": 87.66,
+      "text": "道士奏道陛下不必忧虑。",
+      "token_start": 375,
+      "token_end": 386,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 87.66,
+      "end": 89.76,
+      "text": "小臣自有分晓。",
+      "token_start": 386,
+      "token_end": 393,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 89.76,
+      "end": 95.04,
+      "text": "国王听罢大喜道士谢恩出朝，一直来到谏官，与保驾将",
+      "token_start": 393,
+      "token_end": 417,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 95.04,
+      "end": 100.44,
+      "text": "军赵士能相见以毙，只在官上后者次日平明藩兵又在官",
+      "token_start": 417,
+      "token_end": 441,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 100.44,
+      "end": 101.28,
+      "text": "下所战。",
+      "token_start": 441,
+      "token_end": 445,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 101.28,
+      "end": 106.56,
+      "text": "小君飞马来报藩兵为官辱骂，道士便别了众将独自",
+      "token_start": 445,
+      "token_end": 467,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 106.56,
+      "end": 111.72,
+      "text": "登上官楼披发仗箭，一手持一把七星剑，一手捧一碗清",
+      "token_start": 467,
+      "token_end": 491,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 111.72,
+      "end": 117.06,
+      "text": "水，口中念动真言咒语，分咐一声大开官门一霎",
+      "token_start": 491,
+      "token_end": 512,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 117.06,
+      "end": 122.34,
+      "text": "时，天昏地暗飞沙走时，自空而来，一直打向北方。",
+      "token_start": 512,
+      "token_end": 535,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 122.34,
+      "end": 127.5,
+      "text": "道士在官楼上高声贺号，南兵看见一勇杀出助战，藩兵",
+      "token_start": 535,
+      "token_end": 559,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 127.5,
+      "end": 132.3,
+      "text": "走必不及，手足荒乱，打得头破脑裂，百无一声。",
+      "token_start": 559,
+      "token_end": 581,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 132.3,
+      "end": 135.66,
+      "text": "可怜五万藩兵一个个休想走托。",
+      "token_start": 581,
+      "token_end": 595,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 135.66,
+      "end": 139.38,
+      "text": "侯阳只于先生官到此处有诗叹曰。",
+      "token_start": 595,
+      "token_end": 610,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 139.38,
+      "end": 144.78,
+      "text": "飞沙一起石蒙蒙雄兵教苦乱如风云散不闻翻将",
+      "token_start": 610,
+      "token_end": 630,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 144.78,
+      "end": 148.08,
+      "text": "雨，唯见尸骸满阵中。",
+      "token_start": 630,
+      "token_end": 640,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 148.08,
+      "end": 153.3,
+      "text": "却说庙乐天尊坐法，一霎时飞沙走时，打死藩兵五万不",
+      "token_start": 640,
+      "token_end": 664,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 153.3,
+      "end": 156.18,
+      "text": "留一命，令众将回转朝中。",
+      "token_start": 664,
+      "token_end": 676,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 156.18,
+      "end": 160.14,
+      "text": "定大王生殿传表官奏说道是得胜回朝。",
+      "token_start": 676,
+      "token_end": 693,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 160.14,
+      "end": 163.5,
+      "text": "定大王大喜宣进殿来，山呼以毙。",
+      "token_start": 693,
+      "token_end": 708,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 163.5,
+      "end": 168.9,
+      "text": "国王说道寡人这天下飞卿不能保矣寡人封卿为一品",
+      "token_start": 708,
+      "token_end": 730,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 168.9,
+      "end": 173.22,
+      "text": "当朝拜为国师，道士奏道臣不愿为官。",
+      "token_start": 730,
+      "token_end": 747,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 173.22,
+      "end": 177.42,
+      "text": "国王说卿不愿坐官，莫非要金薄美女。",
+      "token_start": 747,
+      "token_end": 764,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 177.42,
+      "end": 179.88,
+      "text": "道士说臣也不要此。",
+      "token_start": 764,
+      "token_end": 773,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 179.88,
+      "end": 182.7,
+      "text": "国王又问然则卿要何事。",
+      "token_start": 773,
+      "token_end": 784,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 182.7,
+      "end": 187.98,
+      "text": "道士奏道臣今平夫藩邦，只须往终南山去见师傅过",
+      "token_start": 784,
+      "token_end": 806,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 187.98,
+      "end": 190.38,
+      "text": "十余载，再来请受封赏。",
+      "token_start": 806,
+      "token_end": 817,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 190.38,
+      "end": 195.72,
+      "text": "国王闻言只得依他传旨命众文武送出朝门，道士辞别",
+      "token_start": 817,
+      "token_end": 840,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 195.72,
+      "end": 196.44,
+      "text": "而去。",
+      "token_start": 840,
+      "token_end": 843,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 196.44,
+      "end": 201.84,
+      "text": "不觉时光似箭日月如梭欲帝化身在哥哥国为王，想着",
+      "token_start": 843,
+      "token_end": 866,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 201.84,
+      "end": 205.14,
+      "text": "太平天下，以有十年，还生下一子。",
+      "token_start": 866,
+      "token_end": 882,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 205.14,
+      "end": 210.36,
+      "text": "一日庙乐天尊在天公打坐见哥哥国王见剑灭了本来面目",
+      "token_start": 882,
+      "token_end": 906,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 210.36,
+      "end": 211.92,
+      "text": "，心中自私。",
+      "token_start": 906,
+      "token_end": 912,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 211.92,
+      "end": 214.56,
+      "text": "我十年前曾助金鹊退兵。",
+      "token_start": 912,
+      "token_end": 923,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 214.56,
+      "end": 216.42,
+      "text": "本欲度金阙还元。",
+      "token_start": 923,
+      "token_end": 931,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 216.42,
+      "end": 218.58,
+      "text": "那时因为他还没有儿子。",
+      "token_start": 931,
+      "token_end": 942,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 218.58,
+      "end": 223.86,
+      "text": "如今有子了，若不早早度他，恐怕害了金身不便言霸立",
+      "token_start": 942,
+      "token_end": 966,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 223.86,
+      "end": 229.08,
+      "text": "即下凡，入宫来见国王国王问道卿今日来意欲",
+      "token_start": 966,
+      "token_end": 986,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 229.08,
+      "end": 234.72,
+      "text": "为官否道士立于金皆朗声念道常闻汉武帝爱",
+      "token_start": 986,
+      "token_end": 1005,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 234.72,
+      "end": 239.4,
+      "text": "及秦始皇据号神仙术谓逢引靖郎。",
+      "token_start": 1005,
+      "token_end": 1020,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 239.4,
+      "end": 244.92,
+      "text": "君得闻道者，上迷不存良，即别恩何爱，免堕见",
+      "token_start": 1020,
+      "token_end": 1041,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 244.92,
+      "end": 245.94,
+      "text": "无常。",
+      "token_start": 1041,
+      "token_end": 1044,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 245.94,
+      "end": 249.42,
+      "text": "国王听罢大惊问道卿何人也。",
+      "token_start": 1044,
+      "token_end": 1057,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 249.42,
+      "end": 251.76,
+      "text": "道士答道，天中人也。",
+      "token_start": 1057,
+      "token_end": 1067,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 251.76,
+      "end": 256.62,
+      "text": "国王又问何以至此道士说为君至矣。",
+      "token_start": 1067,
+      "token_end": 1083,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 256.62,
+      "end": 258.9,
+      "text": "国王再问谓孤何事。",
+      "token_start": 1083,
+      "token_end": 1092,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 67,
+      "start": 258.9,
+      "end": 263.04,
+      "text": "道士道贫道见君久练富贵，不知回头。",
+      "token_start": 1092,
+      "token_end": 1109,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 68,
+      "start": 263.04,
+      "end": 268.74,
+      "text": "闻君以立策太子，不日必别人事矣贫道不忍见文",
+      "token_start": 1109,
+      "token_end": 1130,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 69,
+      "start": 268.74,
+      "end": 274.2,
+      "text": "时欲只必下一条免死之路，弃去恩爱撇下富贵了却贪",
+      "token_start": 1130,
+      "token_end": 1153,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 70,
+      "start": 274.2,
+      "end": 276.06,
+      "text": "心则可免死。",
+      "token_start": 1153,
+      "token_end": 1159,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 71,
+      "start": 276.06,
+      "end": 281.46,
+      "text": "国王说道如得此路恩莫大焉，起师名以教我道",
+      "token_start": 1159,
+      "token_end": 1179,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 72,
+      "start": 281.46,
+      "end": 286.68,
+      "text": "士说，如有真心出家，可即离殿雨拜我为师。",
+      "token_start": 1179,
+      "token_end": 1199,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 73,
+      "start": 286.68,
+      "end": 291.66,
+      "text": "国王闻言当即走下金街，道身下拜，道士端坐不动，说",
+      "token_start": 1199,
+      "token_end": 1223,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 74,
+      "start": 291.66,
+      "end": 297.06,
+      "text": "道我先往勿得时言，可素来也言罢起身出朝",
+      "token_start": 1223,
+      "token_end": 1242,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 75,
+      "start": 297.06,
+      "end": 297.42,
+      "text": "。",
+      "token_start": 1242,
+      "token_end": 1243,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 76,
+      "start": 297.42,
+      "end": 302.58,
+      "text": "国王起身上前相送回到殿上闻武重臣一其弗在金阶祈",
+      "token_start": 1243,
+      "token_end": 1266,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 77,
+      "start": 302.58,
+      "end": 308.04,
+      "text": "奏忧名之事难以准信，我王焉可听道士之言，而弃",
+      "token_start": 1266,
+      "token_end": 1288,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 78,
+      "start": 308.04,
+      "end": 309.6,
+      "text": "万神之国乎。",
+      "token_start": 1288,
+      "token_end": 1294,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 79,
+      "start": 309.6,
+      "end": 315.0,
+      "text": "可这一般闻武的话，国王听着竟如封过而半句也不肯听",
+      "token_start": 1294,
+      "token_end": 1318,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 80,
+      "start": 315.0,
+      "end": 320.4,
+      "text": "当即传旨宣太子入朝即位，太子拉着父王大哭满弓",
+      "token_start": 1318,
+      "token_end": 1340,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 81,
+      "start": 320.4,
+      "end": 325.8,
+      "text": "上下千言万语前来解劝国王一概不听国王立一出家，",
+      "token_start": 1340,
+      "token_end": 1363,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 82,
+      "start": 325.8,
+      "end": 331.26,
+      "text": "太子只得衣从公娥各散国王与皇后太子哪里忍得分别。",
+      "token_start": 1363,
+      "token_end": 1387,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 83,
+      "start": 331.26,
+      "end": 333.78,
+      "text": "国王提笔作诗一守云。",
+      "token_start": 1387,
+      "token_end": 1397,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 84,
+      "start": 333.78,
+      "end": 339.24,
+      "text": "袖尽江山焉舍别恩爱其儿不忍离由恐稍持",
+      "token_start": 1397,
+      "token_end": 1415,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 85,
+      "start": 339.24,
+      "end": 344.76,
+      "text": "无常道哥托凡臣免着迷提罢师皇后与太子",
+      "token_start": 1415,
+      "token_end": 1433,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 86,
+      "start": 344.76,
+      "end": 350.28,
+      "text": "排怀眷练，不忍分舍，可国王心如铁石半点泪也不落一",
+      "token_start": 1433,
+      "token_end": 1457,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 87,
+      "start": 350.28,
+      "end": 355.56,
+      "text": "心只要出家众文武同太子一路送出朝门，只送到三十里",
+      "token_start": 1457,
+      "token_end": 1481,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 88,
+      "start": 355.56,
+      "end": 358.32,
+      "text": "外，思因太子放声大哭。",
+      "token_start": 1481,
+      "token_end": 1492,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 89,
+      "start": 358.32,
+      "end": 363.66,
+      "text": "国王说道，吾儿不必下泪，为父者去心难留，别的事不",
+      "token_start": 1492,
+      "token_end": 1516,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 90,
+      "start": 363.66,
+      "end": 368.94,
+      "text": "必多言，唯以射稷为本孝道为先，勿使百姓受其托",
+      "token_start": 1516,
+      "token_end": 1538,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 91,
+      "start": 368.94,
+      "end": 369.48,
+      "text": "累。",
+      "token_start": 1538,
+      "token_end": 1540,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 92,
+      "start": 369.48,
+      "end": 372.0,
+      "text": "言罢与太子分别而去。",
+      "token_start": 1540,
+      "token_end": 1550,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 93,
+      "start": 372.0,
+      "end": 377.52,
+      "text": "太子一时闷绝于地众文武急忙扶太子上马，回朝即位改",
+      "token_start": 1550,
+      "token_end": 1574,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 94,
+      "start": 377.52,
+      "end": 379.62,
+      "text": "国号为开明元年。",
+      "token_start": 1574,
+      "token_end": 1582,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 95,
+      "start": 379.62,
+      "end": 385.02,
+      "text": "太子大赦天下，重臣拜鹤，不知后来如何，且听下回分",
+      "token_start": 1582,
+      "token_end": 1606,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 96,
+      "start": 385.02,
+      "end": 385.62,
+      "text": "解。",
+      "token_start": 1606,
+      "token_end": 1608,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 97,
+      "start": 385.62,
+      "end": 385.656,
+      "text": "。",
+      "token_start": 1608,
+      "token_end": 1609,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

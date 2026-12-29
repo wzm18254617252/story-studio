@@ -1,0 +1,356 @@
+{
+  "audio": "narration17.mp3",
+  "audio_sha256": "3454c0bd46ac5324b2bc50c033f1d61486c42b53627a65310a3a021ada6eb2b9",
+  "voice_mode": "doubao",
+  "voice_label": "zh_male_liufei_uranus_bigtts",
+  "duration": 207.864,
+  "asr_similarity": 0.8132,
+  "boundary_basis": "measured Coli token onsets; start=0.0, end=audio_duration",
+  "shots": [
+    {
+      "id": "S001",
+      "manuscript_span": [
+        0,
+        85
+      ],
+      "matched_chars": 68,
+      "total_chars": 85,
+      "match_ratio": 0.8,
+      "first_token": 0,
+      "last_token": 80,
+      "audio_start": 0.0,
+      "audio_end": 20.04,
+      "duration": 20.04
+    },
+    {
+      "id": "S002",
+      "manuscript_span": [
+        85,
+        137
+      ],
+      "matched_chars": 39,
+      "total_chars": 52,
+      "match_ratio": 0.75,
+      "first_token": 81,
+      "last_token": 129,
+      "audio_start": 20.04,
+      "audio_end": 31.62,
+      "duration": 11.58
+    },
+    {
+      "id": "S003",
+      "manuscript_span": [
+        137,
+        177
+      ],
+      "matched_chars": 32,
+      "total_chars": 40,
+      "match_ratio": 0.8,
+      "first_token": 130,
+      "last_token": 165,
+      "audio_start": 31.62,
+      "audio_end": 40.26,
+      "duration": 8.64
+    },
+    {
+      "id": "S004",
+      "manuscript_span": [
+        177,
+        197
+      ],
+      "matched_chars": 14,
+      "total_chars": 20,
+      "match_ratio": 0.7,
+      "first_token": 166,
+      "last_token": 183,
+      "audio_start": 40.26,
+      "audio_end": 45.36,
+      "duration": 5.1
+    },
+    {
+      "id": "S005",
+      "manuscript_span": [
+        197,
+        221
+      ],
+      "matched_chars": 17,
+      "total_chars": 24,
+      "match_ratio": 0.7083,
+      "first_token": 186,
+      "last_token": 208,
+      "audio_start": 45.36,
+      "audio_end": 51.12,
+      "duration": 5.76
+    },
+    {
+      "id": "S006",
+      "manuscript_span": [
+        221,
+        267
+      ],
+      "matched_chars": 38,
+      "total_chars": 46,
+      "match_ratio": 0.8261,
+      "first_token": 209,
+      "last_token": 252,
+      "audio_start": 51.12,
+      "audio_end": 61.08,
+      "duration": 9.96
+    },
+    {
+      "id": "S007",
+      "manuscript_span": [
+        267,
+        282
+      ],
+      "matched_chars": 11,
+      "total_chars": 15,
+      "match_ratio": 0.7333,
+      "first_token": 254,
+      "last_token": 265,
+      "audio_start": 61.08,
+      "audio_end": 64.2,
+      "duration": 3.12
+    },
+    {
+      "id": "S008",
+      "manuscript_span": [
+        282,
+        336
+      ],
+      "matched_chars": 46,
+      "total_chars": 54,
+      "match_ratio": 0.8519,
+      "first_token": 266,
+      "last_token": 314,
+      "audio_start": 64.2,
+      "audio_end": 76.26,
+      "duration": 12.06
+    },
+    {
+      "id": "S009",
+      "manuscript_span": [
+        336,
+        399
+      ],
+      "matched_chars": 53,
+      "total_chars": 63,
+      "match_ratio": 0.8413,
+      "first_token": 315,
+      "last_token": 374,
+      "audio_start": 76.26,
+      "audio_end": 90.36,
+      "duration": 14.1
+    },
+    {
+      "id": "S010",
+      "manuscript_span": [
+        399,
+        414
+      ],
+      "matched_chars": 9,
+      "total_chars": 15,
+      "match_ratio": 0.6,
+      "first_token": 375,
+      "last_token": 384,
+      "audio_start": 90.36,
+      "audio_end": 93.9,
+      "duration": 3.54
+    },
+    {
+      "id": "S011",
+      "manuscript_span": [
+        414,
+        466
+      ],
+      "matched_chars": 38,
+      "total_chars": 52,
+      "match_ratio": 0.7308,
+      "first_token": 388,
+      "last_token": 435,
+      "audio_start": 93.9,
+      "audio_end": 105.66,
+      "duration": 11.76
+    },
+    {
+      "id": "S012",
+      "manuscript_span": [
+        466,
+        507
+      ],
+      "matched_chars": 30,
+      "total_chars": 41,
+      "match_ratio": 0.7317,
+      "first_token": 436,
+      "last_token": 473,
+      "audio_start": 105.66,
+      "audio_end": 114.78,
+      "duration": 9.12
+    },
+    {
+      "id": "S013",
+      "manuscript_span": [
+        507,
+        538
+      ],
+      "matched_chars": 24,
+      "total_chars": 31,
+      "match_ratio": 0.7742,
+      "first_token": 474,
+      "last_token": 502,
+      "audio_start": 114.78,
+      "audio_end": 122.1,
+      "duration": 7.32
+    },
+    {
+      "id": "S014",
+      "manuscript_span": [
+        538,
+        595
+      ],
+      "matched_chars": 47,
+      "total_chars": 57,
+      "match_ratio": 0.8246,
+      "first_token": 503,
+      "last_token": 555,
+      "audio_start": 122.1,
+      "audio_end": 134.52,
+      "duration": 12.42
+    },
+    {
+      "id": "S015",
+      "manuscript_span": [
+        595,
+        623
+      ],
+      "matched_chars": 19,
+      "total_chars": 28,
+      "match_ratio": 0.6786,
+      "first_token": 556,
+      "last_token": 578,
+      "audio_start": 134.52,
+      "audio_end": 140.22,
+      "duration": 5.7
+    },
+    {
+      "id": "S016",
+      "manuscript_span": [
+        623,
+        658
+      ],
+      "matched_chars": 31,
+      "total_chars": 35,
+      "match_ratio": 0.8857,
+      "first_token": 579,
+      "last_token": 611,
+      "audio_start": 140.22,
+      "audio_end": 147,
+      "duration": 6.78
+    },
+    {
+      "id": "S017",
+      "manuscript_span": [
+        658,
+        689
+      ],
+      "matched_chars": 23,
+      "total_chars": 31,
+      "match_ratio": 0.7419,
+      "first_token": 612,
+      "last_token": 639,
+      "audio_start": 147,
+      "audio_end": 154.86,
+      "duration": 7.86
+    },
+    {
+      "id": "S018",
+      "manuscript_span": [
+        689,
+        719
+      ],
+      "matched_chars": 25,
+      "total_chars": 30,
+      "match_ratio": 0.8333,
+      "first_token": 640,
+      "last_token": 665,
+      "audio_start": 154.86,
+      "audio_end": 161.88,
+      "duration": 7.02
+    },
+    {
+      "id": "S019",
+      "manuscript_span": [
+        719,
+        758
+      ],
+      "matched_chars": 28,
+      "total_chars": 39,
+      "match_ratio": 0.7179,
+      "first_token": 667,
+      "last_token": 700,
+      "audio_start": 161.88,
+      "audio_end": 169.32,
+      "duration": 7.44
+    },
+    {
+      "id": "S020",
+      "manuscript_span": [
+        758,
+        835
+      ],
+      "matched_chars": 57,
+      "total_chars": 77,
+      "match_ratio": 0.7403,
+      "first_token": 701,
+      "last_token": 768,
+      "audio_start": 169.32,
+      "audio_end": 187.08,
+      "duration": 17.76
+    },
+    {
+      "id": "S021",
+      "manuscript_span": [
+        835,
+        855
+      ],
+      "matched_chars": 14,
+      "total_chars": 20,
+      "match_ratio": 0.7,
+      "first_token": 769,
+      "last_token": 783,
+      "audio_start": 187.08,
+      "audio_end": 191.4,
+      "duration": 4.32
+    },
+    {
+      "id": "S022",
+      "manuscript_span": [
+        855,
+        920
+      ],
+      "matched_chars": 52,
+      "total_chars": 65,
+      "match_ratio": 0.8,
+      "first_token": 787,
+      "last_token": 843,
+      "audio_start": 191.4,
+      "audio_end": 205.02,
+      "duration": 13.62
+    },
+    {
+      "id": "S023",
+      "manuscript_span": [
+        920,
+        934
+      ],
+      "matched_chars": 14,
+      "total_chars": 14,
+      "match_ratio": 1.0,
+      "first_token": 845,
+      "last_token": 858,
+      "audio_start": 205.02,
+      "audio_end": 207.864,
+      "duration": 2.844
+    }
+  ]
+}

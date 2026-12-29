@@ -1,0 +1,428 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/午夜北平/narration.mp3",
+  "audio_sha256": "a7fc9a6afd666eee7dbfa01c80138b0c040db70cc669f6da98ea9891a44ca5b4",
+  "duration": 164.352,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "517c55ba4101c5a68bbca34e24617bd99f558873db3dece900d7effceea70929",
+  "srt_sha256": "72665fb77f62436c083efbee81987284ba245eed4d210a6973bb450ba65bb4ff",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.28,
+      "text": "1937年1月，北平城墙根下，一具少女的尸体被人",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.28,
+      "end": 9.0,
+      "text": "发现，19岁，英国人死状极惨。",
+      "token_start": 24,
+      "token_end": 39,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.0,
+      "end": 12.0,
+      "text": "消息传开，整座北平城都炸了。",
+      "token_start": 39,
+      "token_end": 53,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 12.0,
+      "end": 17.34,
+      "text": "死者叫帕梅拉沃纳他的父亲沃纳是前英国外交官也是",
+      "token_start": 53,
+      "token_end": 76,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 17.34,
+      "end": 22.62,
+      "text": "研究中国神话的汉学家在北平教书写书一注大半辈子，",
+      "token_start": 76,
+      "token_end": 100,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 22.62,
+      "end": 27.0,
+      "text": "谁都想不到这样一个体面家庭会以这种方式被写进历史",
+      "token_start": 100,
+      "token_end": 124,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 27.0,
+      "end": 27.48,
+      "text": "。",
+      "token_start": 124,
+      "token_end": 125,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 27.48,
+      "end": 32.22,
+      "text": "发现尸体的地方叫狐狸塔老北平东南角的一座建楼，那",
+      "token_start": 125,
+      "token_end": 149,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 32.22,
+      "end": 36.9,
+      "text": "一代埋着几十年前义和团事变里丧命的外国人一个外国",
+      "token_start": 149,
+      "token_end": 173,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 36.9,
+      "end": 41.28,
+      "text": "少女又死在这片墙根下，像是某种不祥的轮回。",
+      "token_start": 173,
+      "token_end": 194,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 41.28,
+      "end": 43.74,
+      "text": "案子一开始，线索并不少。",
+      "token_start": 194,
+      "token_end": 206,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 43.74,
+      "end": 48.42,
+      "text": "警方顺着两条线查一条是一个他认识的外国男人。",
+      "token_start": 206,
+      "token_end": 228,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 48.42,
+      "end": 53.52,
+      "text": "另一条是一个疯狂追求他的中国青年两条线都只向他失",
+      "token_start": 228,
+      "token_end": 252,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 53.52,
+      "end": 57.42,
+      "text": "踪前的那个傍晚，可越查越像一团乱麻。",
+      "token_start": 252,
+      "token_end": 270,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 57.42,
+      "end": 62.28,
+      "text": "凶手若是外国人得教他本国领事去审，若是中国人又归",
+      "token_start": 270,
+      "token_end": 294,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 62.28,
+      "end": 67.14,
+      "text": "中国法庭一桩命案几套规矩，谁都怕先低头。",
+      "token_start": 294,
+      "token_end": 314,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 67.14,
+      "end": 71.34,
+      "text": "证据在几拨人手里转来转去，就是拼不成一张完整的网",
+      "token_start": 314,
+      "token_end": 338,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 71.34,
+      "end": 71.82,
+      "text": "。",
+      "token_start": 338,
+      "token_end": 339,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 71.82,
+      "end": 73.32,
+      "text": "父亲沃纳等不及了。",
+      "token_start": 339,
+      "token_end": 348,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 73.32,
+      "end": 77.52,
+      "text": "他不信官方的说法，自己掏钱雇人，一条线一条线的锥",
+      "token_start": 348,
+      "token_end": 372,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 77.52,
+      "end": 77.94,
+      "text": "。",
+      "token_start": 372,
+      "token_end": 373,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 77.94,
+      "end": 81.06,
+      "text": "女儿的案子成了他后半生唯一的事。",
+      "token_start": 373,
+      "token_end": 389,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 81.06,
+      "end": 84.72,
+      "text": "1937年6月，英方验尸官终于给出结论。",
+      "token_start": 389,
+      "token_end": 409,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 84.72,
+      "end": 89.82,
+      "text": "帕梅拉被身份不明的人杀害凶手可能是中国人话说的含",
+      "token_start": 409,
+      "token_end": 433,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 89.82,
+      "end": 94.38,
+      "text": "含糊糊，凶手一个没抓更戏剧性的是，结论出来不到两",
+      "token_start": 433,
+      "token_end": 457,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 94.38,
+      "end": 96.48,
+      "text": "周卢沟桥的枪声响了。",
+      "token_start": 457,
+      "token_end": 467,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 96.48,
+      "end": 100.92,
+      "text": "战争一来，这桩命案就像被按进了水里，再没浮上来。",
+      "token_start": 467,
+      "token_end": 491,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 100.92,
+      "end": 102.96,
+      "text": "档案封存证人四散。",
+      "token_start": 491,
+      "token_end": 500,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 102.96,
+      "end": 107.16,
+      "text": "沃纳的申诉一封封石沉大海，他一直到病死在北平，也",
+      "token_start": 500,
+      "token_end": 524,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 107.16,
+      "end": 108.84,
+      "text": "没等到一具答案。",
+      "token_start": 524,
+      "token_end": 532,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 108.84,
+      "end": 111.84,
+      "text": "故事到这儿似乎就该以悬案收场了。",
+      "token_start": 532,
+      "token_end": 548,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 111.84,
+      "end": 114.3,
+      "text": "但74年后转机来了。",
+      "token_start": 548,
+      "token_end": 558,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 114.3,
+      "end": 119.4,
+      "text": "英国作家保罗法兰奇翻出尘封的卷宗写成午夜北平，他",
+      "token_start": 558,
+      "token_end": 582,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 119.4,
+      "end": 123.78,
+      "text": "一页页比对当年的口供验尸记录和证物，最后把矛头指",
+      "token_start": 582,
+      "token_end": 606,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 123.78,
+      "end": 124.8,
+      "text": "向了一个人。",
+      "token_start": 606,
+      "token_end": 612,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 124.8,
+      "end": 127.92,
+      "text": "一个常年混在北平社交圈的外国牙医。",
+      "token_start": 612,
+      "token_end": 629,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 127.92,
+      "end": 130.5,
+      "text": "这个名字第一次被公开点到。",
+      "token_start": 629,
+      "token_end": 642,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 130.5,
+      "end": 135.3,
+      "text": "当然这只是推理不是判决，法律上，这桩案子到今天仍",
+      "token_start": 642,
+      "token_end": 666,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 135.3,
+      "end": 136.44,
+      "text": "然没有结案。",
+      "token_start": 666,
+      "token_end": 672,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 136.44,
+      "end": 141.3,
+      "text": "可是你看一个父亲用后半生去追一个作家在74年后把",
+      "token_start": 672,
+      "token_end": 696,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 141.3,
+      "end": 145.44,
+      "text": "他重新翻开，还有一代又一代的人仍在追问那个夜晚到",
+      "token_start": 696,
+      "token_end": 720,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 145.44,
+      "end": 146.82,
+      "text": "底发生了什么。",
+      "token_start": 720,
+      "token_end": 727,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 146.82,
+      "end": 151.8,
+      "text": "档案还在政物还在，问题也还在，也许真相就藏在某一",
+      "token_start": 727,
+      "token_end": 751,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 151.8,
+      "end": 156.06,
+      "text": "份还没被读透的旧纸堆里，等着下一个不肯放手的人，",
+      "token_start": 751,
+      "token_end": 775,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 156.06,
+      "end": 160.68,
+      "text": "只要还有人愿意追问悬案就永远不会真正结案，这大概",
+      "token_start": 775,
+      "token_end": 799,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 160.68,
+      "end": 164.352,
+      "text": "就是帕梅拉留给这个世界最不肯熄灭的一点光。",
+      "token_start": 799,
+      "token_end": 820,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

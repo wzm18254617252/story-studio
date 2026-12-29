@@ -1,0 +1,581 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/明朝奇案/妖书案/narration_short.mp3",
+  "audio_sha256": "cf53c89708a01016a76451e4a02454de0c189f833b447554d2d2cdc469ac0527",
+  "duration": 263.28,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "7d8acb14e6859f5f40a4cdbc3385eb194c26574f7674ba58e9dfcf6b0a76c37c",
+  "srt_sha256": "39b00a1c850bfff1c977edf0db99432f2fe71d1daa2492c01a1b9e2d4ba2e286",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.7,
+      "text": "1603年11月12日，一本小书递进了紫禁城，封",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.7,
+      "end": 8.46,
+      "text": "面四个字，国本攸官。",
+      "token_start": 24,
+      "token_end": 34,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 8.46,
+      "end": 12.78,
+      "text": "方开是须攸为鸿义，全文800余字。",
+      "token_start": 34,
+      "token_end": 51,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 12.78,
+      "end": 17.76,
+      "text": "落款是郑福城还有两个尚书官员的名字，三个都是查无",
+      "token_start": 51,
+      "token_end": 75,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 17.76,
+      "end": 22.98,
+      "text": "此人的假名书里是一个问答郑福成说，太子虽",
+      "token_start": 75,
+      "token_end": 95,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 22.98,
+      "end": 28.08,
+      "text": "然立了两年，可东宫该沛的官署到今天都没配齐这是留",
+      "token_start": 95,
+      "token_end": 119,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 28.08,
+      "end": 33.24,
+      "text": "着将来改立的后首改立谁夫王你看内",
+      "token_start": 119,
+      "token_end": 135,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 33.24,
+      "end": 38.7,
+      "text": "阁大学是诸庚羹就是更义的羹接着是名单文",
+      "token_start": 135,
+      "token_end": 154,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 38.7,
+      "end": 44.16,
+      "text": "臣王侍阳孙伟李问张仰志吾臣王之贞陈汝",
+      "token_start": 154,
+      "token_end": 172,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 44.16,
+      "end": 49.44,
+      "text": "中王明氏王承恩郑国贤外头9个人宫",
+      "token_start": 172,
+      "token_end": 188,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 49.44,
+      "end": 52.62,
+      "text": "里坐着郑贵妃凑成十乱。",
+      "token_start": 188,
+      "token_end": 199,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 52.62,
+      "end": 57.72,
+      "text": "连奉旨查这本书的东厂太监陈举也被写了进去。",
+      "token_start": 199,
+      "token_end": 220,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 57.72,
+      "end": 62.88,
+      "text": "这就是万历朝最出名的妖书案最齐的是从头到",
+      "token_start": 220,
+      "token_end": 240,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 62.88,
+      "end": 68.16,
+      "text": "尾，没有人问那8百字是不是真的所有人只干一件事",
+      "token_start": 240,
+      "token_end": 263,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 68.16,
+      "end": 70.74,
+      "text": "，证明他是对头写的。",
+      "token_start": 263,
+      "token_end": 273,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 70.74,
+      "end": 76.14,
+      "text": "前情是五年前的旧案优为弘义也没查出作者万历",
+      "token_start": 273,
+      "token_end": 294,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 76.14,
+      "end": 81.42,
+      "text": "29年，正了15年的国本之争刚有结果，皇长子朱",
+      "token_start": 294,
+      "token_end": 317,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 81.42,
+      "end": 86.76,
+      "text": "长落立为太子才两年万历帝下旨离建镇公",
+      "token_start": 317,
+      "token_end": 335,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 86.76,
+      "end": 89.58,
+      "text": "为天姓镇上被弃乌王。",
+      "token_start": 335,
+      "token_end": 345,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 89.58,
+      "end": 91.98,
+      "text": "连朕都被他冤枉了。",
+      "token_start": 345,
+      "token_end": 354,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 91.98,
+      "end": 98.04,
+      "text": "赏隔50两东厂锦衣卫武城巡捕一起言补",
+      "token_start": 354,
+      "token_end": 372,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 98.04,
+      "end": 103.74,
+      "text": "京城里的契分，亲立者记了8个字俄言废兴接放九寺无",
+      "token_start": 372,
+      "token_end": 396,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 103.74,
+      "end": 105.06,
+      "text": "敢夜会。",
+      "token_start": 396,
+      "token_end": 400,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 105.06,
+      "end": 109.92,
+      "text": "抓人的往仨出去第波落网的却不是写书的人。",
+      "token_start": 400,
+      "token_end": 420,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 109.92,
+      "end": 114.66,
+      "text": "锦衣卫长官王之祯跟周家庆有旧院，借机抓其家人屈打",
+      "token_start": 420,
+      "token_end": 444,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 114.66,
+      "end": 119.4,
+      "text": "成昭，欲是康丕阳怕外调，把明满天下的和上达官从书",
+      "token_start": 444,
+      "token_end": 468,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 119.4,
+      "end": 121.26,
+      "text": "信里斋据入罪。",
+      "token_start": 468,
+      "token_end": 475,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 121.26,
+      "end": 123.66,
+      "text": "达官考打后送进行布狱。",
+      "token_start": 475,
+      "token_end": 486,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 123.66,
+      "end": 129.0,
+      "text": "12月17日要了碗将汤数口端坐着走了史书四个字",
+      "token_start": 486,
+      "token_end": 509,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 129.0,
+      "end": 130.68,
+      "text": "与死狱忠。",
+      "token_start": 509,
+      "token_end": 514,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 130.68,
+      "end": 135.54,
+      "text": "接着，罗族为了神礼的宅子，又把罢官回乡的郭正玉的",
+      "token_start": 514,
+      "token_end": 538,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 135.54,
+      "end": 141.0,
+      "text": "传为住，抓走仆人如母是三口太子托太监代化弃",
+      "token_start": 538,
+      "token_end": 559,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 141.0,
+      "end": 146.28,
+      "text": "全郭侍郎陈举也死死顶住，他记这一庄就冤狱婢女合花",
+      "token_start": 559,
+      "token_end": 583,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 146.28,
+      "end": 151.5,
+      "text": "被屈打成昭灵迟行刑那天，真兄自己走到伐场喊杀人者",
+      "token_start": 583,
+      "token_end": 607,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 151.5,
+      "end": 154.2,
+      "text": "我也可人头已经落地了。",
+      "token_start": 607,
+      "token_end": 618,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 154.2,
+      "end": 159.48,
+      "text": "案子还是空的这时，锦衣卫抓到一个叫角生光",
+      "token_start": 618,
+      "token_end": 638,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 159.48,
+      "end": 160.32,
+      "text": "的人。",
+      "token_start": 638,
+      "token_end": 641,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 160.32,
+      "end": 165.18,
+      "text": "他是被隔调公名的生援，及他的正是几年前的旧妖书案",
+      "token_start": 641,
+      "token_end": 665,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 165.18,
+      "end": 165.48,
+      "text": "。",
+      "token_start": 665,
+      "token_end": 666,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 165.48,
+      "end": 170.76,
+      "text": "当年他伪造松风皇客师案指郑家要出皇帝诈正皇亲",
+      "token_start": 666,
+      "token_end": 688,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 170.76,
+      "end": 171.84,
+      "text": "的钱。",
+      "token_start": 688,
+      "token_end": 691,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 171.84,
+      "end": 176.82,
+      "text": "晁家抄出十条牌比的自问，客自将徐成会供任刻过80",
+      "token_start": 691,
+      "token_end": 715,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 176.82,
+      "end": 182.34,
+      "text": "0余字，公淫三前四分妖叔无兰有年无月无日。",
+      "token_start": 715,
+      "token_end": 736,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 182.34,
+      "end": 187.5,
+      "text": "会审那天宣旨招出同谋旧饶家属不招家属一",
+      "token_start": 736,
+      "token_end": 755,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 187.5,
+      "end": 188.76,
+      "text": "个不饶。",
+      "token_start": 755,
+      "token_end": 759,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 188.76,
+      "end": 191.82,
+      "text": "妻妾子女跪了一地哭着求他招。",
+      "token_start": 759,
+      "token_end": 773,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 191.82,
+      "end": 197.04,
+      "text": "他不招第二天，他说情贞罪荡万死无此。",
+      "token_start": 773,
+      "token_end": 791,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 197.04,
+      "end": 202.68,
+      "text": "第三天，他亲笔写下自作之孽本无同谋案律",
+      "token_start": 791,
+      "token_end": 810,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 202.68,
+      "end": 205.08,
+      "text": "妖书罪罪重侍斩。",
+      "token_start": 810,
+      "token_end": 818,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 205.08,
+      "end": 210.36,
+      "text": "刑部提本写臣等所拒折法也，皇上所诸者新也，皇帝",
+      "token_start": 818,
+      "token_end": 841,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 210.36,
+      "end": 215.76,
+      "text": "不满意，下旨诏谋威设计利处灵迟万历32年",
+      "token_start": 841,
+      "token_end": 861,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 215.76,
+      "end": 219.36,
+      "text": "4月27日，缴生光被灵迟销首。",
+      "token_start": 861,
+      "token_end": 876,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 219.36,
+      "end": 224.88,
+      "text": "而他的妻妾儿子弟弟都以先于死东厂狱忠。",
+      "token_start": 876,
+      "token_end": 895,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 224.88,
+      "end": 229.86,
+      "text": "在陈举身边抄文书的太监刘落于，后来在涿中治理写，",
+      "token_start": 895,
+      "token_end": 919,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 229.86,
+      "end": 235.02,
+      "text": "后罪时为指冤陈举自己也知道未必是他可在托下去蔓",
+      "token_start": 919,
+      "token_end": 942,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 235.02,
+      "end": 237.06,
+      "text": "延忠外尽身不便。",
+      "token_start": 942,
+      "token_end": 950,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 237.06,
+      "end": 240.42,
+      "text": "案子不是查清的是必须结的。",
+      "token_start": 950,
+      "token_end": 963,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 240.42,
+      "end": 245.22,
+      "text": "当时还传说作者是东家人赵史贞从未定案。",
+      "token_start": 963,
+      "token_end": 982,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 245.22,
+      "end": 250.14,
+      "text": "一本800字的小书杀了一个和尚逼得字府必门侍郎在",
+      "token_start": 982,
+      "token_end": 1006,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 250.14,
+      "end": 255.9,
+      "text": "船上被尾十三口家眷入狱，最后灵迟一个穷生园，写",
+      "token_start": 1006,
+      "token_end": 1029,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 255.9,
+      "end": 259.44,
+      "text": "书的人是谁，反而成了罪不要紧的事。",
+      "token_start": 1029,
+      "token_end": 1046,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 259.44,
+      "end": 263.22,
+      "text": "只有真相从头到尾没有道场。",
+      "token_start": 1046,
+      "token_end": 1059,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 263.22,
+      "end": 263.28,
+      "text": "。",
+      "token_start": 1059,
+      "token_end": 1060,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

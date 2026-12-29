@@ -30,6 +30,7 @@ from dataclasses import dataclass
 import gzip
 import hashlib
 import json
+import sys
 import os
 from pathlib import Path
 import struct
@@ -232,6 +233,14 @@ def main() -> int:
         text = args.text_file.read_text(encoding="utf-8-sig")
         if not text.strip() or args.output.suffix.lower() != ".mp3":
             raise TtsError("A nonempty narration file and .mp3 output are required")
+        if not (args.speaker or args.resource_id or args.model):
+            try:
+                from setup_dependencies import local_tts_default
+                if local_tts_default():
+                    print("NOTE: global default voice is local edge-tts (scripts/local_tts.py); "
+                          "this invocation uses the optional paid Doubao profile.", file=sys.stderr)
+            except Exception:
+                pass
         profile = (validate_profile({"speaker": args.speaker, "resource_id": args.resource_id, "model": args.model})
                    if args.speaker or args.resource_id or args.model else load_profile())
         report = {"voice": profile, "text_sha256": hashlib.sha256(text.encode()).hexdigest(),

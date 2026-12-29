@@ -1,0 +1,482 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/xianxia-beiyouji-2/narration9.mp3",
+  "audio_sha256": "1e8a3f92dd4da6cf93005c8c9cdc3e774da8c9bb050ddc7614e53ab518c9ee25",
+  "duration": 191.928,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "fdd40207b7b3f68b016bda7fa102d33f7c7075cf90b420ca3289782bff45a8ef",
+  "srt_sha256": "b7d54f46ae22278f762235fe5ae0cf49f79b1ebc2d65403d6dae6f0f507f25e8",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 5.64,
+      "text": "书接上回上回说道，卖陶女子要奉陶与国王成就",
+      "token_start": 0,
+      "token_end": 21,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.64,
+      "end": 6.54,
+      "text": "一对夫妇。",
+      "token_start": 21,
+      "token_end": 26,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 6.54,
+      "end": 9.6,
+      "text": "国王只答了一句，贫道乃出家之人。",
+      "token_start": 26,
+      "token_end": 42,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 9.6,
+      "end": 14.7,
+      "text": "女子又道，出生还俗，古之常理，妾家破有千金之父，",
+      "token_start": 42,
+      "token_end": 66,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 14.7,
+      "end": 17.22,
+      "text": "君若不弃足可以享用矣。",
+      "token_start": 66,
+      "token_end": 77,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 17.22,
+      "end": 20.04,
+      "text": "君若执迷，恐悔之不及。",
+      "token_start": 77,
+      "token_end": 88,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 20.04,
+      "end": 25.2,
+      "text": "国王也不答话，别了女子从寺门去寻买红桃，便处都没",
+      "token_start": 88,
+      "token_end": 112,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 25.2,
+      "end": 25.68,
+      "text": "有。",
+      "token_start": 112,
+      "token_end": 114,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 25.68,
+      "end": 30.78,
+      "text": "只见那女子又捧桃走来，向前言道，君勿错过，后会难",
+      "token_start": 114,
+      "token_end": 138,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 30.78,
+      "end": 31.44,
+      "text": "逢。",
+      "token_start": 138,
+      "token_end": 140,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 31.44,
+      "end": 32.82,
+      "text": "国王仍不答话。",
+      "token_start": 140,
+      "token_end": 147,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 32.82,
+      "end": 38.1,
+      "text": "女子又道，君今十意不从，肯与妾结来生缘，妾即",
+      "token_start": 147,
+      "token_end": 169,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 38.1,
+      "end": 39.78,
+      "text": "将此陶送君。",
+      "token_start": 169,
+      "token_end": 175,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 39.78,
+      "end": 44.94,
+      "text": "国王自私，来生之事，哪里就去相会，许之不防，如其",
+      "token_start": 175,
+      "token_end": 199,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 44.94,
+      "end": 50.34,
+      "text": "不许便无桃可买，怎生回得见师傅遂对女子言道，来",
+      "token_start": 199,
+      "token_end": 222,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 50.34,
+      "end": 53.34,
+      "text": "生可许，今生绝难从命。",
+      "token_start": 222,
+      "token_end": 233,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 53.34,
+      "end": 58.92,
+      "text": "女子笑道，君既肯许来生，妾陶父君，君勿失言。",
+      "token_start": 233,
+      "token_end": 255,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 58.92,
+      "end": 63.6,
+      "text": "国王接过桃来，欢天喜地，自言自语道，若不许他来生",
+      "token_start": 255,
+      "token_end": 279,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 63.6,
+      "end": 66.3,
+      "text": "，安得此陶，喜之不胜。",
+      "token_start": 279,
+      "token_end": 290,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 66.3,
+      "end": 69.84,
+      "text": "回至山中见了师傅将桃献上天尊。",
+      "token_start": 290,
+      "token_end": 305,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 69.84,
+      "end": 75.18,
+      "text": "天尊便回本相，结过桃来，问道弟子之下山买桃，",
+      "token_start": 305,
+      "token_end": 327,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 75.18,
+      "end": 76.44,
+      "text": "为何破戒。",
+      "token_start": 327,
+      "token_end": 332,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 76.44,
+      "end": 79.62,
+      "text": "国王大惊，答道，师傅是何言也。",
+      "token_start": 332,
+      "token_end": 347,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 79.62,
+      "end": 83.46,
+      "text": "弟子下山未有一毫差错，安得破戒之事。",
+      "token_start": 347,
+      "token_end": 365,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 83.46,
+      "end": 88.8,
+      "text": "天尊笑曰，你曾与女子许在世之怨，有乎国王",
+      "token_start": 365,
+      "token_end": 385,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 88.8,
+      "end": 93.78,
+      "text": "答道，不敢瞒师傅弟子下山买桃，便处未有，只有一女",
+      "token_start": 385,
+      "token_end": 409,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 93.78,
+      "end": 95.16,
+      "text": "子捧桃来卖。",
+      "token_start": 409,
+      "token_end": 415,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 95.16,
+      "end": 99.6,
+      "text": "弟子向他买，他要弟子与他成就夫妇之情才肯卖桃。",
+      "token_start": 415,
+      "token_end": 438,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 99.6,
+      "end": 104.76,
+      "text": "弟子不肯，那女子又说，今生不肯许下他来生夙缘，陶",
+      "token_start": 438,
+      "token_end": 462,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 104.76,
+      "end": 105.96,
+      "text": "也送与弟子。",
+      "token_start": 462,
+      "token_end": 468,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 105.96,
+      "end": 111.36,
+      "text": "当日弟子若不许他便无桃得回见师傅只得许他来世之事",
+      "token_start": 468,
+      "token_end": 492,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 111.36,
+      "end": 115.86,
+      "text": "此乃弟子出于无奈，哪里有实心许他，明明是句谎言，",
+      "token_start": 492,
+      "token_end": 516,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 115.86,
+      "end": 117.36,
+      "text": "如何算得破戒。",
+      "token_start": 516,
+      "token_end": 523,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 117.36,
+      "end": 122.7,
+      "text": "天尊又笑曰，弟子汝迷矣，自古一言既出驷马难",
+      "token_start": 523,
+      "token_end": 544,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 122.7,
+      "end": 124.92,
+      "text": "追，安有可惶者。",
+      "token_start": 544,
+      "token_end": 552,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 124.92,
+      "end": 130.14,
+      "text": "汝今既许那女子结来世之缘，前公废矣，又要堕入凡胎",
+      "token_start": 552,
+      "token_end": 576,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 130.14,
+      "end": 130.56,
+      "text": "。",
+      "token_start": 576,
+      "token_end": 577,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 130.56,
+      "end": 136.02,
+      "text": "国王闻言大哭，问道，可免得否天尊道，学道之法言",
+      "token_start": 577,
+      "token_end": 600,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 136.02,
+      "end": 141.36,
+      "text": "谨，天地无私安可免得，勿要再生修炼方能入道",
+      "token_start": 600,
+      "token_end": 621,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 141.36,
+      "end": 141.66,
+      "text": "。",
+      "token_start": 621,
+      "token_end": 622,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 141.66,
+      "end": 146.82,
+      "text": "国王叩头问道，若不能免望师父发慈悲之心，堕弟子往",
+      "token_start": 622,
+      "token_end": 646,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 146.82,
+      "end": 149.58,
+      "text": "一个没恩爱处早得先道。",
+      "token_start": 646,
+      "token_end": 657,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 149.58,
+      "end": 152.4,
+      "text": "天尊道，哪有没恩爱之所。",
+      "token_start": 657,
+      "token_end": 669,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 152.4,
+      "end": 157.74,
+      "text": "汝今重有善根，正因念头差错，方才要堕辱今若去",
+      "token_start": 669,
+      "token_end": 691,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 157.74,
+      "end": 162.0,
+      "text": "投胎降生，来生必得入善之门，不必忧矣。",
+      "token_start": 691,
+      "token_end": 710,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 162.0,
+      "end": 165.48,
+      "text": "国王又问师傅堕弟子往何处投胎。",
+      "token_start": 710,
+      "token_end": 725,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 165.48,
+      "end": 170.94,
+      "text": "天尊道，我慧眼观见，西侠国王行善三代，今未有嗣",
+      "token_start": 725,
+      "token_end": 748,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 170.94,
+      "end": 175.32,
+      "text": "，方见教求嗣，堕汝去此处降生也。",
+      "token_start": 748,
+      "token_end": 764,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 175.32,
+      "end": 178.92,
+      "text": "国王听罢大哭不止，绝识七日而终。",
+      "token_start": 764,
+      "token_end": 780,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 178.92,
+      "end": 184.02,
+      "text": "天尊将国王肉身置入海中，与鱼泄石之，玩了舍身之愿",
+      "token_start": 780,
+      "token_end": 804,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 184.02,
+      "end": 188.94,
+      "text": "，随即招转三魂七魄，送去西峡国中投胎不提。",
+      "token_start": 804,
+      "token_end": 825,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 188.94,
+      "end": 191.928,
+      "text": "不知后来如何，且听下回分解。",
+      "token_start": 825,
+      "token_end": 839,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

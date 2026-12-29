@@ -1,0 +1,18 @@
+{
+  "voice": {
+    "speaker": "zh_male_liufei_uranus_bigtts",
+    "resource_id": "seed-tts-2.0",
+    "model": null,
+    "speech_rate": 0,
+    "loudness_rate": 0
+  },
+  "text_sha256": "70970a13b62f06777e6943508300469025d62734dc6f7158124b60da3e85cedd",
+  "characters": 1874,
+  "protocol": "doubao-v3-bidirectional-websocket",
+  "duration": 328.824,
+  "audio_sha256": "17c5ddce730b824d65abacfd180b00a9e58250f38269d6e14639aaf58f1deadb",
+  "output": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/太原奇案/narration.mp3",
+  "voice_confirmed": true,
+  "structure_verified": true,
+  "listening_verified": false
+}

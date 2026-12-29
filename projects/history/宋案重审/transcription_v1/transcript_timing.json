@@ -1,0 +1,401 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/宋案重审/narration.mp3",
+  "audio_sha256": "75833596b2e0b5783f15849df95f6e985dc988233962c3e9c11beb38d3512fb7",
+  "duration": 154.44,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "5428ac9990d99990acfc21181f6f8125df39e675796c60c5953dee564c22fda2",
+  "srt_sha256": "8cfebcef75e6d8312d7bf2443739151435f5219a1a886970a418d0668e5fbe9a",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.36,
+      "end": 5.22,
+      "text": "1913年3月的上海沪宁铁路站台上，国民党实际领",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.22,
+      "end": 9.66,
+      "text": "袖宋教人在接近检票口时遇刺几天后身亡。",
+      "token_start": 24,
+      "token_end": 43,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 9.66,
+      "end": 11.22,
+      "text": "这不只是一条人命。",
+      "token_start": 43,
+      "token_end": 52,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 11.22,
+      "end": 15.54,
+      "text": "宋教人主张让政党上台阻隔，用制度限制个人权利。",
+      "token_start": 52,
+      "token_end": 75,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 15.54,
+      "end": 19.92,
+      "text": "他的死很快把民国初年的议会政治推入断层。",
+      "token_start": 75,
+      "token_end": 95,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 19.92,
+      "end": 24.9,
+      "text": "案子一开始似乎并不难查枪手武士英被捕，江苏驻户巡",
+      "token_start": 95,
+      "token_end": 119,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 24.9,
+      "end": 30.3,
+      "text": "查长应奎城内务部秘书红树组随后迁出电文变函密",
+      "token_start": 119,
+      "token_end": 141,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 30.3,
+      "end": 31.92,
+      "text": "码本陆续被查获。",
+      "token_start": 141,
+      "token_end": 149,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 31.92,
+      "end": 36.12,
+      "text": "证据链向一张慢慢收紧的网，但真正让人睡不着的是后",
+      "token_start": 149,
+      "token_end": 173,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 36.12,
+      "end": 37.2,
+      "text": "面的程序。",
+      "token_start": 173,
+      "token_end": 178,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 37.2,
+      "end": 41.46,
+      "text": "赵炳君被要求到上海受传讯，却五次没有出席。",
+      "token_start": 178,
+      "token_end": 199,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 41.46,
+      "end": 46.32,
+      "text": "红树组逃进青岛德租界，德方又拒绝交出案子像被按住",
+      "token_start": 199,
+      "token_end": 223,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 46.32,
+      "end": 49.86,
+      "text": "了喉咙，查了一程却没有等到完整审判。",
+      "token_start": 223,
+      "token_end": 241,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 49.86,
+      "end": 52.74,
+      "text": "更关键的转折是二次革命失败。",
+      "token_start": 241,
+      "token_end": 255,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 52.74,
+      "end": 57.12,
+      "text": "国民党被压制议会政治失去制度修复空间，原本可以靠",
+      "token_start": 255,
+      "token_end": 279,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 57.12,
+      "end": 60.9,
+      "text": "程序慢慢推进的案件，最终被政治现实吞掉。",
+      "token_start": 279,
+      "token_end": 299,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 60.9,
+      "end": 65.4,
+      "text": "等到1917年红树组落网，案件重审时，当年的主要",
+      "token_start": 299,
+      "token_end": 323,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 65.4,
+      "end": 67.38,
+      "text": "涉案人大多已经不在人世。",
+      "token_start": 323,
+      "token_end": 335,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 67.38,
+      "end": 68.88,
+      "text": "赵炳君以暴毙。",
+      "token_start": 335,
+      "token_end": 342,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 68.88,
+      "end": 72.84,
+      "text": "应奎城和武士英也先后死于狱中或相关风波里。",
+      "token_start": 342,
+      "token_end": 363,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 72.84,
+      "end": 77.16,
+      "text": "1919年，红树组在北京被执行绞刑，这不是一个迟",
+      "token_start": 363,
+      "token_end": 387,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 77.16,
+      "end": 81.0,
+      "text": "到的胜利，而是一次迟到的几乎失去异义的审判。",
+      "token_start": 387,
+      "token_end": 409,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 81.0,
+      "end": 85.68,
+      "text": "我们今天重审送案最该追问的其实不是到底是谁主谋。",
+      "token_start": 409,
+      "token_end": 433,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 85.68,
+      "end": 90.06,
+      "text": "传统史学多把袁世凯视为幕后主谋，但近年档案研究提",
+      "token_start": 433,
+      "token_end": 457,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 90.06,
+      "end": 94.68,
+      "text": "出，也有可能是执行层擅自行动，上层事后选择阻挠追",
+      "token_start": 457,
+      "token_end": 481,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 94.68,
+      "end": 95.34,
+      "text": "责。",
+      "token_start": 481,
+      "token_end": 483,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 95.34,
+      "end": 99.78,
+      "text": "袁克文则一度主张国民党内讧说，但相关北京国务院声",
+      "token_start": 483,
+      "token_end": 507,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 99.78,
+      "end": 104.1,
+      "text": "明有伪造嫌疑，也就是说凶手名单之外，还有一个更冷",
+      "token_start": 507,
+      "token_end": 531,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 104.1,
+      "end": 104.94,
+      "text": "的真相。",
+      "token_start": 531,
+      "token_end": 535,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 104.94,
+      "end": 109.74,
+      "text": "那个年代，程序还没有强到能让案件完整跑完，所以送",
+      "token_start": 535,
+      "token_end": 559,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 109.74,
+      "end": 114.06,
+      "text": "案重审的重心不该停在悬疑，而要停在一句话上。",
+      "token_start": 559,
+      "token_end": 581,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 114.06,
+      "end": 118.2,
+      "text": "一桩命案之所以改变历史，不只是因为死者是谁，更因",
+      "token_start": 581,
+      "token_end": 605,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 118.2,
+      "end": 120.78,
+      "text": "为他暴露了当时制度的边界。",
+      "token_start": 605,
+      "token_end": 618,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 120.78,
+      "end": 125.88,
+      "text": "如果只问一句，送案重审到底重审出什么答案有三层。",
+      "token_start": 618,
+      "token_end": 642,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 125.88,
+      "end": 131.22,
+      "text": "第一层是程序错位，证据已经查到关键人物，但传唤引",
+      "token_start": 642,
+      "token_end": 666,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 131.22,
+      "end": 133.32,
+      "text": "渡与审判没有闭环。",
+      "token_start": 666,
+      "token_end": 675,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 133.32,
+      "end": 135.18,
+      "text": "第二层是政治错位。",
+      "token_start": 675,
+      "token_end": 684,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 135.18,
+      "end": 139.26,
+      "text": "二次革命失败后，案件被更大规模的政治冲突吞没。",
+      "token_start": 684,
+      "token_end": 707,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 139.26,
+      "end": 143.94,
+      "text": "第三层是时间错位，真正重审时，主要涉案人已先后死",
+      "token_start": 707,
+      "token_end": 731,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 143.94,
+      "end": 144.42,
+      "text": "亡。",
+      "token_start": 731,
+      "token_end": 733,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 144.42,
+      "end": 148.98,
+      "text": "审判只能落在幸存者身上，这三层叠在一起，送案才不",
+      "token_start": 733,
+      "token_end": 757,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 148.98,
+      "end": 153.42,
+      "text": "只是谁杀了宋教人，而变成了民国初年制度能力的一次",
+      "token_start": 757,
+      "token_end": 781,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 153.42,
+      "end": 154.44,
+      "text": "公开检验。",
+      "token_start": 781,
+      "token_end": 786,
+      "end_basis": "audio_duration"
+    }
+  ]
+}
