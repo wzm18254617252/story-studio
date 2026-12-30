@@ -1,0 +1,509 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/明朝奇案/桑冲男扮女装案/narration_short.mp3",
+  "audio_sha256": "b557180824f75e0b98b47055f2f6bbc557b55860ff3ee59e41bfbe1e142ff2f6",
+  "duration": 212.664,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "f38b35526f5d20db0da7138b94d9785a69937e0ba1b09a3298863c492ed730e0",
+  "srt_sha256": "9d68f71ece77de1fc3f7efe733f3331bb291fc4436e58a1c0c225582840592ba",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.28,
+      "text": "成化13年7月，河北晋州一户人家的女婿半夜摸进男",
+      "token_start": 0,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.28,
+      "end": 8.16,
+      "text": "房，想占刘宿少妇的便宜。",
+      "token_start": 24,
+      "token_end": 36,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 8.16,
+      "end": 13.62,
+      "text": "私扯之间，他摸出了一件事，床上这个人是男的，这",
+      "token_start": 36,
+      "token_end": 59,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 13.62,
+      "end": 17.16,
+      "text": "一摸摸出了一庄藏了十年的大案。",
+      "token_start": 59,
+      "token_end": 74,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 17.16,
+      "end": 22.44,
+      "text": "床上的人叫桑冲山西太原府十州人，本姓李从小被",
+      "token_start": 74,
+      "token_end": 96,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 22.44,
+      "end": 25.02,
+      "text": "卖给于次人桑茂当义子。",
+      "token_start": 96,
+      "token_end": 107,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 25.02,
+      "end": 29.76,
+      "text": "陈化元年，他听说大同府山阴县，有个叫古才的男人替",
+      "token_start": 107,
+      "token_end": 131,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 29.76,
+      "end": 35.28,
+      "text": "进胡须续发戴假借，缠了脚，半城夫人上门教女工暗",
+      "token_start": 131,
+      "token_end": 154,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 35.28,
+      "end": 39.24,
+      "text": "地里又兼良家妇女，是8年没败露。",
+      "token_start": 154,
+      "token_end": 170,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 39.24,
+      "end": 41.88,
+      "text": "桑冲找上门拜了誓。",
+      "token_start": 170,
+      "token_end": 179,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 41.88,
+      "end": 47.04,
+      "text": "古才教的不只是女装替须修眉，分三绺头发戴假纪，寻",
+      "token_start": 179,
+      "token_end": 203,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 47.04,
+      "end": 51.66,
+      "text": "苗样刺绣做饭，还教怎么混进闺房，怎么哄骗，怎么用",
+      "token_start": 203,
+      "token_end": 227,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 51.66,
+      "end": 54.24,
+      "text": "药，怎么让对方不敢开口。",
+      "token_start": 227,
+      "token_end": 239,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 54.24,
+      "end": 59.4,
+      "text": "两年学成桑冲又收了人茂等7个徒弟，与好各干个的",
+      "token_start": 239,
+      "token_end": 262,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 59.4,
+      "end": 62.76,
+      "text": "，出了事，谁也不许供出师傅。",
+      "token_start": 262,
+      "token_end": 276,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 62.76,
+      "end": 65.94,
+      "text": "成化三年3月桑冲上路了。",
+      "token_start": 276,
+      "token_end": 288,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 65.94,
+      "end": 71.34,
+      "text": "他的身份永远是同一套某某家的寡妇受不了傅家欺负，",
+      "token_start": 288,
+      "token_end": 312,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 71.34,
+      "end": 74.16,
+      "text": "逃出来靠做女工讨口饭吃。",
+      "token_start": 312,
+      "token_end": 324,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 74.16,
+      "end": 78.84,
+      "text": "现在目标宅子附近投宿帮工，过几天，央人引荐，进大",
+      "token_start": 324,
+      "token_end": 348,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 78.84,
+      "end": 80.82,
+      "text": "户闺房叫女工。",
+      "token_start": 348,
+      "token_end": 355,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 80.82,
+      "end": 85.62,
+      "text": "那是姑娘媳妇足不出户，来个毁真线的女人陪着起居。",
+      "token_start": 355,
+      "token_end": 379,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 85.62,
+      "end": 87.84,
+      "text": "门禁反倒替他开了门。",
+      "token_start": 379,
+      "token_end": 389,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 87.84,
+      "end": 93.06,
+      "text": "碰到好哄的，他说几句风话就下手，碰到不从的夜",
+      "token_start": 389,
+      "token_end": 411,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 93.06,
+      "end": 94.5,
+      "text": "里喷迷药。",
+      "token_start": 411,
+      "token_end": 416,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 94.5,
+      "end": 99.9,
+      "text": "就这样，十年山西河北山东45个府州县",
+      "token_start": 416,
+      "token_end": 434,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 99.9,
+      "end": 105.36,
+      "text": "欺是八处村镇，他供认先后侵害梁家女子182人一",
+      "token_start": 434,
+      "token_end": 457,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 105.36,
+      "end": 106.86,
+      "text": "次没尸首。",
+      "token_start": 457,
+      "token_end": 462,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 106.86,
+      "end": 109.56,
+      "text": "最奇的不是他办的多想。",
+      "token_start": 462,
+      "token_end": 473,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 109.56,
+      "end": 114.66,
+      "text": "是十年里，180多个受害人，几乎没有一个报官。",
+      "token_start": 473,
+      "token_end": 496,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 114.66,
+      "end": 119.82,
+      "text": "那是一旦报官，先要当众查问宴看自家名声就毁了。",
+      "token_start": 496,
+      "token_end": 519,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 119.82,
+      "end": 122.94,
+      "text": "不报至少还能照旧过日子。",
+      "token_start": 519,
+      "token_end": 531,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 122.94,
+      "end": 126.54,
+      "text": "桑冲吃准的不是女功，是明姐两个字。",
+      "token_start": 531,
+      "token_end": 548,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 126.54,
+      "end": 131.1,
+      "text": "他每换一个村子都有一整座村子替他沉没。",
+      "token_start": 548,
+      "token_end": 567,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 131.1,
+      "end": 134.1,
+      "text": "直到晋州聂村生员高宣假。",
+      "token_start": 567,
+      "token_end": 579,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 134.1,
+      "end": 138.48,
+      "text": "他自称赵州人张林的小妾，被刘宿男房。",
+      "token_start": 579,
+      "token_end": 597,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 138.48,
+      "end": 143.28,
+      "text": "高宣的女婿赵文举半夜溜进来，反被这个少父推了一把",
+      "token_start": 597,
+      "token_end": 621,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 143.28,
+      "end": 143.52,
+      "text": "。",
+      "token_start": 621,
+      "token_end": 622,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 143.52,
+      "end": 148.92,
+      "text": "赵文举利气大，把人暗倒在炕上解衣，这才露出破绽，",
+      "token_start": 622,
+      "token_end": 646,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 148.92,
+      "end": 151.32,
+      "text": "当场捆去晋州衙门。",
+      "token_start": 646,
+      "token_end": 655,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 151.32,
+      "end": 157.38,
+      "text": "一审桑冲全招了师傅古才已死，7个徒弟散在各地",
+      "token_start": 655,
+      "token_end": 677,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 157.38,
+      "end": 162.78,
+      "text": "晋州不敢自短，把案卷和受害女子性名一并谢精。",
+      "token_start": 677,
+      "token_end": 699,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 162.78,
+      "end": 165.96,
+      "text": "督察院复审的题本里写了这样一句。",
+      "token_start": 699,
+      "token_end": 715,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 165.96,
+      "end": 171.24,
+      "text": "这些妇女都是被他用迷术乱了心神，并非本心牵涉人太",
+      "token_start": 715,
+      "token_end": 739,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 171.24,
+      "end": 173.4,
+      "text": "多，一并免查。",
+      "token_start": 739,
+      "token_end": 746,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 173.4,
+      "end": 178.68,
+      "text": "11月22日，明宪宗下旨，这次情犯丑恶，有伤风化",
+      "token_start": 746,
+      "token_end": 770,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 178.68,
+      "end": 183.78,
+      "text": "，凌迟了，不必复躁人茂等7名上锦哀灸。",
+      "token_start": 770,
+      "token_end": 789,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 183.78,
+      "end": 185.94,
+      "text": "桑冲被灵迟于事。",
+      "token_start": 789,
+      "token_end": 797,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 185.94,
+      "end": 191.16,
+      "text": "一庄案子拜在一次尸首，又在182个人的名字上合上",
+      "token_start": 797,
+      "token_end": 821,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 191.16,
+      "end": 192.18,
+      "text": "了绢。",
+      "token_start": 821,
+      "token_end": 824,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 192.18,
+      "end": 197.34,
+      "text": "朝廷要办的是有伤风化，不是那180多个具体的人。",
+      "token_start": 824,
+      "token_end": 848,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 197.34,
+      "end": 202.8,
+      "text": "他们沉默十年，最后又被官府以保全体面的名义从暗卷",
+      "token_start": 848,
+      "token_end": 872,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 202.8,
+      "end": 204.0,
+      "text": "里抹掉。",
+      "token_start": 872,
+      "token_end": 876,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 204.0,
+      "end": 209.1,
+      "text": "师破桑冲的是一个想占他便宜的男人，替他遮了十年风",
+      "token_start": 876,
+      "token_end": 900,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 209.1,
+      "end": 212.58,
+      "text": "生的是这世道给女人定的规矩。",
+      "token_start": 900,
+      "token_end": 914,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 212.58,
+      "end": 212.664,
+      "text": "。",
+      "token_start": 914,
+      "token_end": 915,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

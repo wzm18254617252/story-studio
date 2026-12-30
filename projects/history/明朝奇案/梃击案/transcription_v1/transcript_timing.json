@@ -1,0 +1,608 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/明朝奇案/梃击案/narration_short.mp3",
+  "audio_sha256": "ccac4e6bc091741c87cb604687e1c1104fea20ed91a1d8496164dac75486bc93",
+  "duration": 271.392,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "c6da41022e96827900a6744d93bc1e50594d1625890787124faab98a3f935854",
+  "srt_sha256": "a490af868aa1f4c90e36b18aaf396b12898f1e2da953b308a205244c05338ca1",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.58,
+      "text": "一个卖柴的拎根木棍闯进太子家，一棍打伤看门太监",
+      "token_start": 0,
+      "token_end": 23,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.58,
+      "end": 6.06,
+      "text": "。",
+      "token_start": 23,
+      "token_end": 24,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 6.06,
+      "end": 11.34,
+      "text": "更怪的是，案子还没查满朝文武先抢着说这人是个",
+      "token_start": 24,
+      "token_end": 46,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 11.34,
+      "end": 12.36,
+      "text": "疯子。",
+      "token_start": 46,
+      "token_end": 49,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 12.36,
+      "end": 17.76,
+      "text": "一六15年，万历43年5月初四傍晚辞庆宫张",
+      "token_start": 49,
+      "token_end": 70,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 17.76,
+      "end": 23.28,
+      "text": "差济州卖柴的他打倒太监李建冲到前殿言下才",
+      "token_start": 70,
+      "token_end": 90,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 23.28,
+      "end": 28.5,
+      "text": "被摁住太子干了快十4年，皇帝不待见他。",
+      "token_start": 90,
+      "token_end": 109,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 28.5,
+      "end": 33.6,
+      "text": "外面传了十几年，郑贵妃和弟弟郑国太要害他，换上福",
+      "token_start": 109,
+      "token_end": 133,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 33.6,
+      "end": 35.34,
+      "text": "王没正据。",
+      "token_start": 133,
+      "token_end": 138,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 35.34,
+      "end": 38.22,
+      "text": "现在郑据自己撞上门了。",
+      "token_start": 138,
+      "token_end": 149,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 38.22,
+      "end": 43.56,
+      "text": "可最先审的御史刘廷元只给8个字，吃斋讨风，语无伦",
+      "token_start": 149,
+      "token_end": 173,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 43.56,
+      "end": 44.46,
+      "text": "次。",
+      "token_start": 173,
+      "token_end": 175,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 44.46,
+      "end": 49.8,
+      "text": "刑部顺着写他家柴草被烧气疯了，路上俩陌生人哄他",
+      "token_start": 175,
+      "token_end": 198,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 49.8,
+      "end": 55.14,
+      "text": "拿棍喊冤判斩马上执行供状都写好",
+      "token_start": 198,
+      "token_end": 213,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 55.14,
+      "end": 60.36,
+      "text": "了，等签字5月11便了管监狱的六",
+      "token_start": 213,
+      "token_end": 229,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 60.36,
+      "end": 62.88,
+      "text": "品小官王之采轮他发饭。",
+      "token_start": 229,
+      "token_end": 240,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 62.88,
+      "end": 68.04,
+      "text": "到张差跟前，他把饭一放，说实话给你吃，不说饿死。",
+      "token_start": 240,
+      "token_end": 264,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 68.04,
+      "end": 73.38,
+      "text": "张差开口我小名张武马三舅李外父让我跟个",
+      "token_start": 264,
+      "token_end": 283,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 73.38,
+      "end": 76.62,
+      "text": "太监进京，说是臣给我几亩地。",
+      "token_start": 283,
+      "token_end": 297,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 76.62,
+      "end": 81.96,
+      "text": "住进一座大宅子，太监给我饭吃，说你冲进去见人就打",
+      "token_start": 297,
+      "token_end": 321,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 81.96,
+      "end": 87.3,
+      "text": "打死我们就你再给我跟枣木棍领我从后宰门走到",
+      "token_start": 321,
+      "token_end": 342,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 87.3,
+      "end": 88.44,
+      "text": "宫门口。",
+      "token_start": 342,
+      "token_end": 346,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 88.44,
+      "end": 92.22,
+      "text": "这跟路上碰见俩陌生人压根不是一回事。",
+      "token_start": 346,
+      "token_end": 364,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 92.22,
+      "end": 98.16,
+      "text": "王之采上哲这人不封不傻，有心有胆，请三法司会审",
+      "token_start": 364,
+      "token_end": 387,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 98.16,
+      "end": 103.8,
+      "text": "折子递上去没动静，有人写了监妻惹毛皇帝全寇下。",
+      "token_start": 387,
+      "token_end": 410,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 103.8,
+      "end": 109.14,
+      "text": "这时，季州查回报告，张差卖田买柴柴被本地人烧了，",
+      "token_start": 410,
+      "token_end": 434,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 109.14,
+      "end": 113.82,
+      "text": "告状反被太监骂，气得要告一状，主张他是疯子的人，",
+      "token_start": 434,
+      "token_end": 458,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 113.82,
+      "end": 115.68,
+      "text": "立马当成铁证。",
+      "token_start": 458,
+      "token_end": 465,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 115.68,
+      "end": 120.18,
+      "text": "5月21刑部十三司会审，张差又改口。",
+      "token_start": 465,
+      "token_end": 483,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 120.18,
+      "end": 125.4,
+      "text": "这回有名字了，马三舅叫马三道李外父叫李守才，老",
+      "token_start": 483,
+      "token_end": 506,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 125.4,
+      "end": 130.62,
+      "text": "公是太监庞宝大宅子主人是太监刘成，俩人跟他说",
+      "token_start": 506,
+      "token_end": 528,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 130.62,
+      "end": 136.26,
+      "text": "，打进太子宫门，打死小爷吃的穿的都有了，小爷是",
+      "token_start": 528,
+      "token_end": 551,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 136.26,
+      "end": 142.08,
+      "text": "太监对太子的叫法，还供出解夫孔道，一共五个人。",
+      "token_start": 551,
+      "token_end": 574,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 142.08,
+      "end": 147.48,
+      "text": "庞宝刘成都是郑贵妃宫礼的太监，满城都只向郑",
+      "token_start": 574,
+      "token_end": 595,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 147.48,
+      "end": 150.96,
+      "text": "国太，他赶紧发声名自正清白。",
+      "token_start": 595,
+      "token_end": 609,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 150.96,
+      "end": 154.44,
+      "text": "万吏把贵妃叫去，你自己想办法。",
+      "token_start": 609,
+      "token_end": 624,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 154.44,
+      "end": 157.38,
+      "text": "贵妃哭着求太子赌咒发誓。",
+      "token_start": 624,
+      "token_end": 636,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 157.38,
+      "end": 161.76,
+      "text": "太子更怕贞扯到贵妃，他还做的稳吗？",
+      "token_start": 636,
+      "token_end": 653,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 161.76,
+      "end": 163.62,
+      "text": "只想快点结案。",
+      "token_start": 653,
+      "token_end": 660,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 163.62,
+      "end": 169.02,
+      "text": "5月2十8二5年没上朝的万历破天荒把百官叫到慈",
+      "token_start": 660,
+      "token_end": 683,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 169.02,
+      "end": 170.04,
+      "text": "宁宫。",
+      "token_start": 683,
+      "token_end": 686,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 170.04,
+      "end": 175.32,
+      "text": "皇帝先骂群臣挑拨父子拉过太子的手，这儿子特别孝",
+      "token_start": 686,
+      "token_end": 709,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 175.32,
+      "end": 180.72,
+      "text": "，我疼他又比这太子身了，从小养这么大，真想",
+      "token_start": 709,
+      "token_end": 730,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 180.72,
+      "end": 183.54,
+      "text": "换人早换了，还等今天。",
+      "token_start": 730,
+      "token_end": 741,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 183.54,
+      "end": 188.28,
+      "text": "福王早去洛阳了，隔几千里，我不叫他能飞回来。",
+      "token_start": 741,
+      "token_end": 763,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 188.28,
+      "end": 193.44,
+      "text": "最后问太子你有什么话当着大伙说，太子就两",
+      "token_start": 763,
+      "token_end": 783,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 193.44,
+      "end": 198.72,
+      "text": "句，疯子赶紧杀别诛连转头骂群臣，我们父子",
+      "token_start": 783,
+      "token_end": 803,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 198.72,
+      "end": 202.62,
+      "text": "好的很，你们瞎吵什么，让我当不孝子。",
+      "token_start": 803,
+      "token_end": 821,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 202.62,
+      "end": 206.46,
+      "text": "皇帝连问几遍，听见太子的话没有。",
+      "token_start": 821,
+      "token_end": 837,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 206.46,
+      "end": 209.7,
+      "text": "第二天，张差在闹事被剐了。",
+      "token_start": 837,
+      "token_end": 850,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 209.7,
+      "end": 214.98,
+      "text": "再过一天，沈庞保刘成人正全没了，俩人不认账，太",
+      "token_start": 850,
+      "token_end": 873,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 214.98,
+      "end": 218.04,
+      "text": "子递划从卿大臣散场。",
+      "token_start": 873,
+      "token_end": 883,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 218.04,
+      "end": 223.32,
+      "text": "十几天后，马三道几个流放庞宝刘成悄悄死在宫",
+      "token_start": 883,
+      "token_end": 904,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 223.32,
+      "end": 224.1,
+      "text": "礼。",
+      "token_start": 904,
+      "token_end": 906,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 224.1,
+      "end": 226.02,
+      "text": "案子到此为止。",
+      "token_start": 906,
+      "token_end": 913,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 226.02,
+      "end": 230.46,
+      "text": "第饭的王之采，后来被薛直翻案死在牢里。",
+      "token_start": 913,
+      "token_end": 932,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 230.46,
+      "end": 235.2,
+      "text": "他说，张差堂上还招过三十六头红风票高真人，可每次",
+      "token_start": 932,
+      "token_end": 956,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 235.2,
+      "end": 238.74,
+      "text": "说到这儿，主审官就戈比说别诛连。",
+      "token_start": 956,
+      "token_end": 972,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 238.74,
+      "end": 244.02,
+      "text": "真假没人再查一根木棍死了张差俩太监刘",
+      "token_start": 972,
+      "token_end": 990,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 244.02,
+      "end": 249.48,
+      "text": "放仨从犯谁给的棍，谁开的门，谁让他走进太子宫",
+      "token_start": 990,
+      "token_end": 1012,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 249.48,
+      "end": 254.94,
+      "text": "，没人回答叛子里从头到尾，没有郑贵妃也",
+      "token_start": 1012,
+      "token_end": 1031,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 254.94,
+      "end": 260.28,
+      "text": "没有正过太十二年前，京城传过一本妖书，十二",
+      "token_start": 1031,
+      "token_end": 1052,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 260.28,
+      "end": 262.8,
+      "text": "年后换成一根木棍。",
+      "token_start": 1052,
+      "token_end": 1061,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 262.8,
+      "end": 267.66,
+      "text": "写书的拿棍的都是被推到前面的那个人。",
+      "token_start": 1061,
+      "token_end": 1079,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 267.66,
+      "end": 271.32,
+      "text": "真正的主使从来不再供状礼。",
+      "token_start": 1079,
+      "token_end": 1092,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 271.32,
+      "end": 271.392,
+      "text": "。",
+      "token_start": 1092,
+      "token_end": 1093,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

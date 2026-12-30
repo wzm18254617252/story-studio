@@ -1,0 +1,626 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/明朝奇案/红丸案/narration_short.mp3",
+  "audio_sha256": "1ad90d6bc8bee0b58be9ade7b35352848abfc2e440ef0cbe699be0224a7d6c89",
+  "duration": 274.608,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "843e85b954359353e52b6cd58385607f7a458f28cacd50776b620a02ec00a4c5",
+  "srt_sha256": "685d82905b6170a3ddbb5db3bc6202c51236c41a43f83929733dcbe9677f1374",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.64,
+      "text": "一个皇帝登姬刚一个月死了，最后一晚饭没毒，",
+      "token_start": 0,
+      "token_end": 21,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.64,
+      "end": 7.62,
+      "text": "最后一杯酒没毒。",
+      "token_start": 21,
+      "token_end": 29,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 7.62,
+      "end": 13.26,
+      "text": "最后送他走的是两颗红药丸还是他自己点名药的一",
+      "token_start": 29,
+      "token_end": 51,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 13.26,
+      "end": 18.48,
+      "text": "六20年万历48年，8月初一，朱长洛终于当上皇",
+      "token_start": 51,
+      "token_end": 74,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 18.48,
+      "end": 19.32,
+      "text": "帝。",
+      "token_start": 74,
+      "token_end": 76,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 19.32,
+      "end": 24.6,
+      "text": "就是那个在挺基案里被人拎着木棍打上门的太子，熬了",
+      "token_start": 76,
+      "token_end": 100,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 24.6,
+      "end": 29.94,
+      "text": "快40年终于坐上龙椅9月初一卯时乾清",
+      "token_start": 100,
+      "token_end": 118,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 29.94,
+      "end": 31.62,
+      "text": "公死了。",
+      "token_start": 118,
+      "token_end": 122,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 31.62,
+      "end": 36.96,
+      "text": "39岁再为整一个月，他这一个月，是怎么过",
+      "token_start": 122,
+      "token_end": 142,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 36.96,
+      "end": 37.8,
+      "text": "的。",
+      "token_start": 142,
+      "token_end": 144,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 37.8,
+      "end": 40.74,
+      "text": "登姬十来天人就倒了。",
+      "token_start": 144,
+      "token_end": 154,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 40.74,
+      "end": 44.28,
+      "text": "头晕，浑身发软，走不了路。",
+      "token_start": 154,
+      "token_end": 167,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 44.28,
+      "end": 49.62,
+      "text": "京城立马传封郑贵妃送了他8个美女太监崔文生又给他",
+      "token_start": 167,
+      "token_end": 191,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 49.62,
+      "end": 52.86,
+      "text": "下了泻药，一昼夜拉了三四十趟。",
+      "token_start": 191,
+      "token_end": 206,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 52.86,
+      "end": 57.72,
+      "text": "这是传的没事垂但病是真重。",
+      "token_start": 206,
+      "token_end": 219,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 57.72,
+      "end": 63.12,
+      "text": "宾科给示中杨连上的盗走蛇谈崔文生请拿问顺便把郑",
+      "token_start": 219,
+      "token_end": 242,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 63.12,
+      "end": 65.76,
+      "text": "贵妃要封太后的事也拦了。",
+      "token_start": 242,
+      "token_end": 254,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 65.76,
+      "end": 70.26,
+      "text": "折子递上去，皇帝召见他，还宣了锦衣卫。",
+      "token_start": 254,
+      "token_end": 273,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 70.26,
+      "end": 75.0,
+      "text": "满朝都以为今天要停账杨连的被打个半死。",
+      "token_start": 273,
+      "token_end": 292,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 75.0,
+      "end": 78.84,
+      "text": "首府方从哲劝他认个错，服个软。",
+      "token_start": 292,
+      "token_end": 307,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 78.84,
+      "end": 84.36,
+      "text": "杨连梗着脖子，死就死，我有什么罪，结果进了殿皇",
+      "token_start": 307,
+      "token_end": 330,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 84.36,
+      "end": 89.7,
+      "text": "帝好生好气，看了他好几眼，只说外廷别信刘言。",
+      "token_start": 330,
+      "token_end": 352,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 89.7,
+      "end": 93.84,
+      "text": "然后赶走崔文生封太后的事也停了。",
+      "token_start": 352,
+      "token_end": 368,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 93.84,
+      "end": 96.66,
+      "text": "杨廉从此既死了这份情。",
+      "token_start": 368,
+      "token_end": 379,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 96.66,
+      "end": 101.94,
+      "text": "8月29，皇帝又召大臣头一天刚托过孤，让",
+      "token_start": 379,
+      "token_end": 399,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 101.94,
+      "end": 107.64,
+      "text": "人辅佐皇长子这天，他忽然问了一句，有鸿炉官进",
+      "token_start": 399,
+      "token_end": 421,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 107.64,
+      "end": 109.08,
+      "text": "药者安在。",
+      "token_start": 421,
+      "token_end": 426,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 109.08,
+      "end": 113.52,
+      "text": "那个说有先方的红芦寺城李可卓人呢。",
+      "token_start": 426,
+      "token_end": 443,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 113.52,
+      "end": 118.8,
+      "text": "守府方从折打他说自己有仙方臣等没敢信皇",
+      "token_start": 443,
+      "token_end": 462,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 118.8,
+      "end": 121.32,
+      "text": "帝说宣来何药。",
+      "token_start": 462,
+      "token_end": 469,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 121.32,
+      "end": 126.84,
+      "text": "第一颗红色药丸送进去皇帝吃完连说两声忠",
+      "token_start": 469,
+      "token_end": 488,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 126.84,
+      "end": 132.06,
+      "text": "臣祝瞻大臣全退到宫门外的一会",
+      "token_start": 488,
+      "token_end": 502,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 132.06,
+      "end": 135.78,
+      "text": "儿，太监出来传话，皇上好多了。",
+      "token_start": 502,
+      "token_end": 517,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 135.78,
+      "end": 140.22,
+      "text": "天快黑，李可卓出来，说又吃了一颗。",
+      "token_start": 517,
+      "token_end": 534,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 140.22,
+      "end": 142.5,
+      "text": "方从哲赶紧问怎么样。",
+      "token_start": 534,
+      "token_end": 544,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 142.5,
+      "end": 145.8,
+      "text": "李可卓说跟刚才一样安稳。",
+      "token_start": 544,
+      "token_end": 556,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 145.8,
+      "end": 149.88,
+      "text": "第二天9月初一卯时皇帝死了。",
+      "token_start": 556,
+      "token_end": 570,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 149.88,
+      "end": 152.28,
+      "text": "最反转的还在后头。",
+      "token_start": 570,
+      "token_end": 579,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 152.28,
+      "end": 157.86,
+      "text": "满朝恨不得撕了李可卓可守府方从哲干的第一件事是替",
+      "token_start": 579,
+      "token_end": 603,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 157.86,
+      "end": 163.32,
+      "text": "新皇尼旨赏李可卓银币，进药的人赏欲",
+      "token_start": 603,
+      "token_end": 620,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 163.32,
+      "end": 168.6,
+      "text": "是当场开骂清率推荐江湖医生还赏他来自我掩饰。",
+      "token_start": 620,
+      "token_end": 642,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 168.6,
+      "end": 171.06,
+      "text": "这才改成罚奉一年。",
+      "token_start": 642,
+      "token_end": 651,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 171.06,
+      "end": 176.28,
+      "text": "天气二年，李不尚书孙慎行番旧账，直接给方从折寇了",
+      "token_start": 651,
+      "token_end": 675,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 176.28,
+      "end": 178.2,
+      "text": "两个字是逆。",
+      "token_start": 675,
+      "token_end": 681,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 178.2,
+      "end": 181.32,
+      "text": "首府侍爵满朝炸了。",
+      "token_start": 681,
+      "token_end": 690,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 181.32,
+      "end": 185.94,
+      "text": "九卿和一出来获西泥，是逆两个字，怎么忍得下心说出",
+      "token_start": 690,
+      "token_end": 714,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 185.94,
+      "end": 186.72,
+      "text": "口。",
+      "token_start": 714,
+      "token_end": 716,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 186.72,
+      "end": 192.12,
+      "text": "可李可卓不是医生拿药在皇帝身上是先帝当天就没",
+      "token_start": 716,
+      "token_end": 738,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 192.12,
+      "end": 192.9,
+      "text": "了。",
+      "token_start": 738,
+      "token_end": 740,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 192.9,
+      "end": 197.46,
+      "text": "方从哲拦不住，我们九卿也拦不住，都有罪，结果反倒",
+      "token_start": 740,
+      "token_end": 764,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 197.46,
+      "end": 202.86,
+      "text": "赏了他又补一刀，崔文生在皇上哀伤伤寒十进大皇良",
+      "token_start": 764,
+      "token_end": 787,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 202.86,
+      "end": 208.2,
+      "text": "药，罪还在李可卓之上结案李可卓发配崔文生",
+      "token_start": 787,
+      "token_end": 807,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 208.2,
+      "end": 211.02,
+      "text": "发配南京方从哲不罪。",
+      "token_start": 807,
+      "token_end": 817,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 211.02,
+      "end": 216.3,
+      "text": "孙慎行气的称病走人三年后，魏忠贤边三朝药",
+      "token_start": 817,
+      "token_end": 837,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 216.3,
+      "end": 221.64,
+      "text": "典又翻了李可卓免罪，崔文生升官当年要杀方从",
+      "token_start": 837,
+      "token_end": 858,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 221.64,
+      "end": 226.92,
+      "text": "哲的人贬的扁杀的杀崇祯上台再翻回来，崔文",
+      "token_start": 858,
+      "token_end": 878,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 226.92,
+      "end": 228.84,
+      "text": "生又进了大牢。",
+      "token_start": 878,
+      "token_end": 885,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 228.84,
+      "end": 232.32,
+      "text": "同一科药丸罪名换了三个方向。",
+      "token_start": 885,
+      "token_end": 899,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 232.32,
+      "end": 238.14,
+      "text": "罪掉鬼的是，这是从头到尾，没一个人在纸面上想害他",
+      "token_start": 899,
+      "token_end": 923,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 238.14,
+      "end": 243.18,
+      "text": "要是皇帝自己要的，首府说没敢信，群臣拦不住，第可",
+      "token_start": 923,
+      "token_end": 947,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 243.18,
+      "end": 248.58,
+      "text": "吃完还喊忠臣第二科是李可卓自己主动再进的一良一",
+      "token_start": 947,
+      "token_end": 970,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 248.58,
+      "end": 254.1,
+      "text": "热两颗药，把皇帝吃没了史叔连死因都没给人",
+      "token_start": 970,
+      "token_end": 990,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 254.1,
+      "end": 256.62,
+      "text": "一死药丸成了刀。",
+      "token_start": 990,
+      "token_end": 998,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 256.62,
+      "end": 261.18,
+      "text": "朝廷拿着他从万历拿到崇祯审了十几年。",
+      "token_start": 998,
+      "token_end": 1016,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 261.18,
+      "end": 263.46,
+      "text": "被审的从来不是药。",
+      "token_start": 1016,
+      "token_end": 1025,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 263.46,
+      "end": 268.86,
+      "text": "皇帝咽气的时候，钱清宫的门还没关李面还拄着为李",
+      "token_start": 1025,
+      "token_end": 1048,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 67,
+      "start": 268.86,
+      "end": 274.56,
+      "text": "选侍死活不肯搬下一案我们回到那扇门。",
+      "token_start": 1048,
+      "token_end": 1066,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 68,
+      "start": 274.56,
+      "end": 274.608,
+      "text": "。",
+      "token_start": 1066,
+      "token_end": 1067,
+      "end_basis": "audio_duration"
+    }
+  ]
+}

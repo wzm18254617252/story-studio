@@ -1,0 +1,608 @@
+{
+  "audio": "/Users/wzm/QTL/AIProjects/story-studio/projects/history/明朝奇案/移宫案/narration_short.mp3",
+  "audio_sha256": "057f29143375aebefeb1b77c130ade7a4f93d2db1fad8a9c4e713f31dc9cfc71",
+  "duration": 270.288,
+  "source": "local-coli",
+  "review_status": "pending",
+  "asr_json_source": null,
+  "source_audio_association": "direct_invocation",
+  "asr_sha256": "dfb49d4ac879ac061c4ef0380d3eb3b70222c63360bc087cd8823938634a8414",
+  "srt_sha256": "0391cbc9cf8d71e1df98f0615f925eac96627f20decf76be38d54a9f371b291a",
+  "note": "Cue ends are display bounds, not measured speech offsets. Cue grouping is not storyboard segmentation.",
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.52,
+      "text": "一个皇帝死了，尸体停在乾清宫，宫门从",
+      "token_start": 0,
+      "token_end": 18,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 2,
+      "start": 5.52,
+      "end": 10.5,
+      "text": "里头关赏外头一群大臣要进去哭一声，门里有人拎着棍",
+      "token_start": 18,
+      "token_end": 42,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 3,
+      "start": 10.5,
+      "end": 12.12,
+      "text": "子不让进。",
+      "token_start": 42,
+      "token_end": 47,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 4,
+      "start": 12.12,
+      "end": 16.62,
+      "text": "因为宫里还住着他最宠的妃子李宣室，他手里攥着16",
+      "token_start": 47,
+      "token_end": 71,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 5,
+      "start": 16.62,
+      "end": 18.9,
+      "text": "岁的皇长子朱游孝。",
+      "token_start": 71,
+      "token_end": 80,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 6,
+      "start": 18.9,
+      "end": 23.04,
+      "text": "谁把住这扇门，谁就攥住了下一个皇帝。",
+      "token_start": 80,
+      "token_end": 98,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 7,
+      "start": 23.04,
+      "end": 28.32,
+      "text": "这就是仪公案一620年9月初一，天亮前乾清",
+      "token_start": 98,
+      "token_end": 119,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 8,
+      "start": 28.32,
+      "end": 31.86,
+      "text": "宫登基才一个月的太昌帝死了。",
+      "token_start": 119,
+      "token_end": 133,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 9,
+      "start": 31.86,
+      "end": 35.28,
+      "text": "皇长子才十6岁亲娘早没了。",
+      "token_start": 133,
+      "token_end": 146,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 10,
+      "start": 35.28,
+      "end": 40.86,
+      "text": "几个大臣想把他托给李宣氏兵可给侍中杨廉当场拦住天",
+      "token_start": 146,
+      "token_end": 170,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 11,
+      "start": 40.86,
+      "end": 43.92,
+      "text": "下哪有把皇帝托给女人的道理。",
+      "token_start": 170,
+      "token_end": 184,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 12,
+      "start": 43.92,
+      "end": 49.62,
+      "text": "他催大家赶紧进去庸吏，把人带出乾清宫先住慈庆宫。",
+      "token_start": 184,
+      "token_end": 208,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 13,
+      "start": 49.62,
+      "end": 55.02,
+      "text": "到了门口，守门的太监拎着一根棍子，不让人进杨",
+      "token_start": 208,
+      "token_end": 230,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 14,
+      "start": 55.02,
+      "end": 60.36,
+      "text": "廉指着鼻子骂奴才皇帝召我们来的，如今架崩了",
+      "token_start": 230,
+      "token_end": 251,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 15,
+      "start": 60.36,
+      "end": 63.06,
+      "text": "，不让进，想干什么？",
+      "token_start": 251,
+      "token_end": 261,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 16,
+      "start": 63.06,
+      "end": 67.92,
+      "text": "大臣进殿哭完，把皇长子接出来送往文华殿。",
+      "token_start": 261,
+      "token_end": 281,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 17,
+      "start": 67.92,
+      "end": 73.5,
+      "text": "刚到殿上请阁礼冲出一群太监喊把少竹子拉哪儿去。",
+      "token_start": 281,
+      "token_end": 304,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 18,
+      "start": 73.5,
+      "end": 78.96,
+      "text": "他年纪小怕生人杨廉一把挡开，殿下是群臣之",
+      "token_start": 304,
+      "token_end": 324,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 19,
+      "start": 78.96,
+      "end": 84.48,
+      "text": "主四海九州都是臣子，他怕谁一句话把一群太",
+      "token_start": 324,
+      "token_end": 344,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 20,
+      "start": 84.48,
+      "end": 86.22,
+      "text": "监镇住了。",
+      "token_start": 344,
+      "token_end": 349,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 21,
+      "start": 86.22,
+      "end": 88.56,
+      "text": "皇长子住进慈庆宫。",
+      "token_start": 349,
+      "token_end": 358,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 22,
+      "start": 88.56,
+      "end": 93.84,
+      "text": "李选氏还站着乾清宫半点要走的意思都没有御史左",
+      "token_start": 358,
+      "token_end": 380,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 23,
+      "start": 93.84,
+      "end": 97.2,
+      "text": "光斗上的盗奏书，话说得极重。",
+      "token_start": 380,
+      "token_end": 394,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 24,
+      "start": 97.2,
+      "end": 102.6,
+      "text": "乾清宫只有天子能住皇后能陪你既不是嫡母也不是亲娘",
+      "token_start": 394,
+      "token_end": 418,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 25,
+      "start": 102.6,
+      "end": 107.58,
+      "text": "，却站着正宫，他都16岁了，这是借府养的名头刑专",
+      "token_start": 418,
+      "token_end": 442,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 26,
+      "start": 107.58,
+      "end": 113.04,
+      "text": "治的事，武则天那样的祸事又要重演李选氏怒了，",
+      "token_start": 442,
+      "token_end": 464,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 27,
+      "start": 113.04,
+      "end": 118.56,
+      "text": "几次教人传左光斗左光斗回我是天子的法官不",
+      "token_start": 464,
+      "token_end": 484,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 28,
+      "start": 118.56,
+      "end": 123.96,
+      "text": "是天子教我不去皇长子看了书，觉得有礼啐着",
+      "token_start": 484,
+      "token_end": 504,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 29,
+      "start": 123.96,
+      "end": 125.58,
+      "text": "赶紧搬家。",
+      "token_start": 504,
+      "token_end": 509,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 30,
+      "start": 125.58,
+      "end": 131.46,
+      "text": "9月初四，仪宫的旨一劈了准李选氏还是不走9",
+      "token_start": 509,
+      "token_end": 530,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 31,
+      "start": 131.46,
+      "end": 135.48,
+      "text": "月初五，宫里传出风声，搬家要缓。",
+      "token_start": 530,
+      "token_end": 546,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 32,
+      "start": 135.48,
+      "end": 140.76,
+      "text": "杨廉待大臣堵在慈庆宫门外，催守府方从者方从哲",
+      "token_start": 546,
+      "token_end": 568,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 33,
+      "start": 140.76,
+      "end": 143.34,
+      "text": "说，晚一两天没坏处。",
+      "token_start": 568,
+      "token_end": 578,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 34,
+      "start": 143.34,
+      "end": 148.8,
+      "text": "杨莲鼎回去，明天他就是天子了，反倒要住太子宫躲",
+      "token_start": 578,
+      "token_end": 601,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 35,
+      "start": 148.8,
+      "end": 150.6,
+      "text": "着宫礼的女人。",
+      "token_start": 601,
+      "token_end": 608,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 36,
+      "start": 150.6,
+      "end": 152.7,
+      "text": "李选氏算什么人。",
+      "token_start": 608,
+      "token_end": 616,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 37,
+      "start": 152.7,
+      "end": 158.04,
+      "text": "他朝传话的太监放话，能杀我就杀杀不了今天不移宫，",
+      "token_start": 616,
+      "token_end": 640,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 38,
+      "start": 158.04,
+      "end": 159.84,
+      "text": "我就死这不走。",
+      "token_start": 640,
+      "token_end": 647,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 39,
+      "start": 159.84,
+      "end": 163.62,
+      "text": "这一天，李宣氏终于搬出了乾清宫。",
+      "token_start": 647,
+      "token_end": 663,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 40,
+      "start": 163.62,
+      "end": 169.32,
+      "text": "史叔连他搬去哪座宫都有两说人寿殿或月鸾宫。",
+      "token_start": 663,
+      "token_end": 684,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 41,
+      "start": 169.32,
+      "end": 174.9,
+      "text": "反正出了乾清宫第二天9月初六朱游孝即外。",
+      "token_start": 684,
+      "token_end": 704,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 42,
+      "start": 174.9,
+      "end": 178.02,
+      "text": "从燕起到登基仪共6天。",
+      "token_start": 704,
+      "token_end": 715,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 43,
+      "start": 178.02,
+      "end": 181.98,
+      "text": "事后有人看见杨连头发胡子全白了。",
+      "token_start": 715,
+      "token_end": 731,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 44,
+      "start": 181.98,
+      "end": 186.72,
+      "text": "宫里开始传李选氏上吊了皇八妹投井了。",
+      "token_start": 731,
+      "token_end": 749,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 45,
+      "start": 186.72,
+      "end": 191.76,
+      "text": "御是贾继春拿这话上书，说朝臣逼走数母，连先帝的女",
+      "token_start": 749,
+      "token_end": 773,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 46,
+      "start": 191.76,
+      "end": 193.26,
+      "text": "儿都保不住。",
+      "token_start": 773,
+      "token_end": 779,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 47,
+      "start": 193.26,
+      "end": 198.6,
+      "text": "其实是太监边的流言宣氏的奴才偷宝被抓，供辞牵连他",
+      "token_start": 779,
+      "token_end": 803,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 48,
+      "start": 198.6,
+      "end": 201.18,
+      "text": "父亲太监急了才放话。",
+      "token_start": 803,
+      "token_end": 813,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 49,
+      "start": 201.18,
+      "end": 206.46,
+      "text": "杨连也上书宁可今天得罪宣氏也不愿仪宫托曼，弄出",
+      "token_start": 813,
+      "token_end": 836,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 50,
+      "start": 206.46,
+      "end": 209.76,
+      "text": "后宫独揽奏章垂怜听政的事。",
+      "token_start": 836,
+      "token_end": 849,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 51,
+      "start": 209.76,
+      "end": 215.28,
+      "text": "天启元年，贾继春走人，杨廉也走人议论才算停。",
+      "token_start": 849,
+      "token_end": 871,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 52,
+      "start": 215.28,
+      "end": 218.16,
+      "text": "可只面上停了，刀没停。",
+      "token_start": 871,
+      "token_end": 882,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 53,
+      "start": 218.16,
+      "end": 223.5,
+      "text": "天启五年，杨连左光斗死在赵裕罪名是收了雄",
+      "token_start": 882,
+      "token_end": 902,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 54,
+      "start": 223.5,
+      "end": 228.96,
+      "text": "廷必两万两会禄徐显淳边的正人汪文延被打到死只",
+      "token_start": 902,
+      "token_end": 924,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 55,
+      "start": 228.96,
+      "end": 232.14,
+      "text": "喊世上哪有贪赃的杨大红。",
+      "token_start": 924,
+      "token_end": 936,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 56,
+      "start": 232.14,
+      "end": 237.42,
+      "text": "杨莲死十五十四朝家家产不到一千两老母妻",
+      "token_start": 936,
+      "token_end": 955,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 57,
+      "start": 237.42,
+      "end": 240.6,
+      "text": "子铸城门楼，两个儿子讨饭。",
+      "token_start": 955,
+      "token_end": 968,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 58,
+      "start": 240.6,
+      "end": 245.94,
+      "text": "崇祯初年平反是忠烈仪公案里没有毒药，没",
+      "token_start": 968,
+      "token_end": 987,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 59,
+      "start": 245.94,
+      "end": 248.4,
+      "text": "有木棍没有刺客。",
+      "token_start": 987,
+      "token_end": 995,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 60,
+      "start": 248.4,
+      "end": 253.56,
+      "text": "只有一座宫殿一扇门，一个16岁的少年一帮",
+      "token_start": 995,
+      "token_end": 1015,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 61,
+      "start": 253.56,
+      "end": 258.78,
+      "text": "人为了名分两个字，正了6天，又拿着6天互相攻杀了",
+      "token_start": 1015,
+      "token_end": 1039,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 62,
+      "start": 258.78,
+      "end": 260.04,
+      "text": "二0年。",
+      "token_start": 1039,
+      "token_end": 1043,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 63,
+      "start": 260.04,
+      "end": 263.88,
+      "text": "挺姬洪完仪宫三案讲完了。",
+      "token_start": 1043,
+      "token_end": 1055,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 64,
+      "start": 263.88,
+      "end": 269.04,
+      "text": "时间再往前走6年，回到天启六年，回到第一案那一声",
+      "token_start": 1055,
+      "token_end": 1079,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 65,
+      "start": 269.04,
+      "end": 270.24,
+      "text": "巨响。",
+      "token_start": 1079,
+      "token_end": 1082,
+      "end_basis": "next_token_onset"
+    },
+    {
+      "id": 66,
+      "start": 270.24,
+      "end": 270.288,
+      "text": "。",
+      "token_start": 1082,
+      "token_end": 1083,
+      "end_basis": "audio_duration"
+    }
+  ]
+}
